@@ -1,0 +1,40 @@
+{
+  "app": {
+    "nombre": "NeuroMapa",
+    "subtitulo": "Clinical reasoning · Peripheral nerves"
+  },
+  "pestanas": {
+    "navegacion": "Modules",
+    "atlas": "Atlas",
+    "raices": "Roots",
+    "paciente": "Patient",
+    "fichas": "Tests",
+    "casos": "Cases"
+  },
+  "vistas": {
+    "atlas": "Atlas",
+    "raices": "Roots and plexus",
+    "paciente": "Virtual patient",
+    "fichas": "Examination cards",
+    "casos": "Clinical cases",
+    "enConstruccion": "Module under construction. Coming in phase {{fase}} of the roadmap."
+  },
+  "ajustes": {
+    "titulo": "Settings",
+    "abrir": "Open settings",
+    "volver": "Back",
+    "idioma": "Language",
+    "aviso": "Notice",
+    "version": "Version {{version}}"
+  },
+  "aviso": {
+    "titulo": "Before you start",
+    "texto": "NeuroMapa is an educational tool. It does not replace clinical examination, further investigations or professional judgement.",
+    "aceptar": "Got it"
+  },
+  "idiomas": {
+    "es": "Castellano",
+    "ca": "Català",
+    "en": "English"
+  }
+}

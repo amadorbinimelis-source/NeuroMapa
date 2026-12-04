@@ -1,0 +1,40 @@
+{
+  "app": {
+    "nombre": "NeuroMapa",
+    "subtitulo": "Raonament clínic · Nervi perifèric"
+  },
+  "pestanas": {
+    "navegacion": "Mòduls",
+    "atlas": "Atles",
+    "raices": "Arrels",
+    "paciente": "Pacient",
+    "fichas": "Fitxes",
+    "casos": "Casos"
+  },
+  "vistas": {
+    "atlas": "Atles",
+    "raices": "Arrels i plexe",
+    "paciente": "Pacient virtual",
+    "fichas": "Fitxes d'exploració",
+    "casos": "Casos clínics",
+    "enConstruccion": "Mòdul en construcció. Arribarà a la fase {{fase}} del full de ruta."
+  },
+  "ajustes": {
+    "titulo": "Configuració",
+    "abrir": "Obrir la configuració",
+    "volver": "Tornar",
+    "idioma": "Idioma",
+    "aviso": "Avís",
+    "version": "Versió {{version}}"
+  },
+  "aviso": {
+    "titulo": "Abans de començar",
+    "texto": "NeuroMapa és una eina educativa. No substitueix l'exploració clínica, les proves complementàries ni el judici professional.",
+    "aceptar": "Entesos"
+  },
+  "idiomas": {
+    "es": "Castellano",
+    "ca": "Català",
+    "en": "English"
+  }
+}

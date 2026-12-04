@@ -1,0 +1,40 @@
+{
+  "app": {
+    "nombre": "NeuroMapa",
+    "subtitulo": "Razonamiento clínico · Nervio periférico"
+  },
+  "pestanas": {
+    "navegacion": "Módulos",
+    "atlas": "Atlas",
+    "raices": "Raíces",
+    "paciente": "Paciente",
+    "fichas": "Fichas",
+    "casos": "Casos"
+  },
+  "vistas": {
+    "atlas": "Atlas",
+    "raices": "Raíces y plexo",
+    "paciente": "Paciente virtual",
+    "fichas": "Fichas de exploración",
+    "casos": "Casos clínicos",
+    "enConstruccion": "Módulo en construcción. Llegará en la fase {{fase}} de la hoja de ruta."
+  },
+  "ajustes": {
+    "titulo": "Ajustes",
+    "abrir": "Abrir ajustes",
+    "volver": "Volver",
+    "idioma": "Idioma",
+    "aviso": "Aviso",
+    "version": "Versión {{version}}"
+  },
+  "aviso": {
+    "titulo": "Antes de empezar",
+    "texto": "NeuroMapa es una herramienta educativa. No sustituye la exploración clínica, las pruebas complementarias ni el juicio profesional.",
+    "aceptar": "Entendido"
+  },
+  "idiomas": {
+    "es": "Castellano",
+    "ca": "Català",
+    "en": "English"
+  }
+}
