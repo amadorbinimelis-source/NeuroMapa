@@ -109,3 +109,4 @@
 - **Tests nuevos:** 7 de fuerza (retracción de escápula, empuje contra la pared, abducción en el plano de la escápula, lift-off, aducción horizontal, aducción oblicua, extensión-aducción) y 4 de provocación/neurodinámicos (Spurling, distracción cervical, ULTT A, Roos).
 - **Reflejos:** no se añade ninguno (el pectoral se descarta por su poco uso).
 - **Motor:** `efectos()` y `candidatas()` siguen solo con lesiones de segmento. Las de raíz y plexo se calcularán en una tarea aparte, antes de P2.2. Los tests de referencia del prototipo comprueban las 32 condiciones de segmento.
+- **Peso de raíz en lesiones de raíz y plexo (Amador):** un músculo cuenta como afectado si tiene la raíz lesionada como `principal` **o** como `secundaria`. Resuelve el ⚠ de `02_modelo_de_datos.md`.
