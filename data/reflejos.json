@@ -1,0 +1,61 @@
+[
+  {
+    "id": "rf-bicipital",
+    "nombre": {
+      "es": "Reflejo bicipital",
+      "ca": "Reflex bicipital",
+      "en": "Biceps reflex"
+    },
+    "raices": [
+      "r-c5",
+      "r-c6"
+    ],
+    "nervio": "n-musculocutaneo",
+    "meta": {
+      "fuentes": [
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "rf-estilorradial",
+    "nombre": {
+      "es": "Reflejo estilorradial",
+      "ca": "Reflex estiloradial",
+      "en": "Brachioradialis reflex"
+    },
+    "raices": [
+      "r-c5",
+      "r-c6"
+    ],
+    "nervio": "n-radial",
+    "meta": {
+      "fuentes": [
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: algunas fuentes lo atribuyen sobre todo a C6."
+    }
+  },
+  {
+    "id": "rf-tricipital",
+    "nombre": {
+      "es": "Reflejo tricipital",
+      "ca": "Reflex tricipital",
+      "en": "Triceps reflex"
+    },
+    "raices": [
+      "r-c7"
+    ],
+    "nervio": "n-radial",
+    "meta": {
+      "fuentes": [
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo da solo C7; otras fuentes dan C6–C8 o C7–C8."
+    }
+  }
+]

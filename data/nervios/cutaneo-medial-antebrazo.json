@@ -1,0 +1,52 @@
+{
+  "id": "n-cutaneo-medial-antebrazo",
+  "nombre": {
+    "es": "Nervio cutáneo medial del antebrazo",
+    "ca": "Nervi cutani medial de l'avantbraç",
+    "en": "Medial cutaneous nerve of the forearm"
+  },
+  "origen": [
+    "pl-cordon-medial"
+  ],
+  "raices": [
+    "r-c8",
+    "r-t1"
+  ],
+  "segmentos": [
+    {
+      "id": "s-cutaneo-medial-antebrazo",
+      "padre": null,
+      "nombre": {
+        "es": "N. cutáneo medial del antebrazo",
+        "ca": "N. cutani medial de l'avantbraç",
+        "en": "Medial cutaneous nerve of the forearm"
+      },
+      "tipo": "sensitivo",
+      "desde": 0,
+      "hasta": 760
+    }
+  ],
+  "descripcion": {
+    "es": "Rama del cordón medial (C8–T1) para la cara medial del antebrazo. No pertenece al cubital: se preserva en la neuropatía cubital. Si está alterado junto a síntomas cubitales, piensa en C8–T1, plexo inferior o desfiladero torácico.",
+    "ca": "Branca del fascicle medial (C8–T1) per a la cara medial de l'avantbraç. No pertany al cubital: es preserva en la neuropatia cubital. Si està alterat juntament amb símptomes cubitals, pensa en C8–T1, plexe inferior o desfilader toràcic.",
+    "en": "Branch of the medial cord (C8–T1) to the medial forearm. It is not part of the ulnar nerve, so it is spared in ulnar neuropathy. If it is affected together with ulnar symptoms, think of C8–T1, the lower plexus or thoracic outlet."
+  },
+  "signoClave": {
+    "es": "Hipoestesia de la cara medial del antebrazo; separa una lesión de C8–T1 o del plexo inferior de una neuropatía cubital.",
+    "ca": "Hipoestèsia de la cara medial de l'avantbraç; separa una lesió de C8–T1 o del plexe inferior d'una neuropatia cubital.",
+    "en": "Numbness of the medial forearm; it separates a C8–T1 or lower-plexus lesion from ulnar neuropathy."
+  },
+  "variantes": {
+    "es": "Sus ramas se solapan con las del cutáneo lateral del antebrazo y las del cutáneo posterior del antebrazo.",
+    "ca": "Les seves branques se solapen amb les del cutani lateral i les del cutani posterior de l'avantbraç.",
+    "en": "Its branches overlap with those of the lateral and posterior cutaneous nerves of the forearm."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-stewart-4"
+    ],
+    "revision": "borrador",
+    "nota": "Nervio sensitivo creado para alojar el territorio «cordón medial» del prototipo. La pos (0–760) es esquemática."
+  }
+}

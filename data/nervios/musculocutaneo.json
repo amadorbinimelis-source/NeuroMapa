@@ -1,0 +1,67 @@
+{
+  "id": "n-musculocutaneo",
+  "nombre": {
+    "es": "Nervio musculocutáneo",
+    "ca": "Nervi musculocutani",
+    "en": "Musculocutaneous nerve"
+  },
+  "origen": [
+    "pl-cordon-lateral"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6",
+    "r-c7"
+  ],
+  "segmentos": [
+    {
+      "id": "s-musculocutaneo",
+      "padre": null,
+      "nombre": {
+        "es": "N. musculocutáneo",
+        "ca": "N. musculocutani",
+        "en": "Musculocutaneous nerve"
+      },
+      "tipo": "mixto",
+      "desde": 0,
+      "hasta": 430
+    },
+    {
+      "id": "s-musculocutaneo-cutaneo-lateral",
+      "padre": "s-musculocutaneo",
+      "origenPos": 430,
+      "nombre": {
+        "es": "N. cutáneo lateral del antebrazo",
+        "ca": "N. cutani lateral de l'avantbraç",
+        "en": "Lateral cutaneous nerve of the forearm"
+      },
+      "tipo": "sensitivo",
+      "desde": 430,
+      "hasta": 790
+    }
+  ],
+  "descripcion": {
+    "es": "Rama terminal del cordón lateral. Perfora el coracobraquial, desciende entre bíceps y braquial y, lateral al tendón del bíceps, se hace superficial como n. cutáneo lateral del antebrazo, que da la sensibilidad de la cara lateral (radial) del antebrazo, anterior y posterior.",
+    "ca": "Branca terminal del fascicle lateral. Perfora el coracobraquial, descendeix entre el bíceps i el braquial i, lateral al tendó del bíceps, es fa superficial com a n. cutani lateral de l'avantbraç, que dona la sensibilitat de la cara lateral (radial) de l'avantbraç, anterior i posterior.",
+    "en": "Terminal branch of the lateral cord. It pierces coracobrachialis, descends between biceps and brachialis and, lateral to the biceps tendon, becomes superficial as the lateral cutaneous nerve of the forearm, which supplies the lateral (radial) forearm, anterior and posterior."
+  },
+  "signoClave": {
+    "es": "Flexión de codo y supinación débiles; reflejo bicipital disminuido.",
+    "ca": "Flexió de colze i supinació febles; reflex bicipital disminuït.",
+    "en": "Weak elbow flexion and supination; reduced biceps reflex."
+  },
+  "variantes": {
+    "es": "El braquial recibe a menudo un filete del radial en su porción lateral: la flexión de codo rara vez se pierde por completo.",
+    "ca": "El braquial rep sovint un filet del radial a la seva porció lateral: la flexió de colze rarament es perd del tot.",
+    "en": "Brachialis often receives a twig from the radial nerve to its lateral part, so elbow flexion is rarely lost completely."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7",
+      "f-stewart-4"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

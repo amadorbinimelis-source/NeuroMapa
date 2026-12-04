@@ -1,0 +1,2391 @@
+[
+  {
+    "id": "i-musculocutaneo-axila",
+    "nombre": {
+      "es": "Musculocutáneo en la axila y el hombro",
+      "ca": "Musculocutani a l'aixella i l'espatlla",
+      "en": "Musculocutaneous nerve at the axilla and shoulder"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-musculocutaneo",
+      "pos": 60,
+      "nivel": "axila"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Luxación anterior glenohumeral, cirugía de hombro (abordaje deltopectoral, Latarjet) o traumatismo directo.",
+      "ca": "Luxació anterior glenohumeral, cirurgia d'espatlla (abordatge deltopectoral, Latarjet) o traumatisme directe.",
+      "en": "Anterior glenohumeral dislocation, shoulder surgery (deltopectoral approach, Latarjet) or direct trauma."
+    },
+    "clinica": [
+      {
+        "es": "Flexión de codo y supinación débiles",
+        "ca": "Flexió de colze i supinació febles",
+        "en": "Weak elbow flexion and supination"
+      },
+      {
+        "es": "Reflejo bicipital disminuido",
+        "ca": "Reflex bicipital disminuït",
+        "en": "Reduced biceps reflex"
+      },
+      {
+        "es": "Hipoestesia en la cara lateral del antebrazo",
+        "ca": "Hipoestèsia a la cara lateral de l'avantbraç",
+        "en": "Numbness over the lateral forearm"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-flexion-codo-supinacion",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-bicipital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-sensibilidad-antebrazo-lateral",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-musculocutaneo-coracobraquial"
+    ],
+    "lamina": "lam-musculocutaneo-axila",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Diferénciala de una radiculopatía C5–C6: en la raíz también fallan deltoides, supraespinoso, infraespinoso y braquiorradial (radial), y el dermatoma C6 llega al pulgar.",
+      "ca": "Diferencia-la d'una radiculopatia C5–C6: a l'arrel també fallen el deltoide, el supraespinós, l'infraespinós i el braquioradial (radial), i el dermatoma C6 arriba al polze.",
+      "en": "Distinguish it from a C5–C6 radiculopathy: with the root lesion the deltoid, supraspinatus, infraspinatus and brachioradialis (radial) are also weak, and the C6 dermatome reaches the thumb."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-musculocutaneo-coracobraquial",
+    "nombre": {
+      "es": "Atrapamiento en el coracobraquial",
+      "ca": "Atrapament al coracobraquial",
+      "en": "Entrapment in coracobrachialis"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-musculocutaneo",
+      "pos": 115,
+      "nivel": "axila"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión al perforar el coracobraquial: hipertrofia o esfuerzo repetido (pesas, remo, lanzadores).",
+      "ca": "Compressió en perforar el coracobraquial: hipertròfia o esforç repetit (peses, rem, llançadors).",
+      "en": "Compression where the nerve pierces coracobrachialis: hypertrophy or repetitive effort (weightlifting, rowing, throwers)."
+    },
+    "clinica": [
+      {
+        "es": "Debilidad de bíceps y braquial",
+        "ca": "Feblesa del bíceps i del braquial",
+        "en": "Weak biceps and brachialis"
+      },
+      {
+        "es": "Coracobraquial preservado",
+        "ca": "Coracobraquial preservat",
+        "en": "Coracobrachialis spared"
+      },
+      {
+        "es": "Parestesias en la cara lateral del antebrazo",
+        "ca": "Parestèsies a la cara lateral de l'avantbraç",
+        "en": "Tingling over the lateral forearm"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-flexion-codo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-palpacion-coracobraquial",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-musculocutaneo-axila"
+    ],
+    "lamina": "lam-musculocutaneo-coracobraquial",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "El coracobraquial suele preservarse porque su rama nace antes de que el nervio lo perfore.",
+      "ca": "El coracobraquial sol preservar-se perquè la seva branca neix abans que el nervi el perfori.",
+      "en": "Coracobrachialis is usually spared because its branch arises before the nerve pierces the muscle."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-cutaneo-lateral-antebrazo-codo",
+    "nombre": {
+      "es": "N. cutáneo lateral del antebrazo en el codo",
+      "ca": "N. cutani lateral de l'avantbraç al colze",
+      "en": "Lateral cutaneous nerve of the forearm at the elbow"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-musculocutaneo-cutaneo-lateral",
+      "pos": 455,
+      "nivel": "codo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión entre el tendón del bíceps y la fascia braquial (extensión de codo con pronación repetida: tenis, natación) o lesión por venopunción en la flexura.",
+      "ca": "Compressió entre el tendó del bíceps i la fàscia braquial (extensió de colze amb pronació repetida: tennis, natació) o lesió per venopunció a la flexura.",
+      "en": "Compression between the biceps tendon and the brachial fascia (repeated elbow extension with pronation: tennis, swimming) or injury from venepuncture at the elbow crease."
+    },
+    "clinica": [
+      {
+        "es": "Dolor o disestesia en la cara lateral del antebrazo",
+        "ca": "Dolor o disestèsia a la cara lateral de l'avantbraç",
+        "en": "Pain or dysaesthesia over the lateral forearm"
+      },
+      {
+        "es": "Sin déficit motor; reflejo bicipital normal",
+        "ca": "Sense dèficit motor; reflex bicipital normal",
+        "en": "No motor deficit; normal biceps reflex"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-tinel-cutaneo-lateral-antebrazo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-extension-pronacion-codo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-wartenberg"
+    ],
+    "lamina": "lam-cutaneo-lateral-antebrazo-codo",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Puramente sensitivo. Diferéncialo de C6 (incluye pulgar e índice) y del radial superficial (dorso radial de la mano).",
+      "ca": "Purament sensitiu. Diferencia'l de C6 (inclou polze i índex) i del radial superficial (dors radial de la mà).",
+      "en": "Purely sensory. Distinguish it from C6 (includes thumb and index) and from the superficial radial nerve (radial dorsum of the hand)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-axilar-luxacion-anterior",
+    "nombre": {
+      "es": "Luxación anterior glenohumeral",
+      "ca": "Luxació anterior glenohumeral",
+      "en": "Anterior glenohumeral dislocation"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-axilar",
+      "pos": 90,
+      "nivel": "axila"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Estiramiento del nervio durante la luxación o su reducción; también compresión axilar por muletas.",
+      "ca": "Estirament del nervi durant la luxació o la seva reducció; també compressió axil·lar per crosses.",
+      "en": "Stretch of the nerve during dislocation or its reduction; also axillary compression from crutches."
+    },
+    "clinica": [
+      {
+        "es": "Abducción y rotación externa débiles",
+        "ca": "Abducció i rotació externa febles",
+        "en": "Weak abduction and external rotation"
+      },
+      {
+        "es": "Atrofia del deltoides: hombro «cuadrado»",
+        "ca": "Atròfia del deltoide: espatlla «quadrada»",
+        "en": "Deltoid wasting: \"squared-off\" shoulder"
+      },
+      {
+        "es": "Hipoestesia en «parche de sargento»",
+        "ca": "Hipoestèsia en «pegat de sergent»",
+        "en": "Numbness in the \"sergeant's patch\""
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abduccion-hombro-90",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-lag-extension-deltoides",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-sensibilidad-parche-sargento",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-axilar-fractura-cuello-quirurgico"
+    ],
+    "lamina": "lam-axilar-luxacion-anterior",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Diferénciala de C5 (supraespinoso, infraespinoso y bíceps también débiles, reflejo bicipital disminuido) y de la rotura del manguito (sensibilidad normal).",
+      "ca": "Diferencia-la de C5 (supraespinós, infraespinós i bíceps també febles, reflex bicipital disminuït) i de la ruptura del manegot (sensibilitat normal).",
+      "en": "Distinguish it from C5 (supraspinatus, infraspinatus and biceps also weak, reduced biceps reflex) and from a rotator cuff tear (normal sensation)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "i-espacio-cuadrilatero",
+    "nombre": {
+      "es": "Síndrome del espacio cuadrilátero",
+      "ca": "Síndrome de l'espai quadrilàter",
+      "en": "Quadrilateral space syndrome"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-axilar",
+      "pos": 190,
+      "nivel": "axila"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Bandas fibrosas, hipertrofia de redondo mayor o menor o quiste paralabral; deportistas que trabajan por encima de la cabeza (lanzadores, voleibol). Puede comprimir también la a. circunfleja humeral posterior.",
+      "ca": "Bandes fibroses, hipertròfia del rodó major o menor o quist paralabral; esportistes que treballen per sobre del cap (llançadors, voleibol). Pot comprimir també l'a. circumflexa humeral posterior.",
+      "en": "Fibrous bands, teres major or minor hypertrophy or a paralabral cyst; overhead athletes (throwers, volleyball). It may also compress the posterior circumflex humeral artery."
+    },
+    "clinica": [
+      {
+        "es": "Dolor posterior de hombro mal localizado",
+        "ca": "Dolor posterior d'espatlla mal localitzat",
+        "en": "Poorly localised posterior shoulder pain"
+      },
+      {
+        "es": "Empeora en abducción y rotación externa (posición de lanzamiento)",
+        "ca": "Empitjora en abducció i rotació externa (posició de llançament)",
+        "en": "Worse in abduction and external rotation (throwing position)"
+      },
+      {
+        "es": "Debilidad variable de abducción y rotación externa; parestesias en la cara lateral del brazo",
+        "ca": "Feblesa variable d'abducció i rotació externa; parestèsies a la cara lateral del braç",
+        "en": "Variable weakness of abduction and external rotation; tingling over the lateral arm"
+      },
+      {
+        "es": "Prueba de imagen: en la RM, edema o atrofia del redondo menor",
+        "ca": "Prova d'imatge: a la RM, edema o atròfia del rodó menor",
+        "en": "Imaging: oedema or atrophy of teres minor on MRI"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abd-re-mantenida",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-palpacion-espacio-cuadrilatero",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-axilar-rama-posterior"
+    ],
+    "lamina": "lam-espacio-cuadrilatero",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "A menudo la única denervación visible en la RM es la del redondo menor.",
+      "ca": "Sovint l'única denervació visible a la RM és la del rodó menor.",
+      "en": "Often the only denervation visible on MRI is in teres minor."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "i-axilar-fractura-cuello-quirurgico",
+    "nombre": {
+      "es": "Fractura del cuello quirúrgico del húmero",
+      "ca": "Fractura del coll quirúrgic de l'húmer",
+      "en": "Fracture of the surgical neck of the humerus"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-axilar",
+      "pos": 240,
+      "nivel": "axila"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Fractura del húmero proximal, osteosíntesis o artroplastia.",
+      "ca": "Fractura de l'húmer proximal, osteosíntesi o artroplàstia.",
+      "en": "Proximal humerus fracture, internal fixation or arthroplasty."
+    },
+    "clinica": [
+      {
+        "es": "Déficit del deltoides y del redondo menor",
+        "ca": "Dèficit del deltoide i del rodó menor",
+        "en": "Deltoid and teres minor deficit"
+      },
+      {
+        "es": "Hipoestesia en parche de sargento",
+        "ca": "Hipoestèsia al pegat de sergent",
+        "en": "Numbness in the sergeant's patch"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-sensibilidad-parche-sargento",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-axilar-luxacion-anterior"
+    ],
+    "lamina": "lam-axilar-fractura-cuello-quirurgico",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "En una fractura dolorosa no se puede valorar la abducción: la sensibilidad lateral del brazo es el dato más fiable. Explórala antes y después de cualquier manipulación.",
+      "ca": "En una fractura dolorosa no es pot valorar l'abducció: la sensibilitat lateral del braç és la dada més fiable. Explora-la abans i després de qualsevol manipulació.",
+      "en": "In a painful fracture abduction cannot be assessed, so lateral arm sensation is the most reliable sign. Check it before and after any manipulation."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "i-axilar-rama-posterior",
+    "nombre": {
+      "es": "Compresión de la rama posterior del axilar",
+      "ca": "Compressió de la branca posterior de l'axil·lar",
+      "en": "Compression of the posterior branch of the axillary nerve"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-axilar-posterior",
+      "pos": 282,
+      "nivel": "brazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión selectiva de la rama posterior en el espacio cuadrilátero o por hipertrofia del redondo menor.",
+      "ca": "Compressió selectiva de la branca posterior a l'espai quadrilàter o per hipertròfia del rodó menor.",
+      "en": "Selective compression of the posterior branch in the quadrilateral space or from teres minor hypertrophy."
+    },
+    "clinica": [
+      {
+        "es": "Rotación externa débil",
+        "ca": "Rotació externa feble",
+        "en": "Weak external rotation"
+      },
+      {
+        "es": "Deltoides anterior y medio normales",
+        "ca": "Deltoide anterior i mitjà normals",
+        "en": "Normal anterior and middle deltoid"
+      },
+      {
+        "es": "Posible hipoestesia del parche de sargento",
+        "ca": "Possible hipoestèsia del pegat de sergent",
+        "en": "Possible numbness in the sergeant's patch"
+      },
+      {
+        "es": "Prueba de imagen: en la RM, atrofia aislada del redondo menor",
+        "ca": "Prova d'imatge: a la RM, atròfia aïllada del rodó menor",
+        "en": "Imaging: isolated teres minor atrophy on MRI"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-rotacion-externa-hombro",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-espacio-cuadrilatero"
+    ],
+    "lamina": "lam-axilar-rama-posterior",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Diferencial con la patología del manguito: el infraespinoso (n. supraescapular) también hace rotación externa; explórala a 90° de abducción, donde predomina el redondo menor.",
+      "ca": "Diferencial amb la patologia del manegot: l'infraespinós (n. supraescapular) també fa rotació externa; explora-la a 90° d'abducció, on predomina el rodó menor.",
+      "en": "Differential with rotator cuff pathology: infraspinatus (suprascapular nerve) also rotates externally; test at 90° abduction, where teres minor dominates."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "i-axilar-rama-anterior-transdeltoidea",
+    "nombre": {
+      "es": "Rama anterior del axilar: abordaje transdeltoideo o inyección",
+      "ca": "Branca anterior de l'axil·lar: abordatge transdeltoïdal o injecció",
+      "en": "Anterior branch of the axillary nerve: transdeltoid approach or injection"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-axilar-anterior",
+      "pos": 370,
+      "nivel": "brazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "La rama anterior cruza a unos 5–7 cm bajo el acromion; se lesiona al dividir el deltoides en abordajes laterales o con inyecciones intramusculares bajas.",
+      "ca": "La branca anterior creua a uns 5–7 cm sota l'acromi; es lesiona en dividir el deltoide en abordatges laterals o amb injeccions intramusculars baixes.",
+      "en": "The anterior branch crosses about 5–7 cm below the acromion; it is injured when the deltoid is split in lateral approaches or by low intramuscular injections."
+    },
+    "clinica": [
+      {
+        "es": "Denervación de las fibras anteriores distal a la lesión",
+        "ca": "Denervació de les fibres anteriors distal a la lesió",
+        "en": "Denervation of the anterior fibres distal to the lesion"
+      },
+      {
+        "es": "Sensibilidad preservada",
+        "ca": "Sensibilitat preservada",
+        "en": "Sensation preserved"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-flexion-hombro",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-palpacion-deltoides-anterior",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [],
+    "lamina": "lam-axilar-rama-anterior-transdeltoidea",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Lesión parcial distal: las fibras medias pueden conservarse según el punto exacto.",
+      "ca": "Lesió parcial distal: les fibres mitjanes es poden conservar segons el punt exacte.",
+      "en": "Partial distal lesion: the middle fibres may be spared depending on the exact site."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "i-mediano-brazo",
+    "nombre": {
+      "es": "Mediano en el brazo: compresión o herida",
+      "ca": "Mitjà al braç: compressió o ferida",
+      "en": "Median nerve in the arm: compression or wound"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-mediano",
+      "pos": 180,
+      "nivel": "brazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión externa en el brazo (parálisis «de luna de miel» por apoyo de la cabeza de la pareja, torniquete), heridas o lesiones vasculares.",
+      "ca": "Compressió externa al braç (paràlisi «de lluna de mel» pel recolzament del cap de la parella, torniquet), ferides o lesions vasculars.",
+      "en": "External compression in the arm (\"honeymoon palsy\" from a partner's head resting on it, tourniquet), wounds or vascular injuries."
+    },
+    "clinica": [
+      {
+        "es": "Pronación débil; mano de bendición al intentar cerrar el puño",
+        "ca": "Pronació feble; mà de benedicció en intentar tancar el puny",
+        "en": "Weak pronation; hand of benediction when trying to make a fist"
+      },
+      {
+        "es": "Hipoestesia de la palma lateral y 3½ dedos, incluida la eminencia tenar",
+        "ca": "Hipoestèsia del palmell lateral i 3½ dits, inclosa l'eminència tenar",
+        "en": "Numbness of the lateral palm and 3½ digits, including the thenar eminence"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-mano-bendicion",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-pronacion-resistida",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-signo-o",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-carpiano"
+    ],
+    "lamina": "lam-mediano-brazo",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "A diferencia del túnel carpiano, afecta a pronadores, flexores largos y rama cutánea palmar.",
+      "ca": "A diferència del túnel carpià, afecta els pronadors, els flexors llargs i la branca cutània palmar.",
+      "en": "Unlike carpal tunnel syndrome, it affects the pronators, the long flexors and the palmar cutaneous branch."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-ligamento-struthers",
+    "nombre": {
+      "es": "Proceso supracondíleo y ligamento de Struthers",
+      "ca": "Procés supracondili i lligament de Struthers",
+      "en": "Supracondylar process and ligament of Struthers"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-mediano",
+      "pos": 360,
+      "nivel": "brazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Espolón supracondíleo (~1 % de la población) unido al epicóndilo medial por el ligamento de Struthers, unos 5 cm proximal a él. Puede comprimir también la arteria braquial.",
+      "ca": "Esperó supracondili (~1 % de la població) unit a l'epicòndil medial pel lligament de Struthers, uns 5 cm proximal a aquest. Pot comprimir també l'artèria braquial.",
+      "en": "Supracondylar spur (~1 % of people) joined to the medial epicondyle by the ligament of Struthers, about 5 cm above it. It may also compress the brachial artery."
+    },
+    "clinica": [
+      {
+        "es": "Como un síndrome del pronador, pero con el pronador redondo débil",
+        "ca": "Com una síndrome del pronador, però amb el pronador rodó feble",
+        "en": "Like pronator syndrome, but with a weak pronator teres"
+      },
+      {
+        "es": "Posible alteración del pulso radial en extensión y supinación",
+        "ca": "Possible alteració del pols radial en extensió i supinació",
+        "en": "Possible change in the radial pulse in extension and supination"
+      },
+      {
+        "es": "Prueba de imagen: en la radiografía lateral del húmero distal se ve el espolón supracondíleo",
+        "ca": "Prova d'imatge: a la radiografia lateral de l'húmer distal es veu l'esperó supracondili",
+        "en": "Imaging: the supracondylar spur is seen on a lateral X-ray of the distal humerus"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-palpacion-proceso-supracondileo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-pronacion-resistida",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-sindrome-pronador",
+      "i-lacertus-fibrosus"
+    ],
+    "lamina": "lam-ligamento-struthers",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Es la única compresión del mediano en el codo que afecta al pronador redondo.",
+      "ca": "És l'única compressió del mitjà al colze que afecta el pronador rodó.",
+      "en": "It is the only median nerve compression at the elbow that affects pronator teres."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: la cifra «~1 % de la población» viene del prototipo sin fuente concreta (regla 4). Confirmar con Stewart o quitarla."
+    }
+  },
+  {
+    "id": "i-lacertus-fibrosus",
+    "nombre": {
+      "es": "Lacertus fibrosus (aponeurosis bicipital)",
+      "ca": "Lacertus fibrosus (aponeurosi bicipital)",
+      "en": "Lacertus fibrosus (bicipital aponeurosis)"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-mediano",
+      "pos": 432,
+      "nivel": "codo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "La aponeurosis bicipital tensa comprime el nervio en la fosa cubital; esfuerzos repetidos de flexión y pronación.",
+      "ca": "L'aponeurosi bicipital tensa comprimeix el nervi a la fossa cubital; esforços repetits de flexió i pronació.",
+      "en": "A tight bicipital aponeurosis compresses the nerve in the cubital fossa; repeated flexion–pronation effort."
+    },
+    "clinica": [
+      {
+        "es": "Dolor en la cara anterior del antebrazo proximal",
+        "ca": "Dolor a la cara anterior de l'avantbraç proximal",
+        "en": "Pain over the anterior proximal forearm"
+      },
+      {
+        "es": "Debilidad variable del flexor radial del carpo, flexor común superficial, flexor largo del pulgar y flexor común profundo del índice, con pronador redondo preservado",
+        "ca": "Feblesa variable del flexor radial del carp, el flexor superficial dels dits, el flexor llarg del polze i el flexor profund de l'índex, amb el pronador rodó preservat",
+        "en": "Variable weakness of flexor carpi radialis, flexor digitorum superficialis, flexor pollicis longus and index profundus, with pronator teres spared"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-lacertus-flexion-supinacion",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-scratch-collapse",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-fuerza-flp-fcp-indice",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-sindrome-pronador",
+      "i-ligamento-struthers"
+    ],
+    "lamina": "lam-lacertus-fibrosus",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Muchos «síndromes del pronador» son en realidad compresiones en el lacertus.",
+      "ca": "Moltes «síndromes del pronador» són en realitat compressions al lacertus.",
+      "en": "Many cases of \"pronator syndrome\" are actually compressions at the lacertus."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: con pos 432 la lesión queda distal a la rama del pronador redondo (415) y proximal a la del flexor radial del carpo (450), así que el motor marcará como afectados FRC, palmar largo, FCS y todo el interóseo anterior; la clínica dice «debilidad variable»."
+    }
+  },
+  {
+    "id": "i-sindrome-pronador",
+    "nombre": {
+      "es": "Síndrome del pronador redondo",
+      "ca": "Síndrome del pronador rodó",
+      "en": "Pronator teres syndrome"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-mediano",
+      "pos": 470,
+      "nivel": "codo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión entre las cabezas humeral y cubital del pronador (hipertrofia, bandas fibrosas); pronación repetida.",
+      "ca": "Compressió entre els caps humeral i cubital del pronador (hipertròfia, bandes fibroses); pronació repetida.",
+      "en": "Compression between the humeral and ulnar heads of pronator teres (hypertrophy, fibrous bands); repetitive pronation."
+    },
+    "clinica": [
+      {
+        "es": "Dolor y parestesias en el antebrazo proximal y 3½ dedos",
+        "ca": "Dolor i parestèsies a l'avantbraç proximal i 3½ dits",
+        "en": "Pain and tingling in the proximal forearm and 3½ digits"
+      },
+      {
+        "es": "Hipoestesia también en la eminencia tenar (rama cutánea palmar)",
+        "ca": "Hipoestèsia també a l'eminència tenar (branca cutània palmar)",
+        "en": "Numbness also over the thenar eminence (palmar cutaneous branch)"
+      },
+      {
+        "es": "Síntomas con la actividad, sin el despertar nocturno típico",
+        "ca": "Símptomes amb l'activitat, sense el despertar nocturn típic",
+        "en": "Symptoms with activity, without the typical night waking"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-pronacion-resistida-codo-extendido",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-tinel-pronador",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-compresion-pronador",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-carpiano",
+      "i-lacertus-fibrosus"
+    ],
+    "lamina": "lam-sindrome-pronador",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Clave frente al túnel carpiano: hipoestesia tenar y Phalen y Tinel de muñeca negativos.",
+      "ca": "Clau davant del túnel carpià: hipoestèsia tenar i Phalen i Tinel de canell negatius.",
+      "en": "Key against carpal tunnel syndrome: thenar numbness with negative Phalen and wrist Tinel."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-arcada-fcs",
+    "nombre": {
+      "es": "Arcada del flexor común superficial de los dedos",
+      "ca": "Arcada del flexor superficial dels dits",
+      "en": "Flexor digitorum superficialis arch"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-mediano",
+      "pos": 505,
+      "nivel": "antebrazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Arco fibroso proximal del flexor común superficial de los dedos (arcada sublimis).",
+      "ca": "Arc fibrós proximal del flexor superficial dels dits (arcada sublimis).",
+      "en": "Proximal fibrous arch of flexor digitorum superficialis (sublimis arch)."
+    },
+    "clinica": [
+      {
+        "es": "Clínica similar al síndrome del pronador",
+        "ca": "Clínica similar a la síndrome del pronador",
+        "en": "Presentation similar to pronator syndrome"
+      },
+      {
+        "es": "Síntomas con la flexión resistida de los dedos",
+        "ca": "Símptomes amb la flexió resistida dels dits",
+        "en": "Symptoms on resisted finger flexion"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-flexion-fcs-tercer-dedo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-sindrome-pronador"
+    ],
+    "lamina": "lam-arcada-fcs",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Según el punto de origen del interóseo anterior, este también puede afectarse aquí.",
+      "ca": "Segons el punt d'origen de l'interossi anterior, aquest també es pot afectar aquí.",
+      "en": "Depending on where the anterior interosseous nerve arises, it may also be affected here."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: con pos 505 la lesión es distal al origen del interóseo anterior (478), así que el motor no lo afectará, aunque la perla dice que puede afectarse."
+    }
+  },
+  {
+    "id": "i-interoseo-anterior",
+    "nombre": {
+      "es": "Síndrome del interóseo anterior (Kiloh-Nevin)",
+      "ca": "Síndrome de l'interossi anterior (Kiloh-Nevin)",
+      "en": "Anterior interosseous syndrome (Kiloh-Nevin)"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-interoseo-anterior",
+      "pos": 540,
+      "nivel": "antebrazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión por la cabeza profunda del pronador, la arcada del flexor común superficial, la cabeza accesoria del flexor largo del pulgar (músculo de Gantzer) o vasos; también neuritis braquial (Parsonage-Turner).",
+      "ca": "Compressió pel cap profund del pronador, l'arcada del flexor superficial dels dits, el cap accessori del flexor llarg del polze (múscul de Gantzer) o vasos; també neuritis braquial (Parsonage-Turner).",
+      "en": "Compression by the deep head of pronator teres, the superficialis arch, the accessory head of flexor pollicis longus (Gantzer's muscle) or vessels; also brachial neuritis (Parsonage-Turner)."
+    },
+    "clinica": [
+      {
+        "es": "No puede hacer la «O» con pulgar e índice (pinza en lágrima)",
+        "ca": "No pot fer la «O» amb el polze i l'índex (pinça en llàgrima)",
+        "en": "Cannot make an \"O\" with thumb and index (teardrop pinch)"
+      },
+      {
+        "es": "Debilidad del flexor largo del pulgar, flexor común profundo II–III y pronador cuadrado",
+        "ca": "Feblesa del flexor llarg del polze, el flexor profund II–III i el pronador quadrat",
+        "en": "Weakness of flexor pollicis longus, flexor digitorum profundus II–III and pronator quadratus"
+      },
+      {
+        "es": "Sin alteración sensitiva",
+        "ca": "Sense alteració sensitiva",
+        "en": "No sensory change"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-signo-o",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-pronacion-codo-flexionado",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-tenodesis",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [],
+    "lamina": "lam-interoseo-anterior",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Puramente motor. Si empieza bruscamente tras un dolor de hombro, sospecha Parsonage-Turner. Diferéncialo de la rotura del flexor largo del pulgar: la tenodesis se conserva en la lesión nerviosa.",
+      "ca": "Purament motor. Si comença bruscament després d'un dolor d'espatlla, sospita Parsonage-Turner. Diferencia'l de la ruptura del flexor llarg del polze: la tenodesi es conserva en la lesió nerviosa.",
+      "en": "Purely motor. If it starts suddenly after shoulder pain, suspect Parsonage-Turner. Distinguish it from flexor pollicis longus rupture: tenodesis is preserved in the nerve lesion."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-tunel-carpiano",
+    "nombre": {
+      "es": "Síndrome del túnel carpiano",
+      "ca": "Síndrome del túnel carpià",
+      "en": "Carpal tunnel syndrome"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-mediano",
+      "pos": 795,
+      "nivel": "muneca"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Aumento de presión bajo el ligamento transverso del carpo: flexoextensión repetida, embarazo, diabetes, hipotiroidismo, artritis reumatoide, fractura de radio distal.",
+      "ca": "Augment de pressió sota el lligament transvers del carp: flexoextensió repetida, embaràs, diabetis, hipotiroïdisme, artritis reumatoide, fractura del radi distal.",
+      "en": "Raised pressure under the transverse carpal ligament: repetitive flexion–extension, pregnancy, diabetes, hypothyroidism, rheumatoid arthritis, distal radius fracture."
+    },
+    "clinica": [
+      {
+        "es": "Parestesias nocturnas en los 3½ dedos radiales que despiertan; alivio al sacudir la mano",
+        "ca": "Parestèsies nocturnes als 3½ dits radials que desperten; alleujament en sacsejar la mà",
+        "en": "Night-time tingling in the radial 3½ digits that wakes the person; relief from shaking the hand"
+      },
+      {
+        "es": "Eminencia tenar con sensibilidad conservada",
+        "ca": "Eminència tenar amb sensibilitat conservada",
+        "en": "Thenar eminence sensation preserved"
+      },
+      {
+        "es": "Fases avanzadas: atrofia tenar y abducción palmar del pulgar débil",
+        "ca": "Fases avançades: atròfia tenar i abducció palmar del polze feble",
+        "en": "Advanced stages: thenar wasting and weak palmar abduction of the thumb"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-phalen",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-phalen-invertido",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-tinel-carpo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-durkan",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-diagrama-katz",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-sindrome-pronador",
+      "i-mediano-rama-recurrente"
+    ],
+    "lamina": "lam-tunel-carpiano",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "La rama cutánea palmar nace antes del túnel: si la sensibilidad tenar está alterada, busca una lesión más proximal (pronador) o radicular (C6).",
+      "ca": "La branca cutània palmar neix abans del túnel: si la sensibilitat tenar està alterada, busca una lesió més proximal (pronador) o radicular (C6).",
+      "en": "The palmar cutaneous branch arises before the tunnel: if thenar sensation is altered, look for a more proximal (pronator) or root (C6) lesion."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "Las cifras de Se/Sp/LR de Phalen, Tinel y Durkan quedan en null: falta la fuente concreta (Cleland o una revisión sistemática con DOI)."
+    }
+  },
+  {
+    "id": "i-mediano-rama-recurrente",
+    "nombre": {
+      "es": "Rama motora recurrente del mediano",
+      "ca": "Branca motora recurrent del mitjà",
+      "en": "Recurrent motor branch of the median nerve"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-mediano-recurrente",
+      "pos": 865,
+      "nivel": "mano"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Variante transligamentosa, cortes o traumatismos en la eminencia tenar, quistes; riesgo en la cirugía del túnel carpiano.",
+      "ca": "Variant translligamentosa, talls o traumatismes a l'eminència tenar, quists; risc en la cirurgia del túnel carpià.",
+      "en": "Transligamentous variant, cuts or trauma to the thenar eminence, cysts; at risk in carpal tunnel surgery."
+    },
+    "clinica": [
+      {
+        "es": "Atrofia y debilidad tenar aisladas (abductor corto, oponente y flexor corto superficial del pulgar)",
+        "ca": "Atròfia i feblesa tenar aïllades (abductor curt, oponent i flexor curt superficial del polze)",
+        "en": "Isolated thenar wasting and weakness (abductor pollicis brevis, opponens and superficial flexor pollicis brevis)"
+      },
+      {
+        "es": "Sin alteración sensitiva",
+        "ca": "Sense alteració sensitiva",
+        "en": "No sensory change"
+      },
+      {
+        "es": "Lumbricales I–II preservados",
+        "ca": "Lumbricals I–II preservats",
+        "en": "Lumbricals I–II spared"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abduccion-palmar-pulgar",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-oposicion-pulgar",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-carpiano"
+    ],
+    "lamina": "lam-mediano-rama-recurrente",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Atrofia tenar sin déficit sensitivo: diferencial con C8–T1 y desfiladero torácico (también hay intrínsecos cubitales débiles) y con ELA.",
+      "ca": "Atròfia tenar sense dèficit sensitiu: diferencial amb C8–T1 i desfilader toràcic (també hi ha intrínsecs cubitals febles) i amb ELA.",
+      "en": "Thenar wasting without sensory loss: differential with C8–T1 and thoracic outlet (ulnar intrinsics also weak) and with ALS."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: tipo «traumática» elegido en la migración (mezcla variante anatómica, traumatismo y quistes)."
+    }
+  },
+  {
+    "id": "i-mediano-digital",
+    "nombre": {
+      "es": "Neuropatía digital del mediano",
+      "ca": "Neuropatia digital del mitjà",
+      "en": "Median digital neuropathy"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-mediano",
+      "pos": 905,
+      "nivel": "mano"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión o traumatismo de un nervio digital palmar: herramientas, pulgar del jugador de bolos, cicatrices.",
+      "ca": "Compressió o traumatisme d'un nervi digital palmar: eines, polze del jugador de bitlles, cicatrius.",
+      "en": "Compression or trauma of a palmar digital nerve: tools, bowler's thumb, scars."
+    },
+    "clinica": [
+      {
+        "es": "Hipoestesia en el borde de un solo dedo",
+        "ca": "Hipoestèsia a la vora d'un sol dit",
+        "en": "Numbness along the edge of a single finger"
+      },
+      {
+        "es": "Sin déficit motor",
+        "ca": "Sense dèficit motor",
+        "en": "No motor deficit"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-tinel-digital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-discriminacion-dos-puntos",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [],
+    "lamina": "lam-mediano-digital",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Distribución en un hemidedo: nunca es radicular.",
+      "ca": "Distribució en un hemidit: mai no és radicular.",
+      "en": "Half-finger distribution: never radicular."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el modelo trata los nervios digitales como un solo territorio; el motor marcará los 3½ dedos aunque la lesión real afecte a un solo borde."
+    }
+  },
+  {
+    "id": "i-arcada-struthers-cubital",
+    "nombre": {
+      "es": "Arcada de Struthers (cubital)",
+      "ca": "Arcada de Struthers (cubital)",
+      "en": "Arcade of Struthers (ulnar)"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-cubital",
+      "pos": 330,
+      "nivel": "brazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Banda fascial unos 8 cm proximal al epicóndilo medial. Relevante sobre todo tras una transposición anterior en la que no se liberó.",
+      "ca": "Banda fascial uns 8 cm proximal a l'epicòndil medial. Rellevant sobretot després d'una transposició anterior en què no es va alliberar.",
+      "en": "Fascial band about 8 cm above the medial epicondyle. Relevant mainly after an anterior transposition in which it was not released."
+    },
+    "clinica": [
+      {
+        "es": "Clínica de neuropatía cubital en el codo",
+        "ca": "Clínica de neuropatia cubital al colze",
+        "en": "Picture of ulnar neuropathy at the elbow"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-tinel-arcada-struthers",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-cubital"
+    ],
+    "lamina": "lam-arcada-struthers-cubital",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Causa clásica de fracaso de la transposición si no se libera.",
+      "ca": "Causa clàssica de fracàs de la transposició si no s'allibera.",
+      "en": "A classic cause of failed transposition if not released."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-surco-retroepitroclear",
+    "nombre": {
+      "es": "Surco retroepitroclear",
+      "ca": "Solc retroepitroclear",
+      "en": "Retroepicondylar groove"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-cubital",
+      "pos": 410,
+      "nivel": "codo"
+    },
+    "preservaFrecuente": [
+      "m-flexor-cubital-carpo"
+    ],
+    "etiologia": {
+      "es": "Apoyo prolongado del codo, subluxación del nervio, artrosis, cúbito valgo (parálisis cubital tardía).",
+      "ca": "Recolzament prolongat del colze, subluxació del nervi, artrosi, colze valg (paràlisi cubital tardana).",
+      "en": "Prolonged leaning on the elbow, nerve subluxation, osteoarthritis, cubitus valgus (tardy ulnar palsy)."
+    },
+    "clinica": [
+      {
+        "es": "Parestesias en el 4.º–5.º dedos y el borde cubital de la mano, palmar y dorsal",
+        "ca": "Parestèsies al 4t–5è dits i la vora cubital de la mà, palmar i dorsal",
+        "en": "Tingling in the ring and little fingers and the ulnar border of the hand, palmar and dorsal"
+      },
+      {
+        "es": "Intrínsecos débiles: Froment, Wartenberg, garra leve",
+        "ca": "Intrínsecs febles: Froment, Wartenberg, urpa lleu",
+        "en": "Weak intrinsics: Froment, Wartenberg, mild claw"
+      },
+      {
+        "es": "Flexor común profundo IV–V débil",
+        "ca": "Flexor profund IV–V feble",
+        "en": "Weak flexor digitorum profundus IV–V"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-flexion-codo-mantenida",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-tinel-retroepitroclear",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-froment",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-wartenberg",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-cross-finger",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-cubital",
+      "i-guyon-zona-1"
+    ],
+    "lamina": "lam-surco-retroepitroclear",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Afecta a la rama cutánea dorsal (dorso cubital de la mano): lo distingue de Guyon. El flexor cubital del carpo se respeta a menudo por la disposición de sus fascículos.",
+      "ca": "Afecta la branca cutània dorsal (dors cubital de la mà): la distingeix de Guyon. El flexor cubital del carp es respecta sovint per la disposició dels seus fascicles.",
+      "en": "It affects the dorsal cutaneous branch (ulnar dorsum of the hand), which distinguishes it from Guyon's canal. Flexor carpi ulnaris is often spared because of its fascicular arrangement."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-tunel-cubital",
+    "nombre": {
+      "es": "Síndrome del túnel cubital",
+      "ca": "Síndrome del túnel cubital",
+      "en": "Cubital tunnel syndrome"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-cubital",
+      "pos": 440,
+      "nivel": "codo"
+    },
+    "preservaFrecuente": [
+      "m-flexor-cubital-carpo"
+    ],
+    "etiologia": {
+      "es": "Ligamento arcuato de Osborne entre las cabezas del flexor cubital del carpo; la presión intraneural aumenta mucho en flexión de codo (lanzadores, dormir con el codo flexionado, uso del teléfono).",
+      "ca": "Lligament arcuat d'Osborne entre els caps del flexor cubital del carp; la pressió intraneural augmenta molt en flexió de colze (llançadors, dormir amb el colze flexionat, ús del telèfon).",
+      "en": "Osborne's arcuate ligament between the heads of flexor carpi ulnaris; intraneural pressure rises sharply with elbow flexion (throwers, sleeping with the elbow bent, phone use)."
+    },
+    "clinica": [
+      {
+        "es": "Parestesias en el 4.º–5.º dedos y el dorso cubital de la mano",
+        "ca": "Parestèsies al 4t–5è dits i el dors cubital de la mà",
+        "en": "Tingling in the ring and little fingers and the ulnar dorsum of the hand"
+      },
+      {
+        "es": "Debilidad de intrínsecos y flexor común profundo IV–V",
+        "ca": "Feblesa dels intrínsecs i del flexor profund IV–V",
+        "en": "Weakness of the intrinsics and flexor digitorum profundus IV–V"
+      },
+      {
+        "es": "Peor con el codo flexionado",
+        "ca": "Pitjor amb el colze flexionat",
+        "en": "Worse with the elbow flexed"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-flexion-codo-presion",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-tinel-tunel-cubital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-froment",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-wartenberg",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-surco-retroepitroclear",
+      "i-guyon-zona-1",
+      "i-aponeurosis-flexor-pronadora"
+    ],
+    "lamina": "lam-tunel-cubital",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Explora la cara medial del antebrazo: si está alterada (n. cutáneo medial del antebrazo), piensa en C8–T1 o en el desfiladero torácico, no en el cubital.",
+      "ca": "Explora la cara medial de l'avantbraç: si està alterada (n. cutani medial de l'avantbraç), pensa en C8–T1 o en el desfilader toràcic, no en el cubital.",
+      "en": "Test the medial forearm: if it is affected (medial cutaneous nerve of the forearm), think of C8–T1 or thoracic outlet, not the ulnar nerve."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: con pos 440 la lesión es proximal a la rama del flexor cubital del carpo (448), así que el motor lo marca afectado y «preservaFrecuente» lo pasa a «a menudo preservado», como el prototipo."
+    }
+  },
+  {
+    "id": "i-aponeurosis-flexor-pronadora",
+    "nombre": {
+      "es": "Aponeurosis profunda flexor-pronadora",
+      "ca": "Aponeurosi profunda flexora-pronadora",
+      "en": "Deep flexor-pronator aponeurosis"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-cubital",
+      "pos": 470,
+      "nivel": "codo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Banda aponeurótica profunda entre el flexor cubital del carpo y el flexor común superficial, unos 5 cm distal al epicóndilo medial.",
+      "ca": "Banda aponeuròtica profunda entre el flexor cubital del carp i el flexor superficial dels dits, uns 5 cm distal a l'epicòndil medial.",
+      "en": "Deep aponeurotic band between flexor carpi ulnaris and flexor digitorum superficialis, about 5 cm distal to the medial epicondyle."
+    },
+    "clinica": [
+      {
+        "es": "Como el túnel cubital, pero con el flexor cubital del carpo normal",
+        "ca": "Com el túnel cubital, però amb el flexor cubital del carp normal",
+        "en": "Like cubital tunnel syndrome, but with normal flexor carpi ulnaris"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-tinel-aponeurosis-flexor-pronadora",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-cubital"
+    ],
+    "lamina": "lam-aponeurosis-flexor-pronadora",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Lesión distal a la rama del flexor cubital del carpo: la flexión cubital de la muñeca es normal.",
+      "ca": "Lesió distal a la branca del flexor cubital del carp: la flexió cubital del canell és normal.",
+      "en": "Lesion distal to the branch to flexor carpi ulnaris: ulnar wrist flexion is normal."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-guyon-zona-1",
+    "nombre": {
+      "es": "Canal de Guyon – zona I",
+      "ca": "Canal de Guyon – zona I",
+      "en": "Guyon's canal – zone I"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-cubital",
+      "pos": 800,
+      "nivel": "muneca"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Gangliones, fractura del ganchoso, ciclismo (presión del manillar), trombosis o aneurisma de la arteria cubital (martillo hipotenar).",
+      "ca": "Ganglions, fractura del ganxut, ciclisme (pressió del manillar), trombosi o aneurisma de l'artèria cubital (martell hipotenar).",
+      "en": "Ganglia, hamate fracture, cycling (handlebar pressure), ulnar artery thrombosis or aneurysm (hypothenar hammer)."
+    },
+    "clinica": [
+      {
+        "es": "Déficit motor de intrínsecos y sensitivo palmar del 4.º½–5.º dedos",
+        "ca": "Dèficit motor dels intrínsecs i sensitiu palmar del 4t½–5è dits",
+        "en": "Motor deficit of the intrinsics and palmar sensory loss in the ulnar 1½ digits"
+      },
+      {
+        "es": "Dorso cubital de la mano NORMAL",
+        "ca": "Dors cubital de la mà NORMAL",
+        "en": "Ulnar dorsum of the hand NORMAL"
+      },
+      {
+        "es": "Flexor cubital del carpo y flexor común profundo IV–V normales: la garra puede ser más marcada (paradoja cubital)",
+        "ca": "Flexor cubital del carp i flexor profund IV–V normals: l'urpa pot ser més marcada (paradoxa cubital)",
+        "en": "Normal flexor carpi ulnaris and FDP IV–V: the claw may be more marked (ulnar paradox)"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-froment",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-wartenberg",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-tinel-guyon",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-allen",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-surco-retroepitroclear",
+      "i-guyon-zona-2",
+      "i-guyon-zona-3"
+    ],
+    "lamina": "lam-guyon-zona-1",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Sensibilidad dorsal cubital conservada = lesión en la muñeca, no en el codo.",
+      "ca": "Sensibilitat dorsal cubital conservada = lesió al canell, no al colze.",
+      "en": "Preserved dorsal ulnar sensation = lesion at the wrist, not the elbow."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-guyon-zona-3",
+    "nombre": {
+      "es": "Canal de Guyon – zona III (rama superficial)",
+      "ca": "Canal de Guyon – zona III (branca superficial)",
+      "en": "Guyon's canal – zone III (superficial branch)"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-cubital-superficial",
+      "pos": 830,
+      "nivel": "mano"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Trombosis de la arteria cubital, gangliones.",
+      "ca": "Trombosi de l'artèria cubital, ganglions.",
+      "en": "Ulnar artery thrombosis, ganglia."
+    },
+    "clinica": [
+      {
+        "es": "Alteración sensitiva palmar del 4.º½–5.º dedos",
+        "ca": "Alteració sensitiva palmar del 4t½–5è dits",
+        "en": "Palmar sensory change in the ulnar 1½ digits"
+      },
+      {
+        "es": "Motor normal salvo el palmar corto",
+        "ca": "Motor normal excepte el palmar curt",
+        "en": "Normal motor function except palmaris brevis"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-tinel-guyon",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-allen",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-guyon-zona-1"
+    ],
+    "lamina": "lam-guyon-zona-3",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Lesión sensitiva pura en la mano con el dorso normal.",
+      "ca": "Lesió sensitiva pura a la mà amb el dors normal.",
+      "en": "Pure sensory lesion in the hand with a normal dorsum."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-guyon-zona-2",
+    "nombre": {
+      "es": "Canal de Guyon – zona II (rama profunda)",
+      "ca": "Canal de Guyon – zona II (branca profunda)",
+      "en": "Guyon's canal – zone II (deep branch)"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-cubital-profunda",
+      "pos": 835,
+      "nivel": "mano"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Ganglión, fractura del ganchoso, ciclismo.",
+      "ca": "Ganglió, fractura del ganxut, ciclisme.",
+      "en": "Ganglion, hamate fracture, cycling."
+    },
+    "clinica": [
+      {
+        "es": "Puramente motor: atrofia de interóseos e hipotenar",
+        "ca": "Purament motor: atròfia dels interossis i hipotenar",
+        "en": "Purely motor: interosseous and hypothenar wasting"
+      },
+      {
+        "es": "Sensibilidad normal",
+        "ca": "Sensibilitat normal",
+        "en": "Normal sensation"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abduccion-menique",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-froment",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-cross-finger",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-cubital-gancho-ganchoso",
+      "i-guyon-zona-1"
+    ],
+    "lamina": "lam-guyon-zona-2",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Diferencial con ELA y C8–T1: en ellos hay además debilidad tenar (mediano) o alteración sensitiva radicular.",
+      "ca": "Diferencial amb ELA i C8–T1: en aquests hi ha a més feblesa tenar (mitjà) o alteració sensitiva radicular.",
+      "en": "Differential with ALS and C8–T1: these also show thenar (median) weakness or radicular sensory change."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-cubital-gancho-ganchoso",
+    "nombre": {
+      "es": "Rama profunda distal (gancho del ganchoso)",
+      "ca": "Branca profunda distal (ganxo del ganxut)",
+      "en": "Distal deep branch (hook of the hamate)"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-cubital-profunda",
+      "pos": 890,
+      "nivel": "mano"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Fractura del gancho del ganchoso (golf, tenis, béisbol) o ciclismo prolongado.",
+      "ca": "Fractura del ganxo del ganxut (golf, tennis, beisbol) o ciclisme prolongat.",
+      "en": "Fracture of the hook of the hamate (golf, tennis, baseball) or prolonged cycling."
+    },
+    "clinica": [
+      {
+        "es": "Interóseos, lumbricales III–IV y aductor del pulgar débiles",
+        "ca": "Interossis, lumbricals III–IV i adductor del polze febles",
+        "en": "Weak interossei, lumbricals III–IV and adductor pollicis"
+      },
+      {
+        "es": "Hipotenar preservada; abducción del meñique normal",
+        "ca": "Hipotenar preservada; abducció del dit petit normal",
+        "en": "Hypothenar spared; normal little finger abduction"
+      },
+      {
+        "es": "Sin déficit sensitivo",
+        "ca": "Sense dèficit sensitiu",
+        "en": "No sensory deficit"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-froment",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-wartenberg",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-abduccion-menique",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-guyon-zona-2"
+    ],
+    "lamina": "lam-cubital-gancho-ganchoso",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Hipotenar normal con interóseos débiles localiza la lesión distal a las ramas hipotenares.",
+      "ca": "Hipotenar normal amb interossis febles localitza la lesió distal a les branques hipotenars.",
+      "en": "A normal hypothenar with weak interossei places the lesion distal to the hypothenar branches."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: tipo «traumática» elegido en la migración (fractura o microtraumatismo repetido por ciclismo)."
+    }
+  },
+  {
+    "id": "i-radial-axila",
+    "nombre": {
+      "es": "Radial en la axila: parálisis por muletas",
+      "ca": "Radial a l'aixella: paràlisi per crosses",
+      "en": "Radial nerve in the axilla: crutch palsy"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-radial",
+      "pos": 55,
+      "nivel": "axila"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión axilar por muletas mal ajustadas; luxación o fractura del húmero proximal.",
+      "ca": "Compressió axil·lar per crosses mal ajustades; luxació o fractura de l'húmer proximal.",
+      "en": "Axillary compression from badly fitted crutches; dislocation or fracture of the proximal humerus."
+    },
+    "clinica": [
+      {
+        "es": "Mano caída y extensión de codo débil",
+        "ca": "Mà caiguda i extensió de colze feble",
+        "en": "Wrist drop and weak elbow extension"
+      },
+      {
+        "es": "Hipoestesia posterior del brazo y del antebrazo y del dorso radial de la mano",
+        "ca": "Hipoestèsia posterior del braç i de l'avantbraç i del dors radial de la mà",
+        "en": "Numbness over the posterior arm and forearm and the radial dorsum of the hand"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-extension-codo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-tricipital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-extension-muneca",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-radial-surco-espiral"
+    ],
+    "lamina": "lam-radial-axila",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Un tríceps débil sitúa la lesión en la axila (o en C7); en el surco espiral se respeta.",
+      "ca": "Un tríceps feble situa la lesió a l'aixella (o a C7); al solc espiral es respecta.",
+      "en": "A weak triceps places the lesion in the axilla (or at C7); it is spared in the spiral groove."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-radial-surco-espiral",
+    "nombre": {
+      "es": "Surco espiral (canal de torsión)",
+      "ca": "Solc espiral (canal de torsió)",
+      "en": "Spiral groove"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-radial",
+      "pos": 200,
+      "nivel": "brazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Fractura diafisaria del húmero, compresión prolongada («parálisis del sábado noche»), torniquete.",
+      "ca": "Fractura diafisària de l'húmer, compressió prolongada («paràlisi del dissabte nit»), torniquet.",
+      "en": "Humeral shaft fracture, prolonged compression (\"Saturday night palsy\"), tourniquet."
+    },
+    "clinica": [
+      {
+        "es": "Mano y dedos caídos",
+        "ca": "Mà i dits caiguts",
+        "en": "Wrist and finger drop"
+      },
+      {
+        "es": "Tríceps preservado; braquiorradial débil",
+        "ca": "Tríceps preservat; braquioradial feble",
+        "en": "Triceps spared; weak brachioradialis"
+      },
+      {
+        "es": "Hipoestesia del dorso radial de la mano",
+        "ca": "Hipoestèsia del dors radial de la mà",
+        "en": "Numbness over the radial dorsum of the hand"
+      },
+      {
+        "es": "Reflejo estilorradial disminuido con tricipital normal",
+        "ca": "Reflex estiloradial disminuït amb el tricipital normal",
+        "en": "Reduced brachioradialis reflex with a normal triceps reflex"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-extension-muneca",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-extension-mcf",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-estilorradial",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-tricipital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-radial-axila",
+      "i-holstein-lewis"
+    ],
+    "lamina": "lam-radial-surco-espiral",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Explora los interóseos con la mano apoyada en la mesa: la muñeca caída los hace parecer débiles. Frente a C7: en la raíz también fallan tríceps, flexor radial del carpo y pronador, y el dermatoma incluye el 3.er dedo.",
+      "ca": "Explora els interossis amb la mà recolzada a la taula: el canell caigut els fa semblar febles. Davant de C7: a l'arrel també fallen el tríceps, el flexor radial del carp i el pronador, i el dermatoma inclou el 3r dit.",
+      "en": "Test the interossei with the hand flat on the table: wrist drop makes them look weak. Against C7: with the root lesion triceps, flexor carpi radialis and pronator are also weak, and the dermatome includes the middle finger."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: los nervios cutáneos posterior del antebrazo (165) y lateral inferior del brazo (175) quedan proximales a la lesión (200) y el motor los preservará; en la clínica real pueden afectarse."
+    }
+  },
+  {
+    "id": "i-holstein-lewis",
+    "nombre": {
+      "es": "Septo intermuscular lateral (Holstein-Lewis)",
+      "ca": "Septe intermuscular lateral (Holstein-Lewis)",
+      "en": "Lateral intermuscular septum (Holstein-Lewis)"
+    },
+    "tipo": "traumatica",
+    "lugar": {
+      "segmento": "s-radial",
+      "pos": 300,
+      "nivel": "brazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Fractura espiroidea del tercio distal del húmero; el nervio queda fijo al perforar el septo.",
+      "ca": "Fractura espiroide del terç distal de l'húmer; el nervi queda fix en perforar el septe.",
+      "en": "Spiral fracture of the distal third of the humerus; the nerve is tethered where it pierces the septum."
+    },
+    "clinica": [
+      {
+        "es": "Como la lesión del surco espiral",
+        "ca": "Com la lesió del solc espiral",
+        "en": "Like the spiral groove lesion"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-extension-muneca",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-sensibilidad-dorso-radial-mano",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-radial-surco-espiral"
+    ],
+    "lamina": "lam-holstein-lewis",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "En la fractura de Holstein-Lewis el riesgo de lesión radial y de atrapamiento en el foco es alto. Haz la exploración motora y sensitiva del radial antes y después de reducir.",
+      "ca": "En la fractura de Holstein-Lewis el risc de lesió radial i d'atrapament al focus és alt. Fes l'exploració motora i sensitiva del radial abans i després de reduir.",
+      "en": "In the Holstein-Lewis fracture the risk of radial nerve injury and entrapment at the fracture site is high. Test radial motor and sensory function before and after reduction."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-tunel-radial",
+    "nombre": {
+      "es": "Síndrome del túnel radial",
+      "ca": "Síndrome del túnel radial",
+      "en": "Radial tunnel syndrome"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-interoseo-posterior",
+      "pos": 480,
+      "nivel": "antebrazo"
+    },
+    "preservaFrecuente": [],
+    "enRiesgoSinDeficit": true,
+    "etiologia": {
+      "es": "Compresión dinámica del nervio interóseo posterior por bandas fibrosas sobre la cabeza radial, la arcada vascular de Henry, el borde del extensor radial corto del carpo o la arcada de Frohse, sin déficit motor objetivable.",
+      "ca": "Compressió dinàmica del nervi interossi posterior per bandes fibroses sobre el cap radial, l'arcada vascular de Henry, la vora de l'extensor radial curt del carp o l'arcada de Frohse, sense dèficit motor objectivable.",
+      "en": "Dynamic compression of the posterior interosseous nerve by fibrous bands over the radial head, the vascular leash of Henry, the edge of extensor carpi radialis brevis or the arcade of Frohse, without measurable motor deficit."
+    },
+    "clinica": [
+      {
+        "es": "Dolor profundo lateral, unos 4–5 cm distal al epicóndilo",
+        "ca": "Dolor profund lateral, uns 4–5 cm distal a l'epicòndil",
+        "en": "Deep lateral pain about 4–5 cm distal to the epicondyle"
+      },
+      {
+        "es": "Fuerza normal: domina el dolor",
+        "ca": "Força normal: domina el dolor",
+        "en": "Normal strength: pain dominates"
+      },
+      {
+        "es": "Sin alteración sensitiva",
+        "ca": "Sense alteració sensitiva",
+        "en": "No sensory change"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-supinacion-resistida",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-maudsley",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-palpacion-supinador",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-arcada-frohse"
+    ],
+    "lamina": "lam-tunel-radial",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente a la epicondilalgia lateral, el punto más doloroso está más distal (sobre el supinador). Pueden coexistir.",
+      "ca": "Davant de l'epicondilàlgia lateral, el punt més dolorós és més distal (sobre el supinador). Poden coexistir.",
+      "en": "Compared with lateral epicondylalgia, the most tender point is more distal (over supinator). They can coexist."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-arcada-frohse",
+    "nombre": {
+      "es": "Síndrome del interóseo posterior (arcada de Frohse)",
+      "ca": "Síndrome de l'interossi posterior (arcada de Frohse)",
+      "en": "Posterior interosseous syndrome (arcade of Frohse)"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-interoseo-posterior",
+      "pos": 515,
+      "nivel": "antebrazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Borde proximal fibroso del supinador; también lipomas, gangliones, sinovitis reumatoide o fractura de Monteggia.",
+      "ca": "Vora proximal fibrosa del supinador; també lipomes, ganglions, sinovitis reumatoide o fractura de Monteggia.",
+      "en": "Fibrous proximal edge of supinator; also lipomas, ganglia, rheumatoid synovitis or Monteggia fracture."
+    },
+    "clinica": [
+      {
+        "es": "Dedos caídos (metacarpofalángicas) sin mano caída",
+        "ca": "Dits caiguts (metacarpofalàngiques) sense mà caiguda",
+        "en": "Finger drop (MCP joints) without wrist drop"
+      },
+      {
+        "es": "Desviación radial al extender la muñeca (extensor radial largo íntegro, extensor cubital del carpo débil)",
+        "ca": "Desviació radial en estendre el canell (extensor radial llarg íntegre, extensor cubital del carp feble)",
+        "en": "Radial deviation on wrist extension (intact extensor carpi radialis longus, weak extensor carpi ulnaris)"
+      },
+      {
+        "es": "Sin déficit sensitivo",
+        "ca": "Sense dèficit sensitiu",
+        "en": "No sensory deficit"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-extension-mcf",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-extension-muneca",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-tenodesis",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-radial",
+      "i-supinador-borde-distal"
+    ],
+    "lamina": "lam-arcada-frohse",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Sin hipoestesia y con braquiorradial y extensor radial largo normales, piensa en el interóseo posterior. Frente a la rotura de extensores, la flexión pasiva de la muñeca extiende los dedos si los tendones están íntegros.",
+      "ca": "Sense hipoestèsia i amb el braquioradial i l'extensor radial llarg normals, pensa en l'interossi posterior. Davant de la ruptura d'extensors, la flexió passiva del canell estén els dits si els tendons són íntegres.",
+      "en": "With no numbness and normal brachioradialis and extensor carpi radialis longus, think of the posterior interosseous nerve. Against extensor tendon rupture, passive wrist flexion extends the fingers if the tendons are intact."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-supinador-borde-distal",
+    "nombre": {
+      "es": "Borde distal del supinador",
+      "ca": "Vora distal del supinador",
+      "en": "Distal edge of supinator"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-interoseo-posterior",
+      "pos": 595,
+      "nivel": "antebrazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Banda fibrosa en la salida del supinador.",
+      "ca": "Banda fibrosa a la sortida del supinador.",
+      "en": "Fibrous band at the exit of supinator."
+    },
+    "clinica": [
+      {
+        "es": "Cuadro de interóseo posterior con el supinador íntegro",
+        "ca": "Quadre d'interossi posterior amb el supinador íntegre",
+        "en": "Posterior interosseous picture with supinator intact"
+      },
+      {
+        "es": "Puede afectar de forma selectiva a las ramas medial o lateral",
+        "ca": "Pot afectar de manera selectiva les branques medial o lateral",
+        "en": "May selectively affect the medial or lateral branches"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-extension-aislada-dedos",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-arcada-frohse"
+    ],
+    "lamina": "lam-supinador-borde-distal",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Una afectación parcial (por ejemplo, solo extensores del pulgar e índice) apunta a la salida del supinador o más distal.",
+      "ca": "Una afectació parcial (per exemple, només els extensors del polze i l'índex) apunta a la sortida del supinador o més distal.",
+      "en": "Partial involvement (for example, only the thumb and index extensors) points to the supinator exit or more distally."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-wartenberg",
+    "nombre": {
+      "es": "Síndrome de Wartenberg (queiralgia parestésica)",
+      "ca": "Síndrome de Wartenberg (queiràlgia parestèsica)",
+      "en": "Wartenberg's syndrome (cheiralgia paresthetica)"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "segmento": "s-radial-superficial",
+      "pos": 690,
+      "nivel": "antebrazo"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión de la rama superficial entre los tendones del braquiorradial y del extensor radial largo del carpo en pronación, o externa (reloj, esposas, pulseras, yeso).",
+      "ca": "Compressió de la branca superficial entre els tendons del braquioradial i de l'extensor radial llarg del carp en pronació, o externa (rellotge, manilles, polseres, guix).",
+      "en": "Compression of the superficial branch between the tendons of brachioradialis and extensor carpi radialis longus in pronation, or external (watch, handcuffs, bracelets, cast)."
+    },
+    "clinica": [
+      {
+        "es": "Dolor y parestesias en el dorso radial de la mano y del pulgar",
+        "ca": "Dolor i parestèsies al dors radial de la mà i del polze",
+        "en": "Pain and tingling over the radial dorsum of the hand and thumb"
+      },
+      {
+        "es": "Sin déficit motor",
+        "ca": "Sense dèficit motor",
+        "en": "No motor deficit"
+      },
+      {
+        "es": "Finkelstein puede ser positivo",
+        "ca": "Finkelstein pot ser positiu",
+        "en": "Finkelstein may be positive"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-tinel-radial-superficial",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-pronacion-desviacion-cubital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-finkelstein",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-cutaneo-lateral-antebrazo-codo"
+    ],
+    "lamina": "lam-wartenberg",
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente a De Quervain (dolor tendinoso sin parestesias) y C6 (afecta la cara palmar del pulgar y la fuerza de bíceps y braquiorradial).",
+      "ca": "Davant de De Quervain (dolor tendinós sense parestèsies) i C6 (afecta la cara palmar del polze i la força del bíceps i el braquioradial).",
+      "en": "Against De Quervain's (tendon pain without tingling) and C6 (affects the palmar thumb and biceps and brachioradialis strength)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  }
+]

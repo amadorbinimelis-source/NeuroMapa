@@ -1,0 +1,82 @@
+{
+  "id": "n-mediano",
+  "nombre": {
+    "es": "Nervio mediano",
+    "ca": "Nervi mitjà",
+    "en": "Median nerve"
+  },
+  "origen": [
+    "pl-cordon-lateral",
+    "pl-cordon-medial"
+  ],
+  "raices": [
+    "r-c6",
+    "r-c7",
+    "r-c8",
+    "r-t1"
+  ],
+  "segmentos": [
+    {
+      "id": "s-mediano",
+      "padre": null,
+      "nombre": {
+        "es": "N. mediano",
+        "ca": "N. mitjà",
+        "en": "Median nerve"
+      },
+      "tipo": "mixto",
+      "desde": 0,
+      "hasta": 975
+    },
+    {
+      "id": "s-interoseo-anterior",
+      "padre": "s-mediano",
+      "origenPos": 478,
+      "nombre": {
+        "es": "N. interóseo anterior",
+        "ca": "N. interossi anterior",
+        "en": "Anterior interosseous nerve"
+      },
+      "tipo": "motor",
+      "desde": 478,
+      "hasta": 745
+    },
+    {
+      "id": "s-mediano-recurrente",
+      "padre": "s-mediano",
+      "origenPos": 840,
+      "nombre": {
+        "es": "Rama recurrente (motora tenar)",
+        "ca": "Branca recurrent (motora tenar)",
+        "en": "Recurrent (thenar motor) branch"
+      },
+      "tipo": "motor",
+      "desde": 840,
+      "hasta": 975
+    }
+  ],
+  "descripcion": {
+    "es": "Sin ramas en el brazo. En la fosa cubital pasa bajo el lacertus fibrosus, entre las cabezas del pronador redondo y bajo la arcada del flexor común superficial de los dedos; da el n. interóseo anterior y entra en la mano por el túnel carpiano. La rama cutánea palmar nace unos 5 cm proximal al pliegue de la muñeca y pasa por encima del retináculo flexor (no entra en el túnel). Los nervios digitales palmares inervan la cara palmar de pulgar, índice, medio y mitad radial del anular, y el dorso de sus falanges distales.",
+    "ca": "Sense branques al braç. A la fossa cubital passa sota el lacertus fibrosus, entre els caps del pronador rodó i sota l'arcada del flexor superficial dels dits; dona el n. interossi anterior i entra a la mà pel túnel carpià. La branca cutània palmar neix uns 5 cm proximal al plec del canell i passa per sobre del retinacle flexor (no entra al túnel). Els nervis digitals palmars innerven la cara palmar del polze, l'índex, el mitjà i la meitat radial de l'anular, i el dors de les seves falanges distals.",
+    "en": "No branches in the arm. In the cubital fossa it passes under the lacertus fibrosus, between the heads of pronator teres and under the arch of flexor digitorum superficialis; it gives off the anterior interosseous nerve and enters the hand through the carpal tunnel. The palmar cutaneous branch arises about 5 cm proximal to the wrist crease and runs superficial to the flexor retinaculum (not through the tunnel). The palmar digital nerves supply the palmar thumb, index, middle and radial half of the ring finger, and the dorsum of their distal phalanges."
+  },
+  "signoClave": {
+    "es": "Mano de bendición (lesión proximal) · signo de la «O» (interóseo anterior) · atrofia tenar con hipoestesia de 3½ dedos (túnel carpiano).",
+    "ca": "Mà de benedicció (lesió proximal) · signe de la «O» (interossi anterior) · atròfia tenar amb hipoestèsia de 3½ dits (túnel carpià).",
+    "en": "Hand of benediction (proximal lesion) · \"OK\" sign failure (anterior interosseous) · thenar wasting with numbness of 3½ digits (carpal tunnel)."
+  },
+  "variantes": {
+    "es": "Anastomosis de Martin-Gruber (mediano→cubital en el antebrazo, ~15–30 %) y de Riche-Cannieu (en la mano) pueden cambiar el patrón esperado.",
+    "ca": "Les anastomosis de Martin-Gruber (mitjà→cubital a l'avantbraç, ~15–30 %) i de Riche-Cannieu (a la mà) poden canviar el patró esperat.",
+    "en": "Martin-Gruber (median→ulnar in the forearm, ~15–30 %) and Riche-Cannieu (in the hand) anastomoses can change the expected pattern."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7",
+      "f-stewart-4"
+    ],
+    "revision": "borrador",
+    "nota": "⚠ revisar: la cifra «~15–30 %» de Martin-Gruber viene del prototipo sin fuente concreta. Algunas fuentes incluyen C5 en las raíces del mediano."
+  }
+}

@@ -1,0 +1,363 @@
+[
+  {
+    "id": "ct-musculocutaneo-antebrazo-lateral",
+    "nombre": {
+      "es": "N. cutáneo lateral del antebrazo",
+      "ca": "N. cutani lateral de l'avantbraç",
+      "en": "Lateral cutaneous nerve of the forearm"
+    },
+    "segmento": "s-musculocutaneo-cutaneo-lateral",
+    "pos": 640,
+    "nivel": "antebrazo",
+    "raices": [
+      "r-c5",
+      "r-c6"
+    ],
+    "zonas": [
+      "z-a-antebrazo-lateral",
+      "z-p-antebrazo-lateral"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: algunas fuentes añaden C7."
+    }
+  },
+  {
+    "id": "ct-axilar-cutaneo-lateral-superior",
+    "nombre": {
+      "es": "N. cutáneo lateral superior del brazo",
+      "ca": "N. cutani lateral superior del braç",
+      "en": "Superior lateral cutaneous nerve of the arm"
+    },
+    "segmento": "s-axilar-posterior",
+    "pos": 420,
+    "nivel": "brazo",
+    "raices": [
+      "r-c5",
+      "r-c6"
+    ],
+    "zonas": [
+      "z-a-deltoidea",
+      "z-p-deltoidea"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "ct-mediano-palmar",
+    "nombre": {
+      "es": "Rama cutánea palmar del mediano",
+      "ca": "Branca cutània palmar del mitjà",
+      "en": "Palmar cutaneous branch of the median nerve"
+    },
+    "segmento": "s-mediano",
+    "pos": 735,
+    "nivel": "antebrazo",
+    "raices": [
+      "r-c6",
+      "r-c7"
+    ],
+    "zonas": [
+      "z-a-palma-lateral"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "ct-mediano-digital",
+    "nombre": {
+      "es": "Nervios digitales palmares del mediano (I–IV½)",
+      "ca": "Nervis digitals palmars del mitjà (I–IV½)",
+      "en": "Palmar digital nerves of the median nerve (I–IV½)"
+    },
+    "segmento": "s-mediano",
+    "pos": 920,
+    "nivel": "mano",
+    "raices": [
+      "r-c6",
+      "r-c7",
+      "r-c8"
+    ],
+    "zonas": [
+      "z-a-dedos-laterales",
+      "z-p-puntas-dedos-laterales"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: reparto por raíces aproximado (pulgar C6, índice y medio C7, anular C8)."
+    }
+  },
+  {
+    "id": "ct-cubital-dorsal",
+    "nombre": {
+      "es": "Rama cutánea dorsal del cubital",
+      "ca": "Branca cutània dorsal del cubital",
+      "en": "Dorsal cutaneous branch of the ulnar nerve"
+    },
+    "segmento": "s-cubital",
+    "pos": 690,
+    "nivel": "antebrazo",
+    "raices": [
+      "r-c8",
+      "r-t1"
+    ],
+    "zonas": [
+      "z-p-dorso-mano-medial"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "ct-cubital-palmar",
+    "nombre": {
+      "es": "Rama cutánea palmar del cubital",
+      "ca": "Branca cutània palmar del cubital",
+      "en": "Palmar cutaneous branch of the ulnar nerve"
+    },
+    "segmento": "s-cubital",
+    "pos": 730,
+    "nivel": "antebrazo",
+    "raices": [
+      "r-c8",
+      "r-t1"
+    ],
+    "zonas": [
+      "z-a-palma-medial"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "ct-cubital-digital",
+    "nombre": {
+      "es": "Nervios digitales palmares del cubital (IV½–V)",
+      "ca": "Nervis digitals palmars del cubital (IV½–V)",
+      "en": "Palmar digital nerves of the ulnar nerve (IV½–V)"
+    },
+    "segmento": "s-cubital-superficial",
+    "pos": 870,
+    "nivel": "mano",
+    "raices": [
+      "r-c8",
+      "r-t1"
+    ],
+    "zonas": [
+      "z-a-dedos-mediales"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "ct-radial-posterior-brazo",
+    "nombre": {
+      "es": "N. cutáneo posterior del brazo",
+      "ca": "N. cutani posterior del braç",
+      "en": "Posterior cutaneous nerve of the arm"
+    },
+    "segmento": "s-radial",
+    "pos": 70,
+    "nivel": "axila",
+    "raices": [
+      "r-c5",
+      "r-c6",
+      "r-c7",
+      "r-c8"
+    ],
+    "zonas": [
+      "z-p-brazo-posterior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: raíces C5–C8 según Gray's; otras fuentes dan C5–C6."
+    }
+  },
+  {
+    "id": "ct-radial-posterior-antebrazo",
+    "nombre": {
+      "es": "N. cutáneo posterior del antebrazo",
+      "ca": "N. cutani posterior de l'avantbraç",
+      "en": "Posterior cutaneous nerve of the forearm"
+    },
+    "segmento": "s-radial",
+    "pos": 165,
+    "nivel": "brazo",
+    "raices": [
+      "r-c5",
+      "r-c6",
+      "r-c7",
+      "r-c8"
+    ],
+    "zonas": [
+      "z-p-antebrazo-posterior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: nace dentro o justo antes del surco espiral. Con pos 165, una lesión en el surco espiral (pos 200) lo deja preservado, como en el prototipo; en la clínica real puede afectarse."
+    }
+  },
+  {
+    "id": "ct-radial-lateral-inferior-brazo",
+    "nombre": {
+      "es": "N. cutáneo lateral inferior del brazo",
+      "ca": "N. cutani lateral inferior del braç",
+      "en": "Inferior lateral cutaneous nerve of the arm"
+    },
+    "segmento": "s-radial",
+    "pos": 175,
+    "nivel": "brazo",
+    "raices": [
+      "r-c5",
+      "r-c6"
+    ],
+    "zonas": [
+      "z-a-brazo-lateral-inferior",
+      "z-p-brazo-lateral-inferior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: igual que el cutáneo posterior del antebrazo, queda preservado en la lesión del surco espiral (pos 200)."
+    }
+  },
+  {
+    "id": "ct-radial-superficial",
+    "nombre": {
+      "es": "Ramas digitales dorsales del radial superficial",
+      "ca": "Branques digitals dorsals del radial superficial",
+      "en": "Dorsal digital branches of the superficial radial nerve"
+    },
+    "segmento": "s-radial-superficial",
+    "pos": 795,
+    "nivel": "muneca",
+    "raices": [
+      "r-c6",
+      "r-c7"
+    ],
+    "zonas": [
+      "z-p-dorso-mano-lateral"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: algunas fuentes añaden C8."
+    }
+  },
+  {
+    "id": "ct-cutaneo-medial-antebrazo",
+    "nombre": {
+      "es": "N. cutáneo medial del antebrazo",
+      "ca": "N. cutani medial de l'avantbraç",
+      "en": "Medial cutaneous nerve of the forearm"
+    },
+    "segmento": "s-cutaneo-medial-antebrazo",
+    "pos": 480,
+    "nivel": "antebrazo",
+    "raices": [
+      "r-c8",
+      "r-t1"
+    ],
+    "zonas": [
+      "z-a-antebrazo-medial",
+      "z-p-antebrazo-medial"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "ct-cutaneo-medial-brazo",
+    "nombre": {
+      "es": "N. cutáneo medial del brazo",
+      "ca": "N. cutani medial del braç",
+      "en": "Medial cutaneous nerve of the arm"
+    },
+    "segmento": "s-cutaneo-medial-brazo",
+    "pos": 200,
+    "nivel": "brazo",
+    "raices": [
+      "r-c8",
+      "r-t1"
+    ],
+    "zonas": [
+      "z-a-brazo-medial",
+      "z-p-brazo-medial"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Gray's da sobre todo T1."
+    }
+  },
+  {
+    "id": "ct-intercostobraquial",
+    "nombre": {
+      "es": "N. intercostobraquial",
+      "ca": "N. intercostobraquial",
+      "en": "Intercostobrachial nerve"
+    },
+    "segmento": "s-intercostobraquial",
+    "pos": 100,
+    "nivel": "axila",
+    "raices": [
+      "r-t2"
+    ],
+    "zonas": [
+      "z-a-brazo-medial",
+      "z-p-brazo-medial"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: comparte zonas con el cutáneo medial del brazo porque el prototipo los dibujaba juntos."
+    }
+  }
+]

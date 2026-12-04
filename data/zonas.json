@@ -1,0 +1,281 @@
+[
+  {
+    "id": "z-a-brazo-medial",
+    "nombre": {
+      "es": "Cara medial del brazo y axila (anterior)",
+      "ca": "Cara medial del braç i aixella (anterior)",
+      "en": "Medial arm and axilla (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-a-antebrazo-medial",
+    "nombre": {
+      "es": "Cara medial del antebrazo (anterior)",
+      "ca": "Cara medial de l'avantbraç (anterior)",
+      "en": "Medial forearm (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-a-antebrazo-lateral",
+    "nombre": {
+      "es": "Cara lateral del antebrazo (anterior)",
+      "ca": "Cara lateral de l'avantbraç (anterior)",
+      "en": "Lateral forearm (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-a-brazo-lateral-inferior",
+    "nombre": {
+      "es": "Cara lateral de la mitad distal del brazo (anterior)",
+      "ca": "Cara lateral de la meitat distal del braç (anterior)",
+      "en": "Lateral distal half of the arm (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-a-deltoidea",
+    "nombre": {
+      "es": "Piel sobre la mitad inferior del deltoides (anterior)",
+      "ca": "Pell sobre la meitat inferior del deltoide (anterior)",
+      "en": "Skin over the lower half of the deltoid (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-brazo-medial",
+    "nombre": {
+      "es": "Cara medial del brazo y axila (posterior)",
+      "ca": "Cara medial del braç i aixella (posterior)",
+      "en": "Medial arm and axilla (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-antebrazo-medial",
+    "nombre": {
+      "es": "Cara medial del antebrazo (posterior)",
+      "ca": "Cara medial de l'avantbraç (posterior)",
+      "en": "Medial forearm (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-antebrazo-lateral",
+    "nombre": {
+      "es": "Cara lateral del antebrazo (posterior)",
+      "ca": "Cara lateral de l'avantbraç (posterior)",
+      "en": "Lateral forearm (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-brazo-lateral-inferior",
+    "nombre": {
+      "es": "Cara lateral de la mitad distal del brazo (posterior)",
+      "ca": "Cara lateral de la meitat distal del braç (posterior)",
+      "en": "Lateral distal half of the arm (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-deltoidea",
+    "nombre": {
+      "es": "Piel sobre la mitad inferior del deltoides (posterior)",
+      "ca": "Pell sobre la meitat inferior del deltoide (posterior)",
+      "en": "Skin over the lower half of the deltoid (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-a-palma-lateral",
+    "nombre": {
+      "es": "Eminencia tenar y palma lateral",
+      "ca": "Eminència tenar i palmell lateral",
+      "en": "Thenar eminence and lateral palm"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-a-palma-medial",
+    "nombre": {
+      "es": "Eminencia hipotenar",
+      "ca": "Eminència hipotenar",
+      "en": "Hypothenar eminence"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-a-dedos-laterales",
+    "nombre": {
+      "es": "Cara palmar de pulgar, índice, medio y mitad radial del anular",
+      "ca": "Cara palmar del polze, l'índex, el mitjà i la meitat radial de l'anular",
+      "en": "Palmar thumb, index, middle and radial half of the ring finger"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-a-dedos-mediales",
+    "nombre": {
+      "es": "Cara palmar del meñique y mitad cubital del anular",
+      "ca": "Cara palmar del dit petit i la meitat cubital de l'anular",
+      "en": "Palmar little finger and ulnar half of the ring finger"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-brazo-posterior",
+    "nombre": {
+      "es": "Cara posterior del brazo",
+      "ca": "Cara posterior del braç",
+      "en": "Posterior arm"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-antebrazo-posterior",
+    "nombre": {
+      "es": "Cara posterior del antebrazo",
+      "ca": "Cara posterior de l'avantbraç",
+      "en": "Posterior forearm"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-dorso-mano-lateral",
+    "nombre": {
+      "es": "Dorso radial de la mano, del pulgar y falanges proximales de índice, medio y mitad del anular",
+      "ca": "Dors radial de la mà, del polze i falanges proximals de l'índex, el mitjà i la meitat de l'anular",
+      "en": "Radial dorsum of the hand and thumb, and proximal phalanges of the index, middle and half of the ring finger"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-puntas-dedos-laterales",
+    "nombre": {
+      "es": "Dorso de las falanges distales de índice, medio y mitad radial del anular",
+      "ca": "Dors de les falanges distals de l'índex, el mitjà i la meitat radial de l'anular",
+      "en": "Dorsum of the distal phalanges of the index, middle and radial half of the ring finger"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-p-dorso-mano-medial",
+    "nombre": {
+      "es": "Dorso cubital de la mano, meñique y mitad cubital del anular",
+      "ca": "Dors cubital de la mà, dit petit i meitat cubital de l'anular",
+      "en": "Ulnar dorsum of the hand, little finger and ulnar half of the ring finger"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-a-dermatoma-c5",
+    "nombre": {
+      "es": "Región del dermatoma C5 (anterior)",
+      "ca": "Regió del dermatoma C5 (anterior)",
+      "en": "C5 dermatome region (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-dermatoma-c5",
+    "nombre": {
+      "es": "Región del dermatoma C5 (posterior)",
+      "ca": "Regió del dermatoma C5 (posterior)",
+      "en": "C5 dermatome region (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-a-dermatoma-c6",
+    "nombre": {
+      "es": "Región del dermatoma C6 (anterior)",
+      "ca": "Regió del dermatoma C6 (anterior)",
+      "en": "C6 dermatome region (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-dermatoma-c6",
+    "nombre": {
+      "es": "Región del dermatoma C6 (posterior)",
+      "ca": "Regió del dermatoma C6 (posterior)",
+      "en": "C6 dermatome region (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-a-dermatoma-c7",
+    "nombre": {
+      "es": "Región del dermatoma C7 (anterior)",
+      "ca": "Regió del dermatoma C7 (anterior)",
+      "en": "C7 dermatome region (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-dermatoma-c7",
+    "nombre": {
+      "es": "Región del dermatoma C7 (posterior)",
+      "ca": "Regió del dermatoma C7 (posterior)",
+      "en": "C7 dermatome region (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-a-dermatoma-c8",
+    "nombre": {
+      "es": "Región del dermatoma C8 (anterior)",
+      "ca": "Regió del dermatoma C8 (anterior)",
+      "en": "C8 dermatome region (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-dermatoma-c8",
+    "nombre": {
+      "es": "Región del dermatoma C8 (posterior)",
+      "ca": "Regió del dermatoma C8 (posterior)",
+      "en": "C8 dermatome region (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-a-dermatoma-t1",
+    "nombre": {
+      "es": "Región del dermatoma T1 (anterior)",
+      "ca": "Regió del dermatoma T1 (anterior)",
+      "en": "T1 dermatome region (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-dermatoma-t1",
+    "nombre": {
+      "es": "Región del dermatoma T1 (posterior)",
+      "ca": "Regió del dermatoma T1 (posterior)",
+      "en": "T1 dermatome region (posterior)"
+    },
+    "vista": "posterior"
+  },
+  {
+    "id": "z-a-dermatoma-t2",
+    "nombre": {
+      "es": "Región del dermatoma T2 (anterior)",
+      "ca": "Regió del dermatoma T2 (anterior)",
+      "en": "T2 dermatome region (anterior)"
+    },
+    "vista": "anterior"
+  },
+  {
+    "id": "z-p-dermatoma-t2",
+    "nombre": {
+      "es": "Región del dermatoma T2 (posterior)",
+      "ca": "Regió del dermatoma T2 (posterior)",
+      "en": "T2 dermatome region (posterior)"
+    },
+    "vista": "posterior"
+  }
+]

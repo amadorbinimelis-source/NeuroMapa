@@ -1,0 +1,51 @@
+{
+  "id": "n-cutaneo-medial-brazo",
+  "nombre": {
+    "es": "Nervio cutáneo medial del brazo",
+    "ca": "Nervi cutani medial del braç",
+    "en": "Medial cutaneous nerve of the arm"
+  },
+  "origen": [
+    "pl-cordon-medial"
+  ],
+  "raices": [
+    "r-c8",
+    "r-t1"
+  ],
+  "segmentos": [
+    {
+      "id": "s-cutaneo-medial-brazo",
+      "padre": null,
+      "nombre": {
+        "es": "N. cutáneo medial del brazo",
+        "ca": "N. cutani medial del braç",
+        "en": "Medial cutaneous nerve of the arm"
+      },
+      "tipo": "sensitivo",
+      "desde": 0,
+      "hasta": 390
+    }
+  ],
+  "descripcion": {
+    "es": "Rama del cordón medial para la cara medial del brazo; junto con el intercostobraquial (T2) cubre el territorio T1–T2. Es útil para separar una lesión del plexo inferior o una radiculopatía torácica alta de una neuropatía distal.",
+    "ca": "Branca del fascicle medial per a la cara medial del braç; juntament amb l'intercostobraquial (T2) cobreix el territori T1–T2. És útil per separar una lesió del plexe inferior o una radiculopatia toràcica alta d'una neuropatia distal.",
+    "en": "Branch of the medial cord to the medial arm; together with the intercostobrachial nerve (T2) it covers the T1–T2 territory. It helps separate a lower-plexus lesion or a high thoracic radiculopathy from a distal neuropathy."
+  },
+  "signoClave": {
+    "es": "Hipoestesia de la cara medial del brazo (territorio T1–T2).",
+    "ca": "Hipoestèsia de la cara medial del braç (territori T1–T2).",
+    "en": "Numbness of the medial arm (T1–T2 territory)."
+  },
+  "variantes": {
+    "es": "Se comunica a menudo con el n. intercostobraquial; su territorio varía según el tamaño de este.",
+    "ca": "Sovint es comunica amb el n. intercostobraquial; el seu territori varia segons la mida d'aquest.",
+    "en": "It often communicates with the intercostobrachial nerve; its territory varies with the size of the latter."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42"
+    ],
+    "revision": "borrador",
+    "nota": "⚠ revisar: Gray's da sobre todo T1 (C8–T1 según otras fuentes). La pos (0–390) es esquemática."
+  }
+}

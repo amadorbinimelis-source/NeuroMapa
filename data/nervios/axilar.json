@@ -1,0 +1,79 @@
+{
+  "id": "n-axilar",
+  "nombre": {
+    "es": "Nervio axilar",
+    "ca": "Nervi axil·lar",
+    "en": "Axillary nerve"
+  },
+  "origen": [
+    "pl-cordon-posterior"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6"
+  ],
+  "segmentos": [
+    {
+      "id": "s-axilar",
+      "padre": null,
+      "nombre": {
+        "es": "N. axilar",
+        "ca": "N. axil·lar",
+        "en": "Axillary nerve"
+      },
+      "tipo": "mixto",
+      "desde": 0,
+      "hasta": 250
+    },
+    {
+      "id": "s-axilar-anterior",
+      "padre": "s-axilar",
+      "origenPos": 250,
+      "nombre": {
+        "es": "Rama anterior",
+        "ca": "Branca anterior",
+        "en": "Anterior branch"
+      },
+      "tipo": "motor",
+      "desde": 250,
+      "hasta": 450
+    },
+    {
+      "id": "s-axilar-posterior",
+      "padre": "s-axilar",
+      "origenPos": 250,
+      "nombre": {
+        "es": "Rama posterior",
+        "ca": "Branca posterior",
+        "en": "Posterior branch"
+      },
+      "tipo": "mixto",
+      "desde": 250,
+      "hasta": 450
+    }
+  ],
+  "descripcion": {
+    "es": "Pasa bajo el subescapular, atraviesa el espacio cuadrilátero junto a la a. circunfleja humeral posterior, rodea el cuello quirúrgico y se divide en una rama anterior y otra posterior. Da una rama articular a la cápsula glenohumeral (propiocepción), sin territorio cutáneo. La rama posterior termina como n. cutáneo lateral superior del brazo, que inerva la piel sobre la mitad inferior del deltoides («parche de sargento»).",
+    "ca": "Passa sota el subescapular, travessa l'espai quadrilàter juntament amb l'a. circumflexa humeral posterior, envolta el coll quirúrgic i es divideix en una branca anterior i una de posterior. Dona una branca articular a la càpsula glenohumeral (propiocepció), sense territori cutani. La branca posterior acaba com a n. cutani lateral superior del braç, que innerva la pell sobre la meitat inferior del deltoide («pegat de sergent»).",
+    "en": "It passes below subscapularis, crosses the quadrilateral space with the posterior circumflex humeral artery, winds around the surgical neck and divides into anterior and posterior branches. It gives an articular branch to the glenohumeral capsule (proprioception), with no skin territory. The posterior branch ends as the superior lateral cutaneous nerve of the arm, which supplies the skin over the lower half of the deltoid (\"sergeant's patch\")."
+  },
+  "signoClave": {
+    "es": "Pérdida de abducción, atrofia deltoidea (hombro «cuadrado») e hipoestesia en «parche de sargento».",
+    "ca": "Pèrdua d'abducció, atròfia deltoïdal (espatlla «quadrada») i hipoestèsia en «pegat de sergent».",
+    "en": "Loss of abduction, deltoid wasting (\"squared-off\" shoulder) and numbness in the \"sergeant's patch\"."
+  },
+  "variantes": {
+    "es": "El punto de división varía; a veces la rama al redondo menor nace dentro del propio espacio cuadrilátero.",
+    "ca": "El punt de divisió varia; de vegades la branca al rodó menor neix dins del mateix espai quadrilàter.",
+    "en": "The point of division varies; the branch to teres minor sometimes arises within the quadrilateral space itself."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7",
+      "f-stewart-4"
+    ],
+    "revision": "borrador",
+    "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+  }
+}

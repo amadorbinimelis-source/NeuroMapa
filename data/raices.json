@@ -1,0 +1,93 @@
+[
+  {
+    "id": "r-c5",
+    "nivel": "C5",
+    "reflejos": [
+      "rf-bicipital",
+      "rf-estilorradial"
+    ],
+    "dermatoma": "d-c5",
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "r-c6",
+    "nivel": "C6",
+    "reflejos": [
+      "rf-bicipital",
+      "rf-estilorradial"
+    ],
+    "dermatoma": "d-c6",
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "r-c7",
+    "nivel": "C7",
+    "reflejos": [
+      "rf-tricipital"
+    ],
+    "dermatoma": "d-c7",
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "r-c8",
+    "nivel": "C8",
+    "reflejos": [],
+    "dermatoma": "d-c8",
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "r-t1",
+    "nivel": "T1",
+    "reflejos": [],
+    "dermatoma": "d-t1",
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "r-t2",
+    "nivel": "T2",
+    "reflejos": [],
+    "dermatoma": "d-t2",
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "Mínima: solo se necesita para el n. intercostobraquial y el dermatoma T2. Se completa en la Fase 2."
+    }
+  }
+]

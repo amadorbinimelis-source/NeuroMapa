@@ -1,0 +1,1714 @@
+[
+  {
+    "id": "m-coracobraquial",
+    "nombre": {
+      "es": "Coracobraquial",
+      "ca": "Coracobraquial",
+      "en": "Coracobrachialis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-musculocutaneo",
+        "pos": 95,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Flexión y aducción del hombro",
+      "ca": "Flexió i adducció de l'espatlla",
+      "en": "Shoulder flexion and adduction"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-biceps-braquial",
+    "nombre": {
+      "es": "Bíceps braquial",
+      "ca": "Bíceps braquial",
+      "en": "Biceps brachii"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-musculocutaneo",
+        "pos": 200,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de codo y supinación (reflejo bicipital)",
+      "ca": "Flexió de colze i supinació (reflex bicipital)",
+      "en": "Elbow flexion and supination (biceps reflex)"
+    },
+    "pruebaFuerza": "t-flexion-codo-supinacion",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-braquial",
+    "nombre": {
+      "es": "Braquial",
+      "ca": "Braquial",
+      "en": "Brachialis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-musculocutaneo",
+        "pos": 270,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de codo en cualquier posición del antebrazo",
+      "ca": "Flexió de colze en qualsevol posició de l'avantbraç",
+      "en": "Elbow flexion in any forearm position"
+    },
+    "pruebaFuerza": "t-flexion-codo",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "Inervación doble frecuente (filete del radial a la porción lateral): anotada en variantes del musculocutáneo, no modelada."
+    }
+  },
+  {
+    "id": "m-deltoides-medio",
+    "nombre": {
+      "es": "Deltoides (fibras medias)",
+      "ca": "Deltoide (fibres mitjanes)",
+      "en": "Deltoid (middle fibres)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-axilar-anterior",
+        "pos": 320,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Abducción del hombro",
+      "ca": "Abducció de l'espatlla",
+      "en": "Shoulder abduction"
+    },
+    "pruebaFuerza": "t-abduccion-hombro-90",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "m-deltoides-anterior",
+    "nombre": {
+      "es": "Deltoides (fibras anteriores)",
+      "ca": "Deltoide (fibres anteriors)",
+      "en": "Deltoid (anterior fibres)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-axilar-anterior",
+        "pos": 405,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión y rotación interna del hombro",
+      "ca": "Flexió i rotació interna de l'espatlla",
+      "en": "Shoulder flexion and internal rotation"
+    },
+    "pruebaFuerza": "t-flexion-hombro",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "m-redondo-menor",
+    "nombre": {
+      "es": "Redondo menor",
+      "ca": "Rodó menor",
+      "en": "Teres minor"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-axilar-posterior",
+        "pos": 305,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Rotación externa del hombro",
+      "ca": "Rotació externa de l'espatlla",
+      "en": "Shoulder external rotation"
+    },
+    "pruebaFuerza": "t-rotacion-externa-hombro",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "m-deltoides-posterior",
+    "nombre": {
+      "es": "Deltoides (fibras posteriores)",
+      "ca": "Deltoide (fibres posteriors)",
+      "en": "Deltoid (posterior fibres)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-axilar-posterior",
+        "pos": 355,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión y rotación externa del hombro",
+      "ca": "Extensió i rotació externa de l'espatlla",
+      "en": "Shoulder extension and external rotation"
+    },
+    "pruebaFuerza": "t-lag-extension-deltoides",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+    }
+  },
+  {
+    "id": "m-pronador-redondo",
+    "nombre": {
+      "es": "Pronador redondo",
+      "ca": "Pronador rodó",
+      "en": "Pronator teres"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano",
+        "pos": 415,
+        "nivel": "codo"
+      }
+    ],
+    "accion": {
+      "es": "Pronación y flexión accesoria de codo",
+      "ca": "Pronació i flexió accessòria de colze",
+      "en": "Pronation and accessory elbow flexion"
+    },
+    "pruebaFuerza": "t-pronacion-resistida",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-flexor-radial-carpo",
+    "nombre": {
+      "es": "Flexor radial del carpo",
+      "ca": "Flexor radial del carp",
+      "en": "Flexor carpi radialis"
+    },
+    "abreviatura": "FRC",
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano",
+        "pos": 450,
+        "nivel": "codo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión y desviación radial de la muñeca",
+      "ca": "Flexió i desviació radial del canell",
+      "en": "Wrist flexion and radial deviation"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-palmar-largo",
+    "nombre": {
+      "es": "Palmar largo",
+      "ca": "Palmar llarg",
+      "en": "Palmaris longus"
+    },
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano",
+        "pos": 456,
+        "nivel": "codo"
+      }
+    ],
+    "accion": {
+      "es": "Tensión de la aponeurosis palmar y flexión de muñeca",
+      "ca": "Tensió de l'aponeurosi palmar i flexió del canell",
+      "en": "Tenses the palmar aponeurosis and flexes the wrist"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-flexor-comun-superficial-dedos",
+    "nombre": {
+      "es": "Flexor común superficial de los dedos",
+      "ca": "Flexor superficial dels dits",
+      "en": "Flexor digitorum superficialis"
+    },
+    "abreviatura": "FCS",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano",
+        "pos": 492,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de las interfalángicas proximales de los dedos II–V",
+      "ca": "Flexió de les interfalàngiques proximals dels dits II–V",
+      "en": "Flexion of the PIP joints of digits II–V"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-flexor-largo-pulgar",
+    "nombre": {
+      "es": "Flexor largo del pulgar",
+      "ca": "Flexor llarg del polze",
+      "en": "Flexor pollicis longus"
+    },
+    "abreviatura": "FLP",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-anterior",
+        "pos": 575,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de la interfalángica del pulgar",
+      "ca": "Flexió de la interfalàngica del polze",
+      "en": "Flexion of the thumb IP joint"
+    },
+    "pruebaFuerza": "t-fuerza-flp-fcp-indice",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-flexor-comun-profundo-dedos-ii-iii",
+    "nombre": {
+      "es": "Flexor común profundo de los dedos (II–III)",
+      "ca": "Flexor profund dels dits (II–III)",
+      "en": "Flexor digitorum profundus (II–III)"
+    },
+    "abreviatura": "FCP",
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-anterior",
+        "pos": 610,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de las interfalángicas distales del índice y el medio",
+      "ca": "Flexió de les interfalàngiques distals de l'índex i el mitjà",
+      "en": "Flexion of the DIP joints of the index and middle fingers"
+    },
+    "pruebaFuerza": "t-fuerza-flp-fcp-indice",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye C7."
+    }
+  },
+  {
+    "id": "m-pronador-cuadrado",
+    "nombre": {
+      "es": "Pronador cuadrado",
+      "ca": "Pronador quadrat",
+      "en": "Pronator quadratus"
+    },
+    "abreviatura": "PC",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-anterior",
+        "pos": 725,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Pronación (predomina con el codo flexionado)",
+      "ca": "Pronació (predomina amb el colze flexionat)",
+      "en": "Pronation (dominant with the elbow flexed)"
+    },
+    "pruebaFuerza": "t-pronacion-codo-flexionado",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye T1."
+    }
+  },
+  {
+    "id": "m-lumbricales-i-ii",
+    "nombre": {
+      "es": "Lumbricales I–II",
+      "ca": "Lumbricals I–II",
+      "en": "Lumbricals I–II"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano",
+        "pos": 880,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de la metacarpofalángica y extensión de las interfalángicas del índice y el medio",
+      "ca": "Flexió de la metacarpofalàngica i extensió de les interfalàngiques de l'índex i el mitjà",
+      "en": "MCP flexion and IP extension of the index and middle fingers"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall da C6–C7 (C8) para los lumbricales radiales; el prototipo da C8–T1."
+    }
+  },
+  {
+    "id": "m-abductor-corto-pulgar",
+    "nombre": {
+      "es": "Abductor corto del pulgar",
+      "ca": "Abductor curt del polze",
+      "en": "Abductor pollicis brevis"
+    },
+    "abreviatura": "ACP",
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano-recurrente",
+        "pos": 890,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Abducción palmar del pulgar",
+      "ca": "Abducció palmar del polze",
+      "en": "Palmar abduction of the thumb"
+    },
+    "pruebaFuerza": "t-abduccion-palmar-pulgar",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye C6–C7 en la musculatura tenar del mediano; aquí se dan C8–T1 (uso clínico habitual)."
+    }
+  },
+  {
+    "id": "m-flexor-corto-pulgar-superficial",
+    "nombre": {
+      "es": "Flexor corto del pulgar (cabeza superficial)",
+      "ca": "Flexor curt del polze (cap superficial)",
+      "en": "Flexor pollicis brevis (superficial head)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano-recurrente",
+        "pos": 915,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de la metacarpofalángica del pulgar",
+      "ca": "Flexió de la metacarpofalàngica del polze",
+      "en": "Flexion of the thumb MCP joint"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye C6–C7 en la musculatura tenar del mediano; aquí se dan C8–T1 (uso clínico habitual)."
+    }
+  },
+  {
+    "id": "m-oponente-pulgar",
+    "nombre": {
+      "es": "Oponente del pulgar",
+      "ca": "Oponent del polze",
+      "en": "Opponens pollicis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-mediano-recurrente",
+        "pos": 945,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Oposición del pulgar",
+      "ca": "Oposició del polze",
+      "en": "Thumb opposition"
+    },
+    "pruebaFuerza": "t-oposicion-pulgar",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye C6–C7 en la musculatura tenar del mediano; aquí se dan C8–T1 (uso clínico habitual)."
+    }
+  },
+  {
+    "id": "m-flexor-cubital-carpo",
+    "nombre": {
+      "es": "Flexor cubital del carpo",
+      "ca": "Flexor cubital del carp",
+      "en": "Flexor carpi ulnaris"
+    },
+    "abreviatura": "FCU",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital",
+        "pos": 448,
+        "nivel": "codo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión y desviación cubital de la muñeca",
+      "ca": "Flexió i desviació cubital del canell",
+      "en": "Wrist flexion and ulnar deviation"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-flexor-comun-profundo-dedos-iv-v",
+    "nombre": {
+      "es": "Flexor común profundo de los dedos (IV–V)",
+      "ca": "Flexor profund dels dits (IV–V)",
+      "en": "Flexor digitorum profundus (IV–V)"
+    },
+    "abreviatura": "FCP",
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital",
+        "pos": 480,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de las interfalángicas distales del anular y el meñique",
+      "ca": "Flexió de les interfalàngiques distals de l'anular i el dit petit",
+      "en": "Flexion of the DIP joints of the ring and little fingers"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-palmar-corto",
+    "nombre": {
+      "es": "Palmar corto",
+      "ca": "Palmar curt",
+      "en": "Palmaris brevis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-superficial",
+        "pos": 845,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Arruga la piel hipotenar",
+      "ca": "Arruga la pell hipotenar",
+      "en": "Wrinkles the hypothenar skin"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-abductor-menique",
+    "nombre": {
+      "es": "Abductor del meñique",
+      "ca": "Abductor del dit petit",
+      "en": "Abductor digiti minimi"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-profunda",
+        "pos": 850,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Abducción del 5.º dedo",
+      "ca": "Abducció del 5è dit",
+      "en": "Abduction of the little finger"
+    },
+    "pruebaFuerza": "t-abduccion-menique",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-flexor-corto-menique",
+    "nombre": {
+      "es": "Flexor corto del meñique",
+      "ca": "Flexor curt del dit petit",
+      "en": "Flexor digiti minimi brevis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-profunda",
+        "pos": 862,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de la metacarpofalángica del 5.º dedo",
+      "ca": "Flexió de la metacarpofalàngica del 5è dit",
+      "en": "Flexion of the little finger MCP joint"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-oponente-menique",
+    "nombre": {
+      "es": "Oponente del meñique",
+      "ca": "Oponent del dit petit",
+      "en": "Opponens digiti minimi"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-profunda",
+        "pos": 875,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Oposición del 5.º metacarpiano",
+      "ca": "Oposició del 5è metacarpià",
+      "en": "Opposition of the 5th metacarpal"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-interoseos",
+    "nombre": {
+      "es": "Interóseos dorsales y palmares",
+      "ca": "Interossis dorsals i palmars",
+      "en": "Dorsal and palmar interossei"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-profunda",
+        "pos": 905,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Abducción (dorsales) y aducción (palmares) de los dedos",
+      "ca": "Abducció (dorsals) i adducció (palmars) dels dits",
+      "en": "Finger abduction (dorsal) and adduction (palmar)"
+    },
+    "pruebaFuerza": "t-cross-finger",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-lumbricales-iii-iv",
+    "nombre": {
+      "es": "Lumbricales III–IV",
+      "ca": "Lumbricals III–IV",
+      "en": "Lumbricals III–IV"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-profunda",
+        "pos": 925,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de la metacarpofalángica y extensión de las interfalángicas del anular y el meñique",
+      "ca": "Flexió de la metacarpofalàngica i extensió de les interfalàngiques de l'anular i el dit petit",
+      "en": "MCP flexion and IP extension of the ring and little fingers"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-aductor-pulgar",
+    "nombre": {
+      "es": "Aductor del pulgar",
+      "ca": "Adductor del polze",
+      "en": "Adductor pollicis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-profunda",
+        "pos": 950,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Aducción del pulgar (pinza lateral)",
+      "ca": "Adducció del polze (pinça lateral)",
+      "en": "Thumb adduction (key pinch)"
+    },
+    "pruebaFuerza": "t-froment",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-flexor-corto-pulgar-profundo",
+    "nombre": {
+      "es": "Flexor corto del pulgar (cabeza profunda)",
+      "ca": "Flexor curt del polze (cap profund)",
+      "en": "Flexor pollicis brevis (deep head)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-cubital-profunda",
+        "pos": 965,
+        "nivel": "mano"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de la metacarpofalángica del pulgar",
+      "ca": "Flexió de la metacarpofalàngica del polze",
+      "en": "Flexion of the thumb MCP joint"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-triceps-cabeza-larga",
+    "nombre": {
+      "es": "Tríceps (cabeza larga)",
+      "ca": "Tríceps (cap llarg)",
+      "en": "Triceps (long head)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-radial",
+        "pos": 85,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de codo y de hombro (reflejo tricipital)",
+      "ca": "Extensió de colze i d'espatlla (reflex tricipital)",
+      "en": "Elbow and shoulder extension (triceps reflex)"
+    },
+    "pruebaFuerza": "t-extension-codo",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-triceps-cabeza-medial",
+    "nombre": {
+      "es": "Tríceps (cabeza medial)",
+      "ca": "Tríceps (cap medial)",
+      "en": "Triceps (medial head)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-radial",
+        "pos": 100,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de codo",
+      "ca": "Extensió de colze",
+      "en": "Elbow extension"
+    },
+    "pruebaFuerza": "t-extension-codo",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-triceps-cabeza-lateral",
+    "nombre": {
+      "es": "Tríceps (cabeza lateral)",
+      "ca": "Tríceps (cap lateral)",
+      "en": "Triceps (lateral head)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-radial",
+        "pos": 118,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de codo",
+      "ca": "Extensió de colze",
+      "en": "Elbow extension"
+    },
+    "pruebaFuerza": "t-extension-codo",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-anconeo",
+    "nombre": {
+      "es": "Ancóneo",
+      "ca": "Anconeu",
+      "en": "Anconeus"
+    },
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-radial",
+        "pos": 135,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión y estabilidad del codo",
+      "ca": "Extensió i estabilitat del colze",
+      "en": "Elbow extension and stability"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-braquiorradial",
+    "nombre": {
+      "es": "Braquiorradial",
+      "ca": "Braquioradial",
+      "en": "Brachioradialis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-radial",
+        "pos": 340,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Flexión de codo en posición neutra (reflejo estilorradial)",
+      "ca": "Flexió de colze en posició neutra (reflex estiloradial)",
+      "en": "Elbow flexion in mid-pronation (brachioradialis reflex)"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-extensor-radial-largo-carpo",
+    "nombre": {
+      "es": "Extensor radial largo del carpo",
+      "ca": "Extensor radial llarg del carp",
+      "en": "Extensor carpi radialis longus"
+    },
+    "abreviatura": "ECRL",
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-radial",
+        "pos": 375,
+        "nivel": "brazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión y desviación radial de la muñeca",
+      "ca": "Extensió i desviació radial del canell",
+      "en": "Wrist extension and radial deviation"
+    },
+    "pruebaFuerza": "t-extension-muneca",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-extensor-radial-corto-carpo",
+    "nombre": {
+      "es": "Extensor radial corto del carpo",
+      "ca": "Extensor radial curt del carp",
+      "en": "Extensor carpi radialis brevis"
+    },
+    "abreviatura": "ECRB",
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 470,
+        "nivel": "codo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de la muñeca",
+      "ca": "Extensió del canell",
+      "en": "Wrist extension"
+    },
+    "pruebaFuerza": "t-extension-muneca",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "Su rama puede nacer de la rama superficial (anotado en variantes del radial)."
+    }
+  },
+  {
+    "id": "m-supinador",
+    "nombre": {
+      "es": "Supinador",
+      "ca": "Supinador",
+      "en": "Supinator"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 492,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Supinación con el codo extendido",
+      "ca": "Supinació amb el colze estès",
+      "en": "Supination with the elbow extended"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall da C5–C6 (C7). Con pos 492 queda preservado en la arcada de Frohse (515), como en el prototipo; en la práctica puede afectarse parcialmente."
+    }
+  },
+  {
+    "id": "m-extensor-cubital-carpo",
+    "nombre": {
+      "es": "Extensor cubital del carpo",
+      "ca": "Extensor cubital del carp",
+      "en": "Extensor carpi ulnaris"
+    },
+    "abreviatura": "ECU",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 605,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión y desviación cubital de la muñeca",
+      "ca": "Extensió i desviació cubital del canell",
+      "en": "Wrist extension and ulnar deviation"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-extensor-comun-dedos",
+    "nombre": {
+      "es": "Extensor común de los dedos",
+      "ca": "Extensor dels dits",
+      "en": "Extensor digitorum"
+    },
+    "abreviatura": "ECD",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 615,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de las metacarpofalángicas de los dedos II–V",
+      "ca": "Extensió de les metacarpofalàngiques dels dits II–V",
+      "en": "Extension of the MCP joints of digits II–V"
+    },
+    "pruebaFuerza": "t-extension-mcf",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-extensor-menique",
+    "nombre": {
+      "es": "Extensor del meñique",
+      "ca": "Extensor del dit petit",
+      "en": "Extensor digiti minimi"
+    },
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 628,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de la metacarpofalángica del 5.º dedo",
+      "ca": "Extensió de la metacarpofalàngica del 5è dit",
+      "en": "Extension of the little finger MCP joint"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-abductor-largo-pulgar",
+    "nombre": {
+      "es": "Abductor largo del pulgar",
+      "ca": "Abductor llarg del polze",
+      "en": "Abductor pollicis longus"
+    },
+    "abreviatura": "ALP",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 660,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Abducción radial del pulgar",
+      "ca": "Abducció radial del polze",
+      "en": "Radial abduction of the thumb"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-extensor-corto-pulgar",
+    "nombre": {
+      "es": "Extensor corto del pulgar",
+      "ca": "Extensor curt del polze",
+      "en": "Extensor pollicis brevis"
+    },
+    "abreviatura": "ECP",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 680,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de la metacarpofalángica del pulgar",
+      "ca": "Extensió de la metacarpofalàngica del polze",
+      "en": "Extension of the thumb MCP joint"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-extensor-largo-pulgar",
+    "nombre": {
+      "es": "Extensor largo del pulgar",
+      "ca": "Extensor llarg del polze",
+      "en": "Extensor pollicis longus"
+    },
+    "abreviatura": "ELP",
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 700,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de la interfalángica del pulgar",
+      "ca": "Extensió de la interfalàngica del polze",
+      "en": "Extension of the thumb IP joint"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "m-extensor-propio-indice",
+    "nombre": {
+      "es": "Extensor propio del índice",
+      "ca": "Extensor de l'índex",
+      "en": "Extensor indicis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-interoseo-posterior",
+        "pos": 730,
+        "nivel": "antebrazo"
+      }
+    ],
+    "accion": {
+      "es": "Extensión de la metacarpofalángica del índice",
+      "ca": "Extensió de la metacarpofalàngica de l'índex",
+      "en": "Extension of the index MCP joint"
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  }
+]

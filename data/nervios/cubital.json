@@ -1,0 +1,79 @@
+{
+  "id": "n-cubital",
+  "nombre": {
+    "es": "Nervio cubital",
+    "ca": "Nervi cubital",
+    "en": "Ulnar nerve"
+  },
+  "origen": [
+    "pl-cordon-medial"
+  ],
+  "raices": [
+    "r-c8",
+    "r-t1"
+  ],
+  "segmentos": [
+    {
+      "id": "s-cubital",
+      "padre": null,
+      "nombre": {
+        "es": "N. cubital",
+        "ca": "N. cubital",
+        "en": "Ulnar nerve"
+      },
+      "tipo": "mixto",
+      "desde": 0,
+      "hasta": 815
+    },
+    {
+      "id": "s-cubital-superficial",
+      "padre": "s-cubital",
+      "origenPos": 815,
+      "nombre": {
+        "es": "Rama superficial",
+        "ca": "Branca superficial",
+        "en": "Superficial branch"
+      },
+      "tipo": "mixto",
+      "desde": 815,
+      "hasta": 975
+    },
+    {
+      "id": "s-cubital-profunda",
+      "padre": "s-cubital",
+      "origenPos": 815,
+      "nombre": {
+        "es": "Rama profunda",
+        "ca": "Branca profunda",
+        "en": "Deep branch"
+      },
+      "tipo": "motor",
+      "desde": 815,
+      "hasta": 975
+    }
+  ],
+  "descripcion": {
+    "es": "Sin ramas en el brazo. Pasa por el surco retroepitroclear y el túnel cubital, desciende bajo el flexor cubital del carpo y entra en la mano por el canal de Guyon, donde se divide en rama superficial (sensitiva, más el palmar corto) y profunda (motora). La rama cutánea dorsal nace 5–8 cm proximal a la muñeca e inerva el dorso cubital de la mano, el meñique y la mitad cubital del anular; la rama cutánea palmar inerva la eminencia hipotenar.",
+    "ca": "Sense branques al braç. Passa pel solc retroepitroclear i el túnel cubital, baixa sota el flexor cubital del carp i entra a la mà pel canal de Guyon, on es divideix en branca superficial (sensitiva, més el palmar curt) i profunda (motora). La branca cutània dorsal neix 5–8 cm proximal al canell i innerva el dors cubital de la mà, el dit petit i la meitat cubital de l'anular; la branca cutània palmar innerva l'eminència hipotenar.",
+    "en": "No branches in the arm. It runs through the retroepicondylar groove and the cubital tunnel, descends under flexor carpi ulnaris and enters the hand through Guyon's canal, where it divides into a superficial branch (sensory, plus palmaris brevis) and a deep branch (motor). The dorsal cutaneous branch arises 5–8 cm proximal to the wrist and supplies the ulnar dorsum of the hand, the little finger and the ulnar half of the ring finger; the palmar cutaneous branch supplies the hypothenar eminence."
+  },
+  "signoClave": {
+    "es": "Garra cubital, signo de Froment y signo de Wartenberg.",
+    "ca": "Urpa cubital, signe de Froment i signe de Wartenberg.",
+    "en": "Ulnar claw, Froment's sign and Wartenberg's sign."
+  },
+  "variantes": {
+    "es": "Con una anastomosis de Martin-Gruber, una lesión del cubital en el codo puede respetar intrínsecos que reciben fibras por el mediano.",
+    "ca": "Amb una anastomosi de Martin-Gruber, una lesió del cubital al colze pot respectar intrínsecs que reben fibres pel mitjà.",
+    "en": "With a Martin-Gruber anastomosis, an ulnar lesion at the elbow may spare intrinsic muscles that receive fibres via the median nerve."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7",
+      "f-stewart-4"
+    ],
+    "revision": "borrador",
+    "nota": "⚠ revisar: el prototipo da C8–T1 «± C7»; aquí solo C8–T1. Decisión nueva: el tronco se divide en Guyon (pos 815) en rama superficial y profunda, que salen como hermanas (en el prototipo la rama superficial era la continuación del tronco)."
+  }
+}
