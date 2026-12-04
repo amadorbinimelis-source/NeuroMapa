@@ -64,3 +64,14 @@
 - **Modelo:** cada reflejo lleva `musculos: ID[]` (bicipital → bíceps; estilorradial → braquiorradial; tricipital → las tres cabezas del tríceps). Se conservan `raices` y `nervio` para la Fase 2.
 - **Motor:** el reflejo sigue a sus músculos. Afectado (disminuido) si alguno está afectado; «en riesgo / a menudo preservado» si alguno lo está; preservado si la lesión queda por debajo de todos. Sustituye al ⚠ pendiente de P1.3.
 - **Validación:** falla si un reflejo no tiene músculos o si alguno no está inervado por su nervio.
+
+## 2026-12-04 · Fase 1 · P1.4 Vista Atlas
+- **Coordenadas de dibujo en `src/dibujo/`**, no en `data/`: son dibujo, no afirmaciones clínicas (mismo criterio que las láminas). `diagrama.ts` guarda el carril (central o lateral) de cada rama, el lado de algunos rótulos y el orden de las pestañas; `mapaCorporal.ts`, la silueta, una forma por cada zona de `zonas.json` y los colores y rótulos de los dermatomas. Un test falla si una zona no tiene forma, si una forma o un carril apunta a un ID inexistente o si una rama no tiene carril.
+- **Lo que se calcula, no se guarda:** la altura de las pastillas (se separan solas para no solaparse), las bandas de nivel (a partir del `nivel` de los datos; frontera a mitad de camino entre niveles) y la ruta de origen del nervio («Cordón lateral + Cordón medial · C6–T1»).
+- **Modelo:** la condición tiene un campo opcional `nombreCorto` (I18n) para el rótulo del mapa del nervio; si falta, se usa `nombre`. Rellenado en las 32 condiciones (es, ca, en).
+- **Pestañas del Atlas:** solo musculocutáneo, axilar, mediano, cubital y radial. Los cutáneos mediales y el intercostobraquial se abren como «territorio de referencia» al tocar su zona del mapa corporal.
+- **Móvil:** selector «Nervio | Mapa corporal» (cada mapa a pantalla completa) y panel clínico en hoja inferior con tres alturas (baja, media, alta). En pantallas de 900 px o más, columnas como en el prototipo.
+- **Encuadre inicial en el móvil:** limitado a un ancho legible y centrado en el nervio; el botón ⤢ muestra el mapa entero.
+- **Marca de revisión:** etiqueta «Borrador» / «Revisado» en la cabecera del panel y punto naranja en cada chip cuyo dato no está `validado`. Las `meta.nota` no se muestran en la app (solo están en castellano).
+- **Diferencias con el prototipo:** sin párrafo de «área» en los territorios (P1.2); el axilar muestra las bandas Axila / Brazo; láminas y miniaturas, en P1.5.
+- **Estado:** Zustand (nervio activo y capa del mapa se guardan en el dispositivo).

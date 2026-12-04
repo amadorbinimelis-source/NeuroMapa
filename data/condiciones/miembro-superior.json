@@ -6,6 +6,11 @@
       "ca": "Musculocutani a l'aixella i l'espatlla",
       "en": "Musculocutaneous nerve at the axilla and shoulder"
     },
+    "nombreCorto": {
+      "es": "Axila / hombro",
+      "ca": "Aixella / espatlla",
+      "en": "Axilla / shoulder"
+    },
     "tipo": "traumatica",
     "lugar": {
       "segmento": "s-musculocutaneo",
@@ -86,6 +91,11 @@
       "ca": "Atrapament al coracobraquial",
       "en": "Entrapment in coracobrachialis"
     },
+    "nombreCorto": {
+      "es": "Coracobraquial",
+      "ca": "Coracobraquial",
+      "en": "Coracobrachialis"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-musculocutaneo",
@@ -158,6 +168,11 @@
       "ca": "N. cutani lateral de l'avantbraç al colze",
       "en": "Lateral cutaneous nerve of the forearm at the elbow"
     },
+    "nombreCorto": {
+      "es": "Codo (tendón del bíceps)",
+      "ca": "Colze (tendó del bíceps)",
+      "en": "Elbow (biceps tendon)"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-musculocutaneo-cutaneo-lateral",
@@ -224,6 +239,11 @@
       "es": "Luxación anterior glenohumeral",
       "ca": "Luxació anterior glenohumeral",
       "en": "Anterior glenohumeral dislocation"
+    },
+    "nombreCorto": {
+      "es": "Luxación anterior",
+      "ca": "Luxació anterior",
+      "en": "Anterior dislocation"
     },
     "tipo": "traumatica",
     "lugar": {
@@ -305,6 +325,11 @@
       "ca": "Síndrome de l'espai quadrilàter",
       "en": "Quadrilateral space syndrome"
     },
+    "nombreCorto": {
+      "es": "Espacio cuadrilátero",
+      "ca": "Espai quadrilàter",
+      "en": "Quadrilateral space"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-axilar",
@@ -382,6 +407,11 @@
       "ca": "Fractura del coll quirúrgic de l'húmer",
       "en": "Fracture of the surgical neck of the humerus"
     },
+    "nombreCorto": {
+      "es": "Cuello quirúrgico",
+      "ca": "Coll quirúrgic",
+      "en": "Surgical neck"
+    },
     "tipo": "traumatica",
     "lugar": {
       "segmento": "s-axilar",
@@ -440,6 +470,11 @@
       "es": "Compresión de la rama posterior del axilar",
       "ca": "Compressió de la branca posterior de l'axil·lar",
       "en": "Compression of the posterior branch of the axillary nerve"
+    },
+    "nombreCorto": {
+      "es": "Rama posterior",
+      "ca": "Branca posterior",
+      "en": "Posterior branch"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -510,6 +545,11 @@
       "ca": "Branca anterior de l'axil·lar: abordatge transdeltoïdal o injecció",
       "en": "Anterior branch of the axillary nerve: transdeltoid approach or injection"
     },
+    "nombreCorto": {
+      "es": "Transdeltoideo",
+      "ca": "Transdeltoide",
+      "en": "Transdeltoid"
+    },
     "tipo": "traumatica",
     "lugar": {
       "segmento": "s-axilar-anterior",
@@ -574,6 +614,11 @@
       "es": "Mediano en el brazo: compresión o herida",
       "ca": "Mitjà al braç: compressió o ferida",
       "en": "Median nerve in the arm: compression or wound"
+    },
+    "nombreCorto": {
+      "es": "Brazo (compresión)",
+      "ca": "Braç (compressió)",
+      "en": "Arm (compression)"
     },
     "tipo": "traumatica",
     "lugar": {
@@ -650,6 +695,11 @@
       "ca": "Procés supracondili i lligament de Struthers",
       "en": "Supracondylar process and ligament of Struthers"
     },
+    "nombreCorto": {
+      "es": "Lig. de Struthers",
+      "ca": "Lligament de Struthers",
+      "en": "Struthers' ligament"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-mediano",
@@ -722,6 +772,11 @@
       "es": "Lacertus fibrosus (aponeurosis bicipital)",
       "ca": "Lacertus fibrosus (aponeurosi bicipital)",
       "en": "Lacertus fibrosus (bicipital aponeurosis)"
+    },
+    "nombreCorto": {
+      "es": "Lacertus fibrosus",
+      "ca": "Lacertus fibrosus",
+      "en": "Lacertus fibrosus"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -798,6 +853,11 @@
       "es": "Síndrome del pronador redondo",
       "ca": "Síndrome del pronador rodó",
       "en": "Pronator teres syndrome"
+    },
+    "nombreCorto": {
+      "es": "Pronador redondo",
+      "ca": "Pronador rodó",
+      "en": "Pronator teres"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -880,6 +940,11 @@
       "ca": "Arcada del flexor superficial dels dits",
       "en": "Flexor digitorum superficialis arch"
     },
+    "nombreCorto": {
+      "es": "Arcada del FCS",
+      "ca": "Arcada del FCS",
+      "en": "FDS arch"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-mediano",
@@ -938,6 +1003,11 @@
       "es": "Síndrome del interóseo anterior (Kiloh-Nevin)",
       "ca": "Síndrome de l'interossi anterior (Kiloh-Nevin)",
       "en": "Anterior interosseous syndrome (Kiloh-Nevin)"
+    },
+    "nombreCorto": {
+      "es": "Interóseo anterior",
+      "ca": "Interossi anterior",
+      "en": "Anterior interosseous"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -1016,6 +1086,11 @@
       "es": "Síndrome del túnel carpiano",
       "ca": "Síndrome del túnel carpià",
       "en": "Carpal tunnel syndrome"
+    },
+    "nombreCorto": {
+      "es": "Túnel carpiano",
+      "ca": "Túnel carpià",
+      "en": "Carpal tunnel"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -1114,6 +1189,11 @@
       "ca": "Branca motora recurrent del mitjà",
       "en": "Recurrent motor branch of the median nerve"
     },
+    "nombreCorto": {
+      "es": "Rama recurrente",
+      "ca": "Branca recurrent",
+      "en": "Recurrent branch"
+    },
     "tipo": "traumatica",
     "lugar": {
       "segmento": "s-mediano-recurrente",
@@ -1186,6 +1266,11 @@
       "ca": "Neuropatia digital del mitjà",
       "en": "Median digital neuropathy"
     },
+    "nombreCorto": {
+      "es": "Nn. digitales",
+      "ca": "Nn. digitals",
+      "en": "Digital nerves"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-mediano",
@@ -1251,6 +1336,11 @@
       "ca": "Arcada de Struthers (cubital)",
       "en": "Arcade of Struthers (ulnar)"
     },
+    "nombreCorto": {
+      "es": "Arcada de Struthers",
+      "ca": "Arcada de Struthers",
+      "en": "Arcade of Struthers"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-cubital",
@@ -1304,6 +1394,11 @@
       "es": "Surco retroepitroclear",
       "ca": "Solc retroepitroclear",
       "en": "Retroepicondylar groove"
+    },
+    "nombreCorto": {
+      "es": "Surco epitroclear",
+      "ca": "Solc epitroclear",
+      "en": "Retrocondylar groove"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -1404,6 +1499,11 @@
       "ca": "Síndrome del túnel cubital",
       "en": "Cubital tunnel syndrome"
     },
+    "nombreCorto": {
+      "es": "Túnel cubital (Osborne)",
+      "ca": "Túnel cubital (Osborne)",
+      "en": "Cubital tunnel (Osborne)"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-cubital",
@@ -1496,6 +1596,11 @@
       "ca": "Aponeurosi profunda flexora-pronadora",
       "en": "Deep flexor-pronator aponeurosis"
     },
+    "nombreCorto": {
+      "es": "Aponeurosis del FCU",
+      "ca": "Aponeurosi del FCU",
+      "en": "FCU aponeurosis"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-cubital",
@@ -1549,6 +1654,11 @@
       "es": "Canal de Guyon – zona I",
       "ca": "Canal de Guyon – zona I",
       "en": "Guyon's canal – zone I"
+    },
+    "nombreCorto": {
+      "es": "Guyon zona I",
+      "ca": "Guyon zona I",
+      "en": "Guyon zone I"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -1640,6 +1750,11 @@
       "ca": "Canal de Guyon – zona III (branca superficial)",
       "en": "Guyon's canal – zone III (superficial branch)"
     },
+    "nombreCorto": {
+      "es": "Guyon zona III",
+      "ca": "Guyon zona III",
+      "en": "Guyon zone III"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-cubital-superficial",
@@ -1706,6 +1821,11 @@
       "es": "Canal de Guyon – zona II (rama profunda)",
       "ca": "Canal de Guyon – zona II (branca profunda)",
       "en": "Guyon's canal – zone II (deep branch)"
+    },
+    "nombreCorto": {
+      "es": "Guyon zona II",
+      "ca": "Guyon zona II",
+      "en": "Guyon zone II"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -1782,6 +1902,11 @@
       "es": "Rama profunda distal (gancho del ganchoso)",
       "ca": "Branca profunda distal (ganxo del ganxut)",
       "en": "Distal deep branch (hook of the hamate)"
+    },
+    "nombreCorto": {
+      "es": "Gancho del ganchoso",
+      "ca": "Ganxo del ganxut",
+      "en": "Hook of hamate"
     },
     "tipo": "traumatica",
     "lugar": {
@@ -1863,6 +1988,11 @@
       "ca": "Radial a l'aixella: paràlisi per crosses",
       "en": "Radial nerve in the axilla: crutch palsy"
     },
+    "nombreCorto": {
+      "es": "Axila (muletas)",
+      "ca": "Aixella (crosses)",
+      "en": "Axilla (crutches)"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-radial",
@@ -1936,6 +2066,11 @@
     "nombre": {
       "es": "Surco espiral (canal de torsión)",
       "ca": "Solc espiral (canal de torsió)",
+      "en": "Spiral groove"
+    },
+    "nombreCorto": {
+      "es": "Surco espiral",
+      "ca": "Solc espiral",
       "en": "Spiral groove"
     },
     "tipo": "traumatica",
@@ -2032,6 +2167,11 @@
       "ca": "Septe intermuscular lateral (Holstein-Lewis)",
       "en": "Lateral intermuscular septum (Holstein-Lewis)"
     },
+    "nombreCorto": {
+      "es": "Septo intermuscular lat.",
+      "ca": "Septe intermuscular lat.",
+      "en": "Lateral intermuscular septum"
+    },
     "tipo": "traumatica",
     "lugar": {
       "segmento": "s-radial",
@@ -2093,6 +2233,11 @@
       "es": "Síndrome del túnel radial",
       "ca": "Síndrome del túnel radial",
       "en": "Radial tunnel syndrome"
+    },
+    "nombreCorto": {
+      "es": "Túnel radial",
+      "ca": "Túnel radial",
+      "en": "Radial tunnel"
     },
     "tipo": "atrapamiento",
     "lugar": {
@@ -2175,6 +2320,11 @@
       "ca": "Síndrome de l'interossi posterior (arcada de Frohse)",
       "en": "Posterior interosseous syndrome (arcade of Frohse)"
     },
+    "nombreCorto": {
+      "es": "Arcada de Frohse",
+      "ca": "Arcada de Frohse",
+      "en": "Arcade of Frohse"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-interoseo-posterior",
@@ -2256,6 +2406,11 @@
       "ca": "Vora distal del supinador",
       "en": "Distal edge of supinator"
     },
+    "nombreCorto": {
+      "es": "Borde distal supinador",
+      "ca": "Vora distal supinador",
+      "en": "Distal supinator edge"
+    },
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-interoseo-posterior",
@@ -2314,6 +2469,11 @@
       "es": "Síndrome de Wartenberg (queiralgia parestésica)",
       "ca": "Síndrome de Wartenberg (queiràlgia parestèsica)",
       "en": "Wartenberg's syndrome (cheiralgia paresthetica)"
+    },
+    "nombreCorto": {
+      "es": "Wartenberg",
+      "ca": "Wartenberg",
+      "en": "Wartenberg"
     },
     "tipo": "atrapamiento",
     "lugar": {

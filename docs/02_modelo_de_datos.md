@@ -86,6 +86,7 @@ Es una lesión en un lugar. **No lista lo que afecta: eso se calcula.**
 ```ts
 {
   id: "i-tunel-carpiano", nombre: I18n,
+  nombreCorto?: I18n,                               // rótulo del mapa del nervio («Túnel carpiano»); si falta, se usa nombre
   tipo: "atrapamiento" | "traumatica" | "radiculopatia" | "plexopatia",
   lugar: { segmento: "s-mediano", pos: 795, nivel: "muneca" }   // o { raiz: "r-c6" } o { plexo: "pl-tronco-superior" }
   preservaFrecuente: ID[],                          // p. ej., el FCU en el túnel cubital
