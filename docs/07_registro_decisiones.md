@@ -129,3 +129,17 @@
 - **Texto:** la perla del dermatoma del Atlas ya no dice «llegan en la Fase 2»; remite a la vista Raíces y plexo.
 - **Peso de raíz, revisado (Amador; sustituye la regla de P2.1):** en una **lesión de raíz**, un músculo con esa raíz como `principal` sale afectado y con ella como `secundaria`, «en riesgo / posible» (no debilidad segura; si no, C6 no se distinguiría del bíceps). En una **lesión de plexo** solo cuenta la raíz `principal`: Erb respeta el tríceps (C7) y el reflejo tricipital. Resuelve el ⚠ «consecuencia conocida de la regla de raíces» del motor de raíz y plexo. En la comparación, «en riesgo» se muestra como «(posible)».
 
+## 2026-12-04 · Fase 3 · P3.1 Diseño del motor de localización
+- **Lo esperado sale de `efectos()`**, con la misma regla que `comparar()`: lo que una condición no menciona es normal en ella.
+- **Puntuación:** explica +1 (+½ si es «posible»), contradice −2, concuerda y sin evaluar 0. Los pesos son parámetros del modelo, no cifras clínicas.
+- **Sensibilidad (A):** se marca en el mapa de nervio o en el de dermatomas. Entre mapas, «posible» a través de las `raices` de los territorios.
+- **Empates (B):** primero la lesión más económica (menos déficits predichos sin explorar). Los empates seguidos del mismo nervio se agrupan como «nivel compatible».
+- **Tests sin LR (C y decisión de Amador):** un positivo de los `hallazgosClave` solo desempata, no suma; un negativo no resta. La fórmula con LR se decide cuando exista el primero con fuente. `prevalenciaRelativa`, solo como orden.
+- **`siguienteTest()`:** primero lo que separa la 1.ª opción de la 2.ª (músculos, reflejos y zonas); si el grafo no las separa, un test de provocación o neurodinámico de una que no esté en la otra.
+
+## 2026-12-04 · Fase 3 · P3.2 Motor y casos de prueba
+- `src/engine/localizar.ts` (`localizar`, `puntuar`, `esperado`, `agrupar`) y `src/engine/siguienteTest.ts`, con tests.
+- **20 casos de prueba** en `tests/casos-localizar.ts` (14 de nervio periférico, 4 radiculopatías, 2 de plexo). Resultado: **19 de 20 primeros**; el test exige ≥ 18 primeros y ≥ 18 sin contradicciones en la respuesta correcta.
+- **Fallo:** «síndrome del pronador» sale 4.º; 1.º, lacertus fibrosus. En los datos, el FCR se inerva en pos 450, antes del síndrome del pronador (470) y después del lacertus (432); el caso tiene el FCR débil y el pronador redondo respetado. ⚠ revisar en datos si el FCR debe quedar por debajo del punto del síndrome del pronador.
+- **Empates ganados por el orden de `data/`** (sin nada que los separe en el grafo): surco espiral = Holstein-Lewis y arcada de Frohse = borde distal del supinador. Se agrupan como «nivel compatible» y `siguienteTest()` propone qué los separaría.
+
