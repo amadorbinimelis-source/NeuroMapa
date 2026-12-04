@@ -110,3 +110,10 @@
 - **Reflejos:** no se añade ninguno (el pectoral se descarta por su poco uso).
 - **Motor:** `efectos()` y `candidatas()` siguen solo con lesiones de segmento. Las de raíz y plexo se calcularán en una tarea aparte, antes de P2.2. Los tests de referencia del prototipo comprueban las 32 condiciones de segmento.
 - **Peso de raíz en lesiones de raíz y plexo (Amador):** un músculo cuenta como afectado si tiene la raíz lesionada como `principal` **o** como `secundaria`. Resuelve el ⚠ de `02_modelo_de_datos.md`.
+
+## 2026-12-04 · Fase 2 · Motor de raíz y plexo
+- **Raíz:** afectado todo músculo con esa raíz (`principal` o `secundaria`), los reflejos que la llevan en `raices` y su dermatoma. Preservados: el resto de músculos de los nervios que llevan esa raíz (C6 → eminencia tenar preservada). La sensibilidad de una raíz se lee en el dermatoma, no en los territorios de nervio.
+- **Plexo:** raíces del elemento (recorriendo `de`) → nervios que salen de él o de elementos distales (por `origen`) → afectado lo que comparte raíz. Preservados: lo que comparte raíz pero cuyo nervio sale antes (Erb → romboides, serrato, elevador de la escápula) y lo de los nervios lesionados que no comparte raíz (cordón lateral → eminencia tenar). Inervación doble con un solo nervio lesionado → «en riesgo». Territorios cutáneos con la misma regla; reflejos según sus músculos.
+- **Salida de `efectos()`:** grupo nuevo `dermatomas`, solo con contenido en lesiones de raíz.
+- **`candidatas()`:** incluye raíz y plexo; admite un dermatoma (`d-`) o una zona del mapa de dermatomas. Sigue siendo exactamente el inverso de `efectos()` (test).
+- ⚠ **Consecuencia conocida de la regla de raíces** (aproximación, no se corrige a mano): un músculo con varias raíces sale afectado si comparte cualquiera con el elemento, aunque sus fibras vayan por otro cordón (p. ej., tríceps en Erb por su C6 secundaria, con reflejo tricipital disminuido; flexor común superficial en el cordón lateral por C7). Se ajusta revisando los pesos de raíz de los músculos, no el motor.
