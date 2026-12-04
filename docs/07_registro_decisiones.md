@@ -94,3 +94,6 @@
   - *`lam-axilar-rama-anterior-transdeltoidea`*: la rama anterior, en línea discontinua por ir por la cara profunda del deltoides.
   - *`lam-mediano-digital`*: la arteria digital, dorsal al nervio, se dibuja por debajo y algo más periférica. La vista pasa a «dedo de la mano derecha, radial a la izquierda».
   - *`lam-interoseo-anterior`*: el músculo de Gantzer, por detrás del n. mediano (coinciden todos los estudios). Con el NIA la relación es discutida: Dellon y Mackinnon lo describen anterior al NIA y Caetano et al. (2015, doi:10.1590/1413-78522015230200955), posterior. Se dibuja el NIA por debajo del músculo y se avisa en el pie.
+
+## 2026-12-04 · Revisión de datos (Fase 1)
+- Amador revisa en la app los datos de la Fase 1: los 133 sin nota «⚠ revisar» pasan de `borrador` a `revisado`. Los 53 con ⚠ siguen en `borrador` hasta repasar su duda uno a uno. Ninguno está `validado` (requiere contrastarlo con la fuente).
