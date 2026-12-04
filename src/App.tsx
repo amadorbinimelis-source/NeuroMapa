@@ -63,7 +63,7 @@ export default function App() {
         )}
       </header>
 
-      <main className="contenido">{enAjustes ? <Ajustes onVolver={volver} /> : <modulo.Vista />}</main>
+      <main className={'contenido' + (!enAjustes && modulo.id === 'atlas' ? ' contenido-lleno' : '')}>{enAjustes ? <Ajustes onVolver={volver} /> : <modulo.Vista />}</main>
 
       <nav className="pestanas" aria-label={t('pestanas.navegacion')}>
         {MODULOS.map((m) => {

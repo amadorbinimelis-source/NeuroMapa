@@ -50,6 +50,8 @@ export const Lugar = z
 export const Condicion = z.strictObject({
   id: idDe('i'),
   nombre: I18n,
+  /** Rótulo corto para el mapa del nervio (p. ej., «Túnel carpiano»). Si falta, se usa `nombre`. */
+  nombreCorto: I18n.optional(),
   tipo: z.enum(['atrapamiento', 'traumatica', 'radiculopatia', 'plexopatia']),
   lugar: Lugar,
   preservaFrecuente: z.array(idDe('m', 'ct')),

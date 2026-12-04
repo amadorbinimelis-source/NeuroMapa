@@ -1,0 +1,454 @@
+/* Atlas: mapa del nervio, mapa corporal y panel clínico. Estilo heredado del prototipo. */
+:root {
+  --limb: light-dark(#e9ecf2, #232834);
+  --limb2: light-dark(#dde1e9, #1c212b);
+  --limbline: light-dark(#8e97a8, #5f6a80);
+  --halo: light-dark(#ffffff, #0d0f13);
+  --alto-hoja-baja: 92px;
+}
+
+/* ---------- Distribución ---------- */
+.app:has(.contenido-lleno) {
+  height: 100dvh;
+  min-height: 0;
+}
+.contenido-lleno {
+  flex: 1;
+  min-height: 0;
+  padding: 0 0 calc(var(--alto-pestanas) + env(safe-area-inset-bottom));
+}
+.atlas {
+  position: relative;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+.atlas-cabecera {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px 6px;
+  border-bottom: 1px solid var(--line);
+}
+.tarjeta {
+  grid-row: 2;
+  grid-column: 1;
+  min-height: 0;
+  position: relative;
+  padding-bottom: var(--alto-hoja-baja);
+}
+.atlas[data-vista='diagrama'] .tarjeta-mapa,
+.atlas[data-vista='mapa'] .tarjeta-diagrama {
+  display: none;
+}
+
+/* Pestañas de nervios */
+.tabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px;
+}
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+.tab {
+  flex: none;
+  min-height: var(--tactil);
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  font-weight: 600;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.tab span {
+  font: 500 11px ui-monospace, 'JetBrains Mono', monospace;
+  color: var(--muted);
+}
+.tab[aria-selected='true'] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.tab[aria-selected='true'] span {
+  color: color-mix(in srgb, var(--bg) 70%, transparent);
+}
+
+/* Control segmentado */
+.seg {
+  display: flex;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 3px;
+}
+.seg button {
+  flex: 1;
+  min-height: 38px;
+  border: 0;
+  background: none;
+  padding: 0 10px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+}
+.seg button[aria-pressed='true'] {
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 1px 3px var(--shadow);
+}
+.seg-vista button {
+  min-height: var(--tactil);
+}
+
+/* ---------- Diagrama ---------- */
+.diagrama {
+  position: relative;
+  height: 100%;
+}
+.diagrama-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+.diagrama-svg.arrastrando {
+  cursor: grabbing;
+}
+.zoom {
+  position: absolute;
+  right: 10px;
+  bottom: calc(var(--alto-hoja-baja) + 10px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.boton-flotante {
+  width: var(--tactil);
+  height: var(--tactil);
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  font-size: 20px;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+.pista {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 6px 10px;
+  pointer-events: none;
+}
+
+.band { fill: transparent; }
+.band.alt { fill: color-mix(in srgb, var(--ink) 3.5%, transparent); }
+.bandline { stroke: var(--line); stroke-dasharray: 4 6; }
+.bandlbl { fill: var(--muted); font-size: 13px; letter-spacing: 0.16em; text-anchor: middle; font-weight: 600; opacity: 0.8; }
+.nvs { fill: none; stroke: var(--shadow); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+.nvs.s { stroke-width: 9; }
+.nv { fill: none; stroke: var(--nerve); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; transition: opacity 0.25s; }
+.nv.s { stroke: var(--sens); stroke-width: 4.5; stroke-dasharray: 11 7; }
+.nv.dim { opacity: 0.32; }
+.nva, .nvr { fill: none; stroke: var(--aff); stroke-width: 8.5; stroke-linecap: round; stroke-linejoin: round; filter: url(#brillo); }
+.nvr { stroke: var(--route); }
+.nvf { fill: none; stroke: #fff; stroke-opacity: 0.9; stroke-width: 2.2; stroke-dasharray: 3 17; stroke-linecap: round; animation: flujo 1s linear infinite; }
+.br { fill: none; stroke: var(--nerve); stroke-width: 2.6; transition: opacity 0.25s; }
+.br.s { stroke: var(--sens); stroke-dasharray: 5 5; }
+.br.aff { stroke: var(--aff); stroke-width: 3.4; }
+.br.risk { stroke: var(--risk); stroke-width: 3.2; }
+.br.route { stroke: var(--route); stroke-width: 3.4; }
+.br.spare, .od.spare { opacity: 0.25; }
+.od { fill: var(--nerve); }
+.od.s { fill: var(--sens); }
+.od.aff { fill: var(--aff); }
+.od.risk { fill: var(--risk); }
+.od.route { fill: var(--route); }
+.pill { cursor: pointer; }
+.pill .pill-hit { fill: transparent; stroke: none; }
+.pill rect:not(.pill-hit) { fill: var(--panel2); stroke: color-mix(in srgb, var(--nerve) 65%, transparent); stroke-width: 1.4; transition: fill 0.2s, stroke 0.2s; }
+.pill.s rect:not(.pill-hit) { stroke: color-mix(in srgb, var(--sens) 75%, transparent); stroke-dasharray: 4 3; }
+.pill .pn { fill: var(--ink); font-size: 16px; font-weight: 500; }
+.pill .pr { fill: var(--muted); font: 500 12px ui-monospace, 'JetBrains Mono', monospace; }
+.pill.aff rect:not(.pill-hit) { fill: color-mix(in srgb, var(--aff) 18%, var(--panel)); stroke: var(--aff); stroke-width: 2; }
+.pill.risk rect:not(.pill-hit) { fill: color-mix(in srgb, var(--risk) 16%, var(--panel)); stroke: var(--risk); stroke-width: 2; }
+.pill.route rect:not(.pill-hit) { fill: color-mix(in srgb, var(--route) 18%, var(--panel)); stroke: var(--route); stroke-width: 2.2; }
+.pill.spare { opacity: 0.38; }
+.mk { cursor: pointer; }
+.mk .hit { fill: transparent; }
+.mk .mc { fill: var(--panel); stroke: var(--ink); stroke-width: 2.4; transition: stroke 0.2s, fill 0.2s; }
+.mk .md { fill: var(--nerve); }
+.mk.sel .mc { fill: var(--aff); stroke: var(--halo); }
+.mk.sel .md { fill: #fff; }
+.mk.cand .mc { stroke: var(--risk); stroke-width: 3; }
+.mk .ring { fill: none; stroke: var(--aff); stroke-width: 2.2; transform-box: fill-box; transform-origin: center; animation: latido 1.6s ease-out infinite; }
+.mk.cand .ring { stroke: var(--risk); }
+.ml { fill: color-mix(in srgb, var(--ink) 80%, var(--muted)); font-size: 14px; font-weight: 600; paint-order: stroke; stroke: var(--halo); stroke-width: 5px; stroke-linejoin: round; }
+.mk.sel .ml { fill: var(--aff); }
+.mk.cand .ml { fill: var(--risk); }
+.orig { fill: var(--nerve); stroke: var(--halo); stroke-width: 3; }
+.origlbl { fill: var(--muted); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.llab { fill: var(--muted); font-size: 13px; font-style: italic; font-weight: 500; paint-order: stroke; stroke: var(--halo); stroke-width: 5px; stroke-linejoin: round; }
+.pill:focus-visible rect:not(.pill-hit), .mk:focus-visible .mc { stroke: var(--route); stroke-width: 3; }
+.pill:focus, .mk:focus { outline: none; }
+
+@keyframes flujo { to { stroke-dashoffset: -20; } }
+@keyframes latido { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.3); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .nvf, .mk .ring { animation: none; }
+}
+
+/* ---------- Mapa corporal ---------- */
+.mapa {
+  height: 100%;
+  overflow-y: auto;
+  padding: 10px 12px 12px;
+}
+.mapa-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+.mapa-cabecera h3 { margin: 0; font-size: 14px; }
+.mapa-cabecera .seg button { min-height: var(--tactil); }
+.mapa-svg { display: block; width: 100%; height: auto; max-height: 62vh; }
+.limb-o { fill: none; stroke: var(--limbline); stroke-width: 2.4; }
+.limb-f { fill: url(#relleno-miembro); stroke: none; }
+.det { fill: none; stroke: var(--limbline); stroke-width: 0.8; opacity: 0.55; pointer-events: none; }
+.z { fill: transparent; stroke: color-mix(in srgb, var(--ink) 16%, transparent); stroke-width: 0.6; cursor: pointer; transition: fill 0.25s; }
+.z.other { fill: color-mix(in srgb, var(--muted) 16%, transparent); }
+.z.off { fill: color-mix(in srgb, var(--ink) 5%, transparent); }
+.z.mine { fill: color-mix(in srgb, var(--sens) 42%, transparent); }
+.z.mine.spare { fill: color-mix(in srgb, var(--nerve) 20%, transparent); }
+.z.mine.risk { fill: color-mix(in srgb, var(--risk) 60%, transparent); }
+.z.aff { fill: color-mix(in srgb, var(--aff) 75%, transparent); }
+.z.route { fill: color-mix(in srgb, var(--route) 70%, transparent); }
+.z:focus { outline: none; }
+.z:focus-visible { stroke: var(--route); stroke-width: 2; }
+.dz { stroke: var(--halo); stroke-width: 0.8; opacity: 0.78; cursor: pointer; }
+.dz.sel { opacity: 1; stroke: var(--ink); stroke-width: 2; }
+.dz:focus { outline: none; }
+.dzl { font-size: 11px; font-weight: 700; fill: #0d0f13; text-anchor: middle; pointer-events: none; }
+.figlbl { font-size: 11px; font-weight: 600; fill: var(--muted); text-anchor: middle; letter-spacing: 0.08em; }
+.side { font-size: 9.5px; fill: var(--muted); text-anchor: middle; }
+.mapa-leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 6px 4px 0;
+}
+.mapa-leyenda i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.ley-mine { background: color-mix(in srgb, var(--sens) 55%, transparent); }
+.ley-aff { background: var(--aff); }
+.ley-route { background: var(--route); }
+.ley-other { background: color-mix(in srgb, var(--muted) 30%, transparent); }
+
+/* ---------- Hoja inferior ---------- */
+.hoja {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -6px 24px var(--shadow);
+  transition: height 0.25s ease;
+}
+.hoja[data-altura='baja'] { height: var(--alto-hoja-baja); }
+.hoja[data-altura='media'] { height: 52%; }
+.hoja[data-altura='alta'] { height: calc(100% - 8px); }
+.hoja-tirador {
+  flex: none;
+  min-height: 64px;
+  padding: 8px 16px 6px;
+  touch-action: none;
+  cursor: grab;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.hoja-asa { width: 40px; height: 5px; border-radius: 3px; background: var(--line); }
+.hoja-titulo {
+  width: 100%;
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+.hoja-cuerpo {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 16px calc(16px + env(safe-area-inset-bottom));
+}
+.hoja[data-altura='baja'] .hoja-cuerpo { overflow: hidden; }
+
+/* ---------- Panel clínico ---------- */
+.antetitulo { font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+.panel-titulo { font-size: 20px; line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 8px; }
+.lead { margin: 0 0 12px; color: color-mix(in srgb, var(--ink) 82%, var(--muted)); }
+.sec { margin: 14px 0 0; }
+.sec h4 { margin: 0 0 6px; font-size: 12px; color: var(--muted); font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  position: relative;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 14px;
+  line-height: 1.3;
+  text-align: left;
+}
+button.chip { cursor: pointer; }
+/* Objetivo táctil de 44 px aunque el chip se vea más bajo. */
+button.chip::after { content: ''; position: absolute; inset: -4px 0; }
+.chip small { white-space: nowrap; font: 500 11px ui-monospace, 'JetBrains Mono', monospace; color: var(--muted); margin-left: 6px; }
+.chip.aff { border-color: color-mix(in srgb, var(--aff) 60%, transparent); background: color-mix(in srgb, var(--aff) 13%, var(--panel)); }
+.chip.risk { border-color: color-mix(in srgb, var(--risk) 60%, transparent); background: color-mix(in srgb, var(--risk) 13%, var(--panel)); }
+.chip.spare { opacity: 0.62; }
+.chip.s { border-style: dashed; }
+.chip.i::before { content: '◆'; color: var(--risk); margin-right: 6px; font-size: 10px; }
+.punto-revision {
+  width: 7px;
+  height: 7px;
+  margin-left: 7px;
+  border-radius: 50%;
+  border: 1.5px solid var(--risk);
+  flex: none;
+}
+.marca-revision {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1.5px dashed var(--risk);
+  color: var(--risk);
+  background: color-mix(in srgb, var(--risk) 10%, var(--panel));
+}
+.marca-revision.revisado { border-style: solid; border-color: var(--route); color: var(--route); background: color-mix(in srgb, var(--route) 10%, var(--panel)); }
+ul.cl { margin: 0; padding-left: 18px; }
+ul.cl li { margin: 3px 0; }
+.perla {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--route) 10%, var(--panel));
+  border: 1px solid color-mix(in srgb, var(--route) 35%, transparent);
+  font-size: 14px;
+}
+.perla b { color: var(--route); }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 14px; margin: 6px 0 4px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; }
+.nota-peso { color: var(--muted); font-size: 12px; }
+.referencia h3 { font-size: 15px; margin: 12px 0 2px; }
+.leyenda { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted); }
+.leyenda i { display: inline-block; width: 18px; height: 0; border-top: 4px solid; vertical-align: middle; margin-right: 6px; border-radius: 2px; }
+.leyenda .lg-n { border-color: var(--nerve); }
+.leyenda .lg-s { border-top: 3px dashed var(--sens); }
+.leyenda .lg-a { border-color: var(--aff); }
+.leyenda .lg-r { border-color: var(--route); }
+.leyenda .lg-k { border-color: var(--risk); }
+.leyenda .lg-i { width: 11px; height: 11px; border: 2px solid var(--ink); transform: rotate(45deg); border-radius: 2px; margin-right: 8px; }
+.lista-interfases { display: flex; flex-direction: column; }
+.li {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  border: 0;
+  background: none;
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  min-height: var(--tactil);
+}
+.li:active { background: var(--panel2); }
+.li.on { background: color-mix(in srgb, var(--aff) 12%, var(--panel)); }
+.li .d { width: 11px; height: 11px; flex: none; border: 2px solid var(--ink); transform: rotate(45deg); border-radius: 2px; }
+.li.on .d { background: var(--aff); border-color: var(--aff); }
+.li .t { flex: 1; font-size: 14px; font-weight: 500; }
+.li .lv { font-size: 12px; color: var(--muted); flex: none; }
+.pie-atlas { font-size: 12px; color: var(--muted); margin: 16px 0 0; }
+
+/* ---------- Pantalla ancha: columnas como en el prototipo ---------- */
+@media (min-width: 900px) {
+  .atlas {
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 430px);
+    grid-template-rows: auto auto minmax(0, 1fr);
+    grid-template-areas: 'cab cab' 'diag mapa' 'diag hoja';
+    gap: 12px;
+    padding: 0 12px 12px;
+  }
+  .atlas-cabecera { grid-area: cab; border: 0; padding: 10px 0 0; }
+  .seg-vista { display: none; }
+  .tarjeta {
+    padding-bottom: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  .atlas[data-vista] .tarjeta-diagrama { display: block; grid-area: diag; }
+  .atlas[data-vista] .tarjeta-mapa { display: block; grid-area: mapa; }
+  .mapa-svg { max-height: 34vh; }
+  .zoom { bottom: 12px; }
+  .hoja,
+  .hoja[data-altura] {
+    grid-area: hoja;
+    position: static;
+    height: auto;
+    min-height: 0;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: none;
+  }
+  .hoja-tirador { display: none; }
+  .hoja-cuerpo, .hoja[data-altura='baja'] .hoja-cuerpo { overflow-y: auto; padding-top: 16px; }
+}

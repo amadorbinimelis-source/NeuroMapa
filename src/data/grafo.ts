@@ -2,7 +2,9 @@
  * Carga de data/ y acceso al grafo con índices por ID (03_arquitectura.md · src/data).
  * Los datos ya están comprobados por `npm run validar`; aquí solo se indexan.
  */
-import type { Condicion, Musculo, Nervio, Reflejo, Segmento, Territorio, Zona } from '../../schema/index';
+import type {
+  Condicion, Dermatoma, Musculo, Nervio, Plexo, Raiz, Reflejo, Segmento, Territorio, Test, Zona,
+} from '../../schema/index';
 
 export type DatosGrafo = {
   nervios: Nervio[];
@@ -11,6 +13,10 @@ export type DatosGrafo = {
   reflejos: Reflejo[];
   zonas: Zona[];
   condiciones: Condicion[];
+  raices: Raiz[];
+  plexo: Plexo[];
+  dermatomas: Dermatoma[];
+  tests: Test[];
 };
 
 export type Grafo = DatosGrafo & {
@@ -51,4 +57,8 @@ export const grafo: Grafo = crearGrafo({
   reflejos: lista<Reflejo>('/data/reflejos.json'),
   zonas: lista<Zona>('/data/zonas.json'),
   condiciones: deCarpeta<Condicion>('condiciones'),
+  raices: lista<Raiz>('/data/raices.json'),
+  plexo: lista<Plexo>('/data/plexo.json'),
+  dermatomas: lista<Dermatoma>('/data/dermatomas.json'),
+  tests: lista<Test>('/data/tests.json'),
 });
