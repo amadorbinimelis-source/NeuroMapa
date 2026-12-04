@@ -109,7 +109,7 @@
       "paraDiferenciar": "Per diferenciar",
       "perlaMusculo": "si aquest múscul està feble, compara'l amb músculs de les mateixes arrels ({{raices}}) innervats per altres nervis: si també fallen, sospita d'arrel o plexe.",
       "perlaTerritorio": "si l'alteració sensitiva no respecta aquest territori i segueix una banda longitudinal, revisa els dermatomes al mapa corporal.",
-      "perlaDermatoma": "compara'l amb el territori del nervi perifèric: una banda longitudinal que creua diversos territoris nerviosos apunta a l'arrel. Les lesions d'arrel arriben a la Fase 2.",
+      "perlaDermatoma": "compara'l amb el territori del nervi perifèric: una banda longitudinal que creua diversos territoris nerviosos apunta a l'arrel. Les lesions d'arrel són a la vista Arrels i plexe.",
       "vistas": "Vistes",
       "origen": "Origen",
       "signoClave": "Signe clau",
@@ -430,5 +430,99 @@
         "distancia": "≈ 9 cm"
       }
     }
+  },
+  "raices": {
+    "modos": {
+      "aria": "Mode de la vista",
+      "recorrido": "Recorregut",
+      "lesion": "Lesió",
+      "comparar": "Comparar"
+    },
+    "columnas": {
+      "raices": "Arrels",
+      "troncos": "Troncs",
+      "divisiones": "Div.",
+      "cordones": "Cordons",
+      "nervios": "Nervis"
+    },
+    "corto": {
+      "pl-tronco-superior": "S",
+      "pl-tronco-medio": "M",
+      "pl-tronco-inferior": "I",
+      "pl-division-anterior-superior": "A",
+      "pl-division-posterior-superior": "P",
+      "pl-division-anterior-medio": "A",
+      "pl-division-posterior-medio": "P",
+      "pl-division-anterior-inferior": "A",
+      "pl-division-posterior-inferior": "P",
+      "pl-cordon-lateral": "L",
+      "pl-cordon-medial": "M",
+      "pl-cordon-posterior": "P"
+    },
+    "tipos": {
+      "raiz": "Arrel",
+      "tronco": "Tronc",
+      "division": "Divisió",
+      "cordon": "Cordó",
+      "nervio": "Nervi"
+    },
+    "aria": {
+      "diagrama": "Diagrama del plexe braquial dret: arrels, troncs, divisions, cordons i nervis",
+      "elegirRaiz": "Triar arrel"
+    },
+    "dermatoma": "Dermatoma {{raiz}}",
+    "leyenda": {
+      "recorrido": "Recorregut",
+      "afectado": "Afectat",
+      "riesgo": "En risc",
+      "a": "A",
+      "b": "B"
+    },
+    "panel": {
+      "musculosPorNervio": "Músculs amb aquesta arrel ({{n}}), per nervi",
+      "secundaria": "sec.",
+      "notaSecundaria": "«sec.»: l'arrel és secundària en aquest múscul. N'hi ha prou per comptar-lo com a afectat en una lesió d'arrel.",
+      "dermatoma": "Dermatoma",
+      "reflejos": "Reflexos",
+      "sinReflejo": "Sense reflex osteotendinós habitual",
+      "recorrido": "Recorregut",
+      "vieneDe": "Ve de",
+      "sigueEn": "Continua a",
+      "salen": "Nervis que en surten",
+      "raices": "Arrels",
+      "lesionesAqui": "Lesions en aquest punt",
+      "musculos": "Músculs ({{n}})",
+      "abrirAtlas": "Obrir a l'Atles",
+      "perlaRaiz": "si fallen músculs de diversos nervis que comparteixen aquesta arrel, pensa en arrel o plexe abans que en un nervi perifèric.",
+      "lesiones": "Lesions d’arrel i plexe",
+      "eligeLesion": "Toca una lesió per veure què afecta, què està en risc i què es respecta.",
+      "lesionRaiz": "Lesió d'arrel",
+      "lesionPlexo": "Lesió de plexe",
+      "compararCon": "Comparar amb el seu diferencial",
+      "titulo": "Arrels i plexe"
+    },
+    "comparar": {
+      "a": "A",
+      "b": "B",
+      "intercambiar": "Intercanviar A i B",
+      "elegirA": "Condició A",
+      "elegirB": "Condició B",
+      "grupoRaizPlexo": "Arrel i plexe",
+      "sugeridos": "Diferencial d'A",
+      "frente": "{{a}} enfront de {{b}}",
+      "diferencian": "El que les diferencia ({{n}})",
+      "comparten": "El que comparteixen ({{n}})",
+      "nada": "Res.",
+      "sensibilidad": "Sensibilitat",
+      "sinSensitivo": "Sense dèficit sensitiu",
+      "prueba": "Prova: {{test}}",
+      "estado": {
+        "afectado": "Afectat",
+        "enRiesgo": "Possible",
+        "normal": "Normal"
+      },
+      "nota": "Surt del que calcula el motor per a cada condició. Un múscul o reflex que una condició no esmenta compta com a normal en aquesta. La sensibilitat no es creua: una arrel dona un dermatoma i un nervi, el seu territori cutani."
+    },
+    "pie": "Eina educativa. Esquema simplificat del plexe braquial dret (C5–T1); hi ha variabilitat (plexe prefixat i postfixat, aportacions de C4 i T2). No substitueix l'exploració ni l'EMG."
   }
 }

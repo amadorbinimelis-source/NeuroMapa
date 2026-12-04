@@ -5,13 +5,14 @@
 import { create } from 'zustand';
 import { guardar, leer } from '../../almacen';
 import { NERVIOS_CON_PESTANA } from '../../dibujo/diagrama';
+import type { AlturaHoja } from '../../components/Panel/HojaInferior';
 
 export type Seleccion =
   | { tipo: 'condicion' | 'musculo' | 'territorio' | 'zona' | 'dermatoma'; id: string }
   | null;
 export type Capa = 'nervio' | 'dermatomas';
 export type VistaAtlas = 'diagrama' | 'mapa';
-export type AlturaHoja = 'baja' | 'media' | 'alta';
+export type { AlturaHoja };
 
 type EstadoAtlas = {
   nervio: string;

@@ -14,7 +14,7 @@ import '../styles/atlas.css';
 export default function Atlas() {
   const { t } = useTranslation();
   const tr = useTr();
-  const { nervio, vista, cambiarNervio, cambiarVista } = useAtlas();
+  const { nervio, vista, cambiarNervio, cambiarVista, hoja, cambiarHoja, seleccion } = useAtlas();
   const nervios = NERVIOS_CON_PESTANA.map((id) => grafo.nervios.find((n) => n.id === id)!);
 
   return (
@@ -52,7 +52,7 @@ export default function Atlas() {
         <MapaCorporal />
       </section>
 
-      <HojaInferior titulo={<TituloPanel />}>
+      <HojaInferior titulo={<TituloPanel />} hoja={hoja} cambiarHoja={cambiarHoja} reinicio={`${nervio}|${seleccion?.tipo}|${seleccion?.id}`}>
         <PanelClinico />
       </HojaInferior>
     </div>

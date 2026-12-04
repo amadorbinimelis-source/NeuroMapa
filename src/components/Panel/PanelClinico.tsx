@@ -3,38 +3,17 @@
  * zona de referencia o dermatoma. Todo se lee del grafo y del motor.
  */
 import { useTranslation } from 'react-i18next';
-import type { Meta, Segmento } from '../../../schema/index';
+import type { Segmento } from '../../../schema/index';
 import { grafo } from '../../data/grafo';
-import type { Reparto } from '../../engine/efectos';
 import { rangoRaices } from '../../dibujo/disenoDiagrama';
 import { nervioDeSegmento, origenDe, useAnalisis, useTr } from '../../views/atlas/analisis';
 import { useAtlas } from '../../views/atlas/estado';
-import { Chip, MarcaRevision, type EstadoChip } from '../Chip/Chip';
+import { Chip, MarcaRevision } from '../Chip/Chip';
 import { Lamina, MiniaturaLamina } from '../Lamina/Lamina';
+import { BloqueEfectos, Encabezado, Seccion } from './BloqueEfectos';
 
 const musculo = (id: string) => grafo.musculos.find((m) => m.id === id)!;
 const territorio = (id: string) => grafo.territorios.find((t) => t.id === id)!;
-
-function Seccion({ titulo, children }: { titulo: string; children: React.ReactNode }) {
-  if (!children) return null;
-  return (
-    <div className="sec">
-      <h4>{titulo}</h4>
-      {children}
-    </div>
-  );
-}
-
-function Encabezado({ antetitulo, titulo, meta }: { antetitulo: string; titulo: string; meta?: Meta }) {
-  return (
-    <>
-      <div className="antetitulo">{antetitulo}</div>
-      <h2 className="panel-titulo">
-        {titulo} <MarcaRevision meta={meta} />
-      </h2>
-    </>
-  );
-}
 
 /** Título corto para el tirador de la hoja. */
 export function TituloPanel() {
@@ -68,46 +47,11 @@ export function PanelClinico() {
     .filter((c) => 'segmento' in c.lugar && segmentosDelNervio.has(c.lugar.segmento))
     .sort((a, b) => ('pos' in a.lugar ? a.lugar.pos : 0) - ('pos' in b.lugar ? b.lugar.pos : 0));
 
-  const chipMusculo = (id: string, estado: EstadoChip) => {
-    const m = musculo(id);
-    return (
-      <Chip
-        key={id}
-        texto={tr(m.nombre)}
-        detalle={rangoRaices(m.raices.map((r) => r.raiz), grafo)}
-        estado={estado}
-        meta={m.meta}
-        alTocar={() => seleccionar({ tipo: 'musculo', id })}
-      />
-    );
-  };
-  const chipTerritorio = (id: string, estado: EstadoChip) => {
-    const x = territorio(id);
-    return (
-      <Chip key={id} texto={tr(x.nombre)} estado={estado} sensitivo meta={x.meta} alTocar={() => seleccionar({ tipo: 'territorio', id })} />
-    );
-  };
-  const chipReflejo = (id: string, estado: EstadoChip) => {
-    const r = grafo.reflejos.find((x) => x.id === id)!;
-    return <Chip key={id} texto={tr(r.nombre)} detalle={rangoRaices(r.raices, grafo)} estado={estado} meta={r.meta} />;
-  };
-  const chips = (ids: string[], f: (id: string, e: EstadoChip) => React.ReactNode, e: EstadoChip) =>
-    ids.length ? <div className="chips">{ids.map((id) => f(id, e))}</div> : null;
-  const lista = (xs: string[]) =>
-    xs.length ? (
-      <ul className="cl">
-        {xs.map((x, i) => (
-          <li key={i}>{x}</li>
-        ))}
-      </ul>
-    ) : null;
-
   let cuerpo: React.ReactNode;
 
   if (condicion && efectos) {
     const c = condicion;
     const l = c.lugar as { segmento: string; pos: number; nivel: string };
-    const repartoReflejos: Reparto = efectos.reflejos;
     cuerpo = (
       <>
         {c.lamina && <Lamina key={c.lamina} id={c.lamina} />}
@@ -116,43 +60,12 @@ export function PanelClinico() {
           titulo={tr(c.nombre)}
           meta={c.meta}
         />
-        <p className="lead">{tr(c.etiologia)}</p>
-        <Seccion titulo={t('atlas.panel.motorAfectado')}>{chips(efectos.musculos.afectados, chipMusculo, 'aff')}</Seccion>
-        <Seccion titulo={t(c.enRiesgoSinDeficit ? 'atlas.panel.enRiesgoSinDeficit' : 'atlas.panel.aMenudoPreservado')}>
-          {chips(efectos.musculos.enRiesgo, chipMusculo, 'risk')}
-        </Seccion>
-        <Seccion titulo={t('atlas.panel.sensitivoAfectado')}>
-          {chips(efectos.territorios.afectados, chipTerritorio, 'aff') ?? (
-            <div className="chips">
-              <Chip texto={t('atlas.panel.sinDeficitSensitivo')} estado="spare" />
-            </div>
-          )}
-        </Seccion>
-        <Seccion titulo={t('atlas.panel.reflejos')}>
-          {repartoReflejos.afectados.length + repartoReflejos.enRiesgo.length + repartoReflejos.preservados.length > 0 && (
-            <div className="chips">
-              {repartoReflejos.afectados.map((id) => chipReflejo(id, 'aff'))}
-              {repartoReflejos.enRiesgo.map((id) => chipReflejo(id, 'risk'))}
-              {repartoReflejos.preservados.map((id) => chipReflejo(id, 'spare'))}
-            </div>
-          )}
-        </Seccion>
-        <Seccion titulo={t('atlas.panel.preservado')}>
-          {efectos.musculos.preservados.length + efectos.territorios.preservados.length > 0 && (
-            <div className="chips">
-              {efectos.musculos.preservados.map((id) => chipMusculo(id, 'spare'))}
-              {efectos.territorios.preservados.map((id) => chipTerritorio(id, 'spare'))}
-            </div>
-          )}
-        </Seccion>
-        <Seccion titulo={t('atlas.panel.clinica')}>{lista(c.clinica.map(tr))}</Seccion>
-        <Seccion titulo={t('atlas.panel.exploracion')}>
-          {lista(c.hallazgosClave.map((h) => grafo.tests.find((x) => x.id === h.test)).filter((x) => !!x).map((x) => tr(x.nombre)))}
-        </Seccion>
-        <div className="perla">
-          <b>{t('atlas.panel.diferencial')} · </b>
-          {tr(c.perla)}
-        </div>
+        <BloqueEfectos
+          condicion={c}
+          efectos={efectos}
+          alTocarMusculo={(id) => seleccionar({ tipo: 'musculo', id })}
+          alTocarTerritorio={(id) => seleccionar({ tipo: 'territorio', id })}
+        />
       </>
     );
   } else if (sel && (sel.tipo === 'musculo' || sel.tipo === 'territorio')) {

@@ -127,7 +127,7 @@ export function raicesDePlexo(id: string, g: Grafo): Set<string> {
 }
 
 /** El elemento y todos los que están por debajo de él (los que lo tienen en su cadena de «de»). */
-function elementosDistales(id: string, g: Grafo): Set<string> {
+export function elementosDistales(id: string, g: Grafo): Set<string> {
   const salida = new Set([id]);
   let crece = true;
   while (crece) {
