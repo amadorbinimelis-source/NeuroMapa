@@ -61,11 +61,21 @@ export function efectos(condicion: Condicion, g: Grafo): Efectos {
     return r;
   };
 
+  const musculos = repartir(g.musculos.map((m) => ({ id: m.id, puntos: m.inervacion })));
+
+  // Reflejos del nervio lesionado: siguen a sus músculos. Falla (afectado) si la lesión está por encima
+  // de alguno de ellos; «en riesgo» si alguno está en riesgo; si la lesión queda por debajo de todos, normal.
+  const reflejos: Reparto = { afectados: [], preservados: [], enRiesgo: [] };
+  for (const rf of g.reflejos) {
+    if (rf.nervio !== nervio) continue;
+    if (rf.musculos.some((m) => musculos.afectados.includes(m))) reflejos.afectados.push(rf.id);
+    else if (rf.musculos.some((m) => musculos.enRiesgo.includes(m))) reflejos.enRiesgo.push(rf.id);
+    else reflejos.preservados.push(rf.id);
+  }
+
   return {
-    musculos: repartir(g.musculos.map((m) => ({ id: m.id, puntos: m.inervacion }))),
+    musculos,
     territorios: repartir(g.territorios.map((t) => ({ id: t.id, puntos: [{ segmento: t.segmento, pos: t.pos }] }))),
-    // ⚠ revisar: un reflejo solo indica su nervio, no un punto del nervio, así que en una lesión de
-    // segmento no se puede calcular. Queda vacío hasta decidir cómo enlazarlo (p. ej., con su músculo).
-    reflejos: { afectados: [], preservados: [], enRiesgo: [] },
+    reflejos,
   };
 }

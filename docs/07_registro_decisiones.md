@@ -58,3 +58,9 @@
 - **Reflejos:** vacíos en lesiones de segmento, porque un reflejo solo indica su nervio. ⚠ Pendiente: enlazar cada reflejo a su músculo (bicipital → bíceps, estilorradial → braquiorradial, tricipital → tríceps).
 - **candidatas(músculo | territorio | zona):** condiciones de segmento situadas en el camino del nervio hasta su punto de inervación (pos ≤). Un test garantiza que es exactamente el inverso de efectos().
 - **Tests de referencia:** las 32 condiciones reproducen lo que mostraba el prototipo (generado con su propio motor). Única diferencia: la rama articular del axilar (decisión de P1.2).
+
+## 2026-12-04 · Fase 1 · Reflejos en lesiones de nervio
+- **Regla clínica (Amador):** si el nervio está comprometido por encima del músculo del reflejo, el reflejo puede fallar; si está comprometido por debajo, no.
+- **Modelo:** cada reflejo lleva `musculos: ID[]` (bicipital → bíceps; estilorradial → braquiorradial; tricipital → las tres cabezas del tríceps). Se conservan `raices` y `nervio` para la Fase 2.
+- **Motor:** el reflejo sigue a sus músculos. Afectado (disminuido) si alguno está afectado; «en riesgo / a menudo preservado» si alguno lo está; preservado si la lesión queda por debajo de todos. Sustituye al ⚠ pendiente de P1.3.
+- **Validación:** falla si un reflejo no tiene músculos o si alguno no está inervado por su nervio.

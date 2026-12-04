@@ -47,8 +47,37 @@ describe('efectos() se calcula desde la anatomía', () => {
     expect(() => efectos(c, grafo)).toThrow(/Fase 2/);
   });
 
-  it('los reflejos quedan vacíos en lesiones de segmento (⚠ pendiente de decidir)', () => {
-    const r = efectos(grafo.condiciones[0], grafo).reflejos;
-    expect(r).toEqual({ afectados: [], preservados: [], enRiesgo: [] });
+});
+
+describe('efectos() · reflejos: fallan si la lesión está por encima de su músculo', () => {
+  const reflejos = (id: string) => {
+    const c = grafo.condiciones.find((x) => x.id === id)!;
+    return ordenar(efectos(c, grafo).reflejos);
+  };
+  const r = (afectados: string[], enRiesgo: string[], preservados: string[]) => ({ afectados, enRiesgo, preservados });
+
+  it('radial en la axila: tricipital y estilorradial fallan', () => {
+    expect(reflejos('i-radial-axila')).toEqual(r(['rf-estilorradial', 'rf-tricipital'], [], []));
+  });
+  it('surco espiral: tricipital normal, estilorradial falla', () => {
+    expect(reflejos('i-radial-surco-espiral')).toEqual(r(['rf-estilorradial'], [], ['rf-tricipital']));
+  });
+  it('interóseo posterior (Frohse): los dos reflejos del radial normales', () => {
+    expect(reflejos('i-arcada-frohse')).toEqual(r([], [], ['rf-estilorradial', 'rf-tricipital']));
+  });
+  it('musculocutáneo en la axila: bicipital falla', () => {
+    expect(reflejos('i-musculocutaneo-axila')).toEqual(r(['rf-bicipital'], [], []));
+  });
+  it('cutáneo lateral del antebrazo en el codo: bicipital normal', () => {
+    expect(reflejos('i-cutaneo-lateral-antebrazo-codo')).toEqual(r([], [], ['rf-bicipital']));
+  });
+  it('nervios sin reflejo propio (mediano, cubital, axilar): lista vacía', () => {
+    for (const id of ['i-tunel-carpiano', 'i-tunel-cubital', 'i-espacio-cuadrilatero']) {
+      expect(reflejos(id)).toEqual(r([], [], []));
+    }
+  });
+  it('si el músculo está en riesgo, el reflejo también', () => {
+    const c = { ...grafo.condiciones.find((x) => x.id === 'i-musculocutaneo-axila')!, enRiesgoSinDeficit: true };
+    expect(ordenar(efectos(c, grafo).reflejos)).toEqual(r([], ['rf-bicipital'], []));
   });
 });

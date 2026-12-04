@@ -77,8 +77,9 @@ Las **zonas** (`z-...`) son las regiones dibujables del mapa corporal. El 2D y e
 
 ### Reflejo (`data/reflejos.json`)
 ```ts
-{ id: "rf-bicipital", nombre: I18n, raices: ["r-c5","r-c6"], nervio: "n-musculocutaneo", meta }
+{ id: "rf-bicipital", nombre: I18n, raices: ["r-c5","r-c6"], nervio: "n-musculocutaneo", musculos: ["m-biceps-braquial"], meta }
 ```
+`musculos` son los músculos que hacen el reflejo; deben estar inervados por `nervio`. En una lesión de nervio el reflejo sigue a sus músculos (ver `efectos`). `raices` se usa en las lesiones de raíz y plexo.
 
 ### Condición (`data/condiciones/<region>.json`, lista de condiciones)
 Es una lesión en un lugar. **No lista lo que afecta: eso se calcula.**
@@ -126,7 +127,7 @@ La ficha de exploración muestra el valor diagnóstico leyendo los `hallazgosCla
 
 ## Funciones del motor (`src/engine/`, funciones puras con tests)
 - `efectos(condicion) → { musculos: {afectados, preservados, enRiesgo}, territorios: {...}, reflejos: {...} }`. Depende del tipo de `lugar`:
-  - **Segmento:** recorre el árbol desde `lugar.pos` hacia distal (incluye las ramas cuyo `origenPos` es distal a la lesión).
+  - **Segmento:** recorre el árbol desde `lugar.pos` hacia distal (incluye las ramas cuyo `origenPos` es distal a la lesión). Los reflejos del nervio lesionado siguen a sus `musculos`: afectado si alguno está afectado, en riesgo si alguno está en riesgo y, si la lesión queda por debajo de todos, preservado.
   - **Raíz:** usa `raices` de músculos, dermatomas y reflejos.
   - **Plexo:** 1) calcula las raíces que lleva el elemento lesionado (recorriendo `de`); 2) busca los nervios que salen de él o de elementos distales a él (por `origen`); 3) dentro de esos nervios, marca como afectados los músculos y territorios cuyas raíces coinciden con las del elemento. Así, una lesión del cordón lateral afecta al pronador redondo (C6–C7) pero no a la eminencia tenar (C8–T1), aunque ambos sean del mediano, y respeta el romboides y el supraespinoso, cuyos nervios salen antes. ⚠ revisar: qué peso de raíz (`principal` o también `secundaria`) basta para considerar afectado un músculo.
 - `candidatas(musculo | zona) → condicion[]`: el razonamiento inverso.
@@ -140,6 +141,7 @@ Falla si encuentra:
 - una `pos` fuera del tramo `desde`–`hasta` de su segmento, o una rama cuyo `origenPos` no cae en el tramo de su padre;
 - una `pos` sin `nivel`, o un `nivel` que no está en la lista;
 - un territorio cutáneo sin `raices`;
+- un reflejo sin `musculos`, o con un músculo que no inerva su `nervio`;
 - un texto sin `es`;
 - una cifra (sensibilidad, especificidad, LR) sin fuente.
 

@@ -250,6 +250,15 @@ function comprobarGrafo(g: Grafo, dondeEsta: Map<string, string>): string[] {
   for (const rf of g.reflejos) {
     refs(rf.id, 'raices', rf.raices);
     ref(rf.id, 'nervio', rf.nervio);
+    refs(rf.id, 'musculos', rf.musculos);
+    // Cada músculo del reflejo debe estar inervado por el nervio del reflejo.
+    rf.musculos.forEach((id, i) => {
+      const m = g.musculos.find((x) => x.id === id);
+      const conocidos = m?.inervacion.every((p) => segmentos.has(p.segmento)); // si no, ya hay otro error
+      if (m && conocidos && !m.inervacion.some((p) => segmentos.get(p.segmento)?.nervio === rf.nervio)) {
+        errores.push(`${en(rf.id)} › ${rf.id} › musculos[${i}]: «${id}» no está inervado por ${rf.nervio}`);
+      }
+    });
   }
 
   for (const c of g.condiciones) {

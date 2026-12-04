@@ -11,6 +11,9 @@
       "r-c6"
     ],
     "nervio": "n-musculocutaneo",
+    "musculos": [
+      "m-biceps-braquial"
+    ],
     "meta": {
       "fuentes": [
         "f-brazis-8"
@@ -31,6 +34,9 @@
       "r-c6"
     ],
     "nervio": "n-radial",
+    "musculos": [
+      "m-braquiorradial"
+    ],
     "meta": {
       "fuentes": [
         "f-brazis-8"
@@ -50,6 +56,11 @@
       "r-c7"
     ],
     "nervio": "n-radial",
+    "musculos": [
+      "m-triceps-cabeza-larga",
+      "m-triceps-cabeza-medial",
+      "m-triceps-cabeza-lateral"
+    ],
     "meta": {
       "fuentes": [
         "f-brazis-8"

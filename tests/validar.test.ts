@@ -53,7 +53,7 @@ function datosMinimos(): Datos {
       },
     ],
     'dermatomas.json': [{ id: 'd-c6', raiz: 'r-c6', zonas: ['z-prueba'], meta: meta() }],
-    'reflejos.json': [{ id: 'rf-prueba', nombre: txt('Reflejo de prueba'), raices: ['r-c6'], nervio: 'n-prueba', meta: meta() }],
+    'reflejos.json': [{ id: 'rf-prueba', nombre: txt('Reflejo de prueba'), raices: ['r-c6'], nervio: 'n-prueba', musculos: ['m-prueba'], meta: meta() }],
     'tests.json': [
       { id: 't-prueba', nombre: txt('Test de prueba'), tipo: 'fuerza', procedimiento: txt('—'), positivo: txt('—'), meta: meta() },
     ],
@@ -119,6 +119,12 @@ describe('npm run validar', () => {
       const d = datosMinimos();
       d['musculos.json'][0].inervacion[0].segmento = 's-inexistente';
       esperarUnError(validar(d), 'm-prueba', 'inervacion[0].segmento', '«s-inexistente» no existe');
+    });
+
+    it('en los músculos de un reflejo', () => {
+      const d = datosMinimos();
+      d['reflejos.json'][0].musculos = ['m-inexistente'];
+      esperarUnError(validar(d), 'rf-prueba', 'musculos[0]', '«m-inexistente» no existe');
     });
 
     it('en las fuentes de meta', () => {
@@ -234,6 +240,17 @@ describe('npm run validar', () => {
     d['nervios/prueba.json'].segmentos[1].padre = null;
     delete d['nervios/prueba.json'].segmentos[1].origenPos;
     esperarUnError(validar(d), 'n-prueba', 'exactamente un segmento principal');
+  });
+
+  it('detecta un reflejo cuyo músculo es de otro nervio', () => {
+    const d = datosMinimos();
+    d['nervios/otro.json'] = {
+      ...d['nervios/prueba.json'],
+      id: 'n-otro',
+      segmentos: [{ id: 's-otro', padre: null, nombre: txt('Otro'), tipo: 'mixto', desde: 0, hasta: 1000 }],
+    };
+    d['reflejos.json'][0].nervio = 'n-otro';
+    esperarUnError(validar(d), 'rf-prueba', 'musculos[0]', 'no está inervado por n-otro');
   });
 });
 
