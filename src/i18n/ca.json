@@ -156,7 +156,7 @@
     },
     "lam-musculocutaneo-axila": {
       "vista": "Vista anterior · espatlla dreta",
-      "pie": "El cap luxat estira el nervi",
+      "pie": "Luxació subcoracoïdal: el cap luxat estira el nervi",
       "r": {
         "nMusculocutaneo": "N. musculocutani"
       }
@@ -182,7 +182,7 @@
     },
     "lam-axilar-luxacion-anterior": {
       "vista": "Vista anterior · espatlla dreta",
-      "pie": "El n. axil·lar s'estira sota el cap luxat",
+      "pie": "Luxació subcoracoïdal: el n. axil·lar s'estira sota el cap luxat",
       "r": {
         "nAxilar": "N. axil·lar"
       }
@@ -220,7 +220,8 @@
       }
     },
     "lam-mediano-brazo": {
-      "vista": "Vista medial · braç dret",
+      "vista": "Tall longitudinal · braç dret",
+      "pie": "Medial a dalt: la pressió aixafa el paquet contra el húmer",
       "r": {
         "presion": "Pressió externa",
         "arteriaBraquial": "A. braquial",
@@ -268,7 +269,7 @@
     },
     "lam-interoseo-anterior": {
       "vista": "Vista anterior profunda · avantbraç dret",
-      "pie": "FLP: flexor llarg del polze · FPD: flexor profund dels dits",
+      "pie": "FLP: flexor llarg del polze · FPD: flexor profund dels dits. El múscul de Gantzer passa per darrere del n. mitjà; la relació amb el NIA varia segons els estudis",
       "r": {
         "flp": "FLP",
         "fcp": "FPD",
@@ -301,7 +302,8 @@
       }
     },
     "lam-mediano-digital": {
-      "vista": "Vista palmar · dit",
+      "vista": "Vista palmar · dit de la mà dreta",
+      "pie": "Radial a l'esquerra. L'artèria va dorsal al nervi",
       "r": {
         "presion": "Pressió",
         "nDigital": "N. digital\npalmar propi",
@@ -394,7 +396,7 @@
     },
     "lam-holstein-lewis": {
       "vista": "Vista lateral · húmer distal dret",
-      "pie": "Anterior a l'esquerra",
+      "pie": "Anterior a la dreta",
       "r": {
         "septo": "Septe intermuscular\nlateral",
         "fractura": "Fractura\nespiroide",

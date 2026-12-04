@@ -9,10 +9,11 @@ export default function Dibujo() {
       <Hueso d="M70,18 L280,18 C292,22 292,34 280,38 L70,38Z" />
       <PlanoSeparado d="M150,38 L210,38 L206,230 L154,230Z" />
       <Musculo f="V" d="M78,38 L282,38 C288,100 250,170 180,214 C120,170 76,100 78,38Z" />
-      <Nervio d="M52,118 C110,110 170,108 232,114 C262,118 282,126 300,134" />
-      <Nervio d="M110,112 L104,84" w={2} />
-      <Nervio d="M150,109 L150,80" w={2} />
-      <Nervio d="M220,113 L226,84" w={2} />
+      {/* Por la cara profunda del deltoides: discontinua (05 · Láminas). */}
+      <Nervio d="M52,118 C110,110 170,108 232,114 C262,118 282,126 300,134" profundo />
+      <Nervio d="M110,112 L104,84" w={2} profundo />
+      <Nervio d="M150,109 L150,80" w={2} profundo />
+      <Nervio d="M220,113 L226,84" w={2} profundo />
       <Abordaje d="M180,40 L180,168" />
       <Cota d="M318,38 L318,114 M312,38 L324,38 M312,114 L324,114" />
       <Texto k="distancia" x={312} y={80} a="end" />

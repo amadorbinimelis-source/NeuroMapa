@@ -708,9 +708,9 @@
     },
     "preservaFrecuente": [],
     "etiologia": {
-      "es": "Espolón supracondíleo (~1 % de la población) unido al epicóndilo medial por el ligamento de Struthers, unos 5 cm proximal a él. Puede comprimir también la arteria braquial.",
-      "ca": "Esperó supracondili (~1 % de la població) unit a l'epicòndil medial pel lligament de Struthers, uns 5 cm proximal a aquest. Pot comprimir també l'artèria braquial.",
-      "en": "Supracondylar spur (~1 % of people) joined to the medial epicondyle by the ligament of Struthers, about 5 cm above it. It may also compress the brachial artery."
+      "es": "Espolón supracondíleo (variante anatómica poco frecuente) unido al epicóndilo medial por el ligamento de Struthers, unos 5 cm proximal a él. Puede comprimir también la arteria braquial.",
+      "ca": "Esperó supracondili (variant anatòmica poc freqüent) unit a l'epicòndil medial pel lligament de Struthers, uns 5 cm proximal a aquest. Pot comprimir també l'artèria braquial.",
+      "en": "Supracondylar spur (an uncommon anatomical variant) joined to the medial epicondyle by the ligament of Struthers, about 5 cm above it. It may also compress the brachial artery."
     },
     "clinica": [
       {
@@ -763,7 +763,7 @@
         "f-stewart-4"
       ],
       "revision": "borrador",
-      "nota": "⚠ revisar: la cifra «~1 % de la población» viene del prototipo sin fuente concreta (regla 4). Confirmar con Stewart o quitarla."
+      "nota": "Se quitó la cifra «~1 % de la población» del prototipo por no tener fuente concreta (regla 4). Si se confirma en Stewart, puede volver con su referencia."
     }
   },
   {

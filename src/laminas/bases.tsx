@@ -2,24 +2,28 @@
  * Fondos que comparten varias láminas (en el prototipo: SHO, QUAD, ELB, BIC, POSTELB, GUY y RTB).
  * Los rótulos comunes van en `laminas.comun.*`.
  */
-import { Arteria, Flecha, Hueso, HuesoE, Ligamento, LigamentoCanto, Musculo, Nervio, Numero, Piel, Rotulo, Tendon, Texto, Vena } from './piezas';
+import { Arteria, Fantasma, Flecha, Hueso, HuesoE, Ligamento, LigamentoCanto, Musculo, Nervio, Numero, Piel, Rotulo, Tendon, Texto, Vena } from './piezas';
 
-/** Hombro derecho, vista anterior, con la cabeza humeral luxada (SHO). */
+/**
+ * Hombro derecho, vista anterior (lateral a la izquierda), con luxación anterior subcoracoidea: la cabeza
+ * sale de la glenoide hacia delante, abajo y medial, y queda bajo la apófisis coracoides.
+ * Corregido respecto al prototipo (P1.5), que la dibujaba lateral a su posición normal.
+ */
 export const HombroLuxado = () => (
   <>
     <Hueso d="M266,34 C296,32 334,44 356,62 L356,230 L304,230 C284,182 272,144 270,130Z" />
     <Hueso d="M258,64 C248,82 248,110 258,128 L272,128 C266,110 266,82 272,64Z" />
-    <Hueso d="M270,62 C248,46 220,42 202,52 C198,60 208,64 218,62 C238,60 254,66 268,78Z" />
-    <circle className="igh" cx="232" cy="96" r="30" />
-    <Hueso d="M176,176 L112,230 L160,230 L206,186Z" />
-    <HuesoE cx={196} cy={150} rx={36} />
-    <Flecha d="M228,100 L210,128" />
+    <Hueso d="M296,66 C294,46 278,30 260,30 C246,30 242,40 248,46 C258,48 270,52 278,72Z" />
+    <Fantasma cx={232} cy={96} r={30} />
+    <Hueso d="M262,172 L196,230 L246,230 L298,182Z" />
+    <HuesoE cx={284} cy={150} rx={34} />
+    <Flecha d="M240,110 L262,128" />
   </>
 );
 export const HombroLuxadoRotulos = () => (
   <>
-    <Rotulo c="apofisisCoracoides" x={190} y={24} ax={214} ay={52} a="end" />
-    <Rotulo c="cabezaLuxada" x={150} y={108} ax={170} ay={132} a="end" />
+    <Rotulo c="apofisisCoracoides" x={200} y={26} ax={250} ay={40} a="end" />
+    <Rotulo c="cabezaLuxada" x={206} y={144} ax={258} ay={152} a="end" />
     <Rotulo c="glenoideVacia" x={356} y={18} ax={262} ay={92} a="end" />
   </>
 );

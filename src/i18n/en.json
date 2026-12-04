@@ -156,7 +156,7 @@
     },
     "lam-musculocutaneo-axila": {
       "vista": "Anterior view · right shoulder",
-      "pie": "The dislocated head stretches the nerve",
+      "pie": "Subcoracoid dislocation: the dislocated head stretches the nerve",
       "r": {
         "nMusculocutaneo": "Musculocutaneous n."
       }
@@ -182,7 +182,7 @@
     },
     "lam-axilar-luxacion-anterior": {
       "vista": "Anterior view · right shoulder",
-      "pie": "The axillary n. is stretched under the dislocated head",
+      "pie": "Subcoracoid dislocation: the axillary n. is stretched under the dislocated head",
       "r": {
         "nAxilar": "Axillary n."
       }
@@ -220,7 +220,8 @@
       }
     },
     "lam-mediano-brazo": {
-      "vista": "Medial view · right arm",
+      "vista": "Longitudinal section · right arm",
+      "pie": "Medial side up: pressure squeezes the bundle against the humerus",
       "r": {
         "presion": "External pressure",
         "arteriaBraquial": "Brachial a.",
@@ -268,7 +269,7 @@
     },
     "lam-interoseo-anterior": {
       "vista": "Deep anterior view · right forearm",
-      "pie": "FPL: flexor pollicis longus · FDP: flexor digitorum profundus",
+      "pie": "FPL: flexor pollicis longus · FDP: flexor digitorum profundus. Gantzer's muscle lies behind the median n.; its relation to the AIN varies between studies",
       "r": {
         "flp": "FPL",
         "fcp": "FDP",
@@ -301,7 +302,8 @@
       }
     },
     "lam-mediano-digital": {
-      "vista": "Palmar view · finger",
+      "vista": "Palmar view · finger of the right hand",
+      "pie": "Radial on the left. The artery lies dorsal to the nerve",
       "r": {
         "presion": "Pressure",
         "nDigital": "Proper palmar\ndigital n.",
@@ -394,7 +396,7 @@
     },
     "lam-holstein-lewis": {
       "vista": "Lateral view · right distal humerus",
-      "pie": "Anterior on the left",
+      "pie": "Anterior on the right",
       "r": {
         "septo": "Lateral intermuscular\nseptum",
         "fractura": "Spiral\nfracture",

@@ -156,7 +156,7 @@
     },
     "lam-musculocutaneo-axila": {
       "vista": "Vista anterior · hombro derecho",
-      "pie": "La cabeza luxada tracciona el nervio",
+      "pie": "Luxación subcoracoidea: la cabeza luxada tracciona el nervio",
       "r": {
         "nMusculocutaneo": "N. musculocutáneo"
       }
@@ -182,7 +182,7 @@
     },
     "lam-axilar-luxacion-anterior": {
       "vista": "Vista anterior · hombro derecho",
-      "pie": "El n. axilar se estira bajo la cabeza luxada",
+      "pie": "Luxación subcoracoidea: el n. axilar se estira bajo la cabeza luxada",
       "r": {
         "nAxilar": "N. axilar"
       }
@@ -220,7 +220,8 @@
       }
     },
     "lam-mediano-brazo": {
-      "vista": "Vista medial · brazo derecho",
+      "vista": "Corte longitudinal · brazo derecho",
+      "pie": "Medial arriba: la presión aplasta el paquete contra el húmero",
       "r": {
         "presion": "Presión externa",
         "arteriaBraquial": "A. braquial",
@@ -268,7 +269,7 @@
     },
     "lam-interoseo-anterior": {
       "vista": "Vista anterior profunda · antebrazo derecho",
-      "pie": "FLP: flexor largo del pulgar · FCP: flexor común profundo de los dedos",
+      "pie": "FLP: flexor largo del pulgar · FCP: flexor común profundo de los dedos. El músculo de Gantzer pasa por detrás del n. mediano; su relación con el NIA varía entre estudios",
       "r": {
         "flp": "FLP",
         "fcp": "FCP",
@@ -301,7 +302,8 @@
       }
     },
     "lam-mediano-digital": {
-      "vista": "Vista palmar · dedo",
+      "vista": "Vista palmar · dedo de la mano derecha",
+      "pie": "Radial a la izquierda. La arteria va dorsal al nervio",
       "r": {
         "presion": "Presión",
         "nDigital": "N. digital\npalmar propio",
@@ -394,7 +396,7 @@
     },
     "lam-holstein-lewis": {
       "vista": "Vista lateral · húmero distal derecho",
-      "pie": "Anterior a la izquierda",
+      "pie": "Anterior a la derecha",
       "r": {
         "septo": "Septo intermuscular\nlateral",
         "fractura": "Fractura\nespiroidea",

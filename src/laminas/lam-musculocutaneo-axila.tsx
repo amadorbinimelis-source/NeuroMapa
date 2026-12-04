@@ -8,10 +8,10 @@ export default function Dibujo() {
   return (
     <>
       <HombroLuxado />
-      <Nervio d="M340,0 C312,28 270,66 246,104 C232,126 226,150 214,196 L206,230" />
-      <Compresion cx={230} cy={140} rx={15} />
+      <Nervio d="M342,0 C330,50 312,96 298,124 C284,152 262,176 238,200 L214,230" />
+      <Compresion cx={292} cy={134} rx={15} />
       <HombroLuxadoRotulos />
-      <Rotulo k="nMusculocutaneo" x={352} y={206} ax={214} ay={194} a="end" />
+      <Rotulo k="nMusculocutaneo" x={190} y={212} ax={232} ay={206} a="end" />
     </>
   );
 }
