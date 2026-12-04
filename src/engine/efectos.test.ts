@@ -9,13 +9,16 @@ const ordenar = (r: { afectados: string[]; preservados: string[]; enRiesgo: stri
   preservados: [...r.preservados].sort(),
 });
 
+// Las condiciones del prototipo son todas de segmento; las de raíz y plexo (Fase 2) se prueban aparte.
+const deSegmento = grafo.condiciones.filter((c) => 'segmento' in c.lugar);
+
 describe('efectos() reproduce el prototipo', () => {
-  it('hay 32 condiciones y todas tienen referencia', () => {
-    expect(grafo.condiciones).toHaveLength(32);
-    expect(Object.keys(PROTOTIPO).sort()).toEqual(grafo.condiciones.map((c) => c.id).sort());
+  it('hay 32 condiciones de segmento y todas tienen referencia', () => {
+    expect(deSegmento).toHaveLength(32);
+    expect(Object.keys(PROTOTIPO).sort()).toEqual(deSegmento.map((c) => c.id).sort());
   });
 
-  for (const c of grafo.condiciones) {
+  for (const c of deSegmento) {
     it(c.id, () => {
       const e = efectos(c, grafo);
       const esperado = PROTOTIPO[c.id];
@@ -42,10 +45,6 @@ describe('efectos() se calcula desde la anatomía', () => {
     expect(e).toContain('m-pronador-cuadrado');
   });
 
-  it('una lesión de raíz o plexo avisa de que llega en la Fase 2', () => {
-    const c = { ...grafo.condiciones[0], lugar: { raiz: 'r-c6' } };
-    expect(() => efectos(c, grafo)).toThrow(/Fase 2/);
-  });
 
 });
 

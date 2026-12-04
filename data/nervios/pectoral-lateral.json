@@ -1,0 +1,53 @@
+{
+  "id": "n-pectoral-lateral",
+  "nombre": {
+    "es": "Nervio pectoral lateral",
+    "ca": "Nervi pectoral lateral",
+    "en": "Lateral pectoral nerve"
+  },
+  "origen": [
+    "pl-cordon-lateral"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6",
+    "r-c7"
+  ],
+  "segmentos": [
+    {
+      "id": "s-pectoral-lateral",
+      "padre": null,
+      "nombre": {
+        "es": "N. pectoral lateral",
+        "ca": "N. pectoral lateral",
+        "en": "Lateral pectoral nerve"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Sale del cordón lateral, cruza por delante de la arteria axilar, atraviesa la fascia clavipectoral e inerva la cara profunda del pectoral mayor. Se une al pectoral medial con un asa (asa pectoral) por la que llegan fibras al pectoral menor.",
+    "ca": "Surt del fascicle lateral, creua per davant de l'artèria axil·lar, travessa la fàscia clavipectoral i innerva la cara profunda del pectoral major. S'uneix al pectoral medial amb una ansa (ansa pectoral) per la qual arriben fibres al pectoral menor.",
+    "en": "It arises from the lateral cord, crosses in front of the axillary artery, pierces the clavipectoral fascia and supplies the deep surface of pectoralis major. It joins the medial pectoral nerve through a loop (ansa pectoralis) that carries fibres to pectoralis minor."
+  },
+  "signoClave": {
+    "es": "Aducción horizontal del hombro débil, con atrofia de la porción clavicular del pectoral mayor.",
+    "ca": "Adducció horitzontal de l'espatlla feble, amb atròfia de la porció clavicular del pectoral major.",
+    "en": "Weak horizontal shoulder adduction, with wasting of the clavicular head of pectoralis major."
+  },
+  "variantes": {
+    "es": "El reparto entre pectoral lateral y medial varía mucho entre personas.",
+    "ca": "El repartiment entre pectoral lateral i medial varia molt entre persones.",
+    "en": "The split between the lateral and medial pectoral nerves varies widely between people."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

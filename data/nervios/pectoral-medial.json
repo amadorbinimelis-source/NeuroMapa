@@ -1,0 +1,52 @@
+{
+  "id": "n-pectoral-medial",
+  "nombre": {
+    "es": "Nervio pectoral medial",
+    "ca": "Nervi pectoral medial",
+    "en": "Medial pectoral nerve"
+  },
+  "origen": [
+    "pl-cordon-medial"
+  ],
+  "raices": [
+    "r-c8",
+    "r-t1"
+  ],
+  "segmentos": [
+    {
+      "id": "s-pectoral-medial",
+      "padre": null,
+      "nombre": {
+        "es": "N. pectoral medial",
+        "ca": "N. pectoral medial",
+        "en": "Medial pectoral nerve"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Sale del cordón medial, pasa entre la arteria y la vena axilares, inerva el pectoral menor y lo atraviesa (o lo rodea) para inervar la parte inferior de la porción esternocostal del pectoral mayor.",
+    "ca": "Surt del fascicle medial, passa entre l'artèria i la vena axil·lars, innerva el pectoral menor i el travessa (o l'envolta) per innervar la part inferior de la porció esternocostal del pectoral major.",
+    "en": "It arises from the medial cord, passes between the axillary artery and vein, supplies pectoralis minor and pierces (or skirts) it to supply the lower part of the sternocostal head of pectoralis major."
+  },
+  "signoClave": {
+    "es": "Debilidad de la porción esternocostal del pectoral mayor (aducción hacia la cadera contraria).",
+    "ca": "Feblesa de la porció esternocostal del pectoral major (adducció cap al maluc contrari).",
+    "en": "Weakness of the sternocostal head of pectoralis major (adduction towards the opposite hip)."
+  },
+  "variantes": {
+    "es": "El reparto entre pectoral lateral y medial varía mucho entre personas.",
+    "ca": "El repartiment entre pectoral lateral i medial varia molt entre persones.",
+    "en": "The split between the lateral and medial pectoral nerves varies widely between people."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

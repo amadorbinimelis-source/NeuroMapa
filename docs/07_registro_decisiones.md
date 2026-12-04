@@ -97,3 +97,23 @@
 
 ## 2026-12-04 · Revisión de datos (Fase 1)
 - Amador revisa en la app los datos de la Fase 1: los 133 sin nota «⚠ revisar» pasan de `borrador` a `revisado`. Los 53 con ⚠ siguen en `borrador` hasta repasar su duda uno a uno. Ninguno está `validado` (requiere contrastarlo con la fuente).
+
+## 2026-12-04 · Fase 2 · P2.1 Datos del plexo braquial
+- **Niveles nuevos:** `cuello` y `hombro`, delante de `axila`. `cuello`: tramo supraclavicular (dorsal de la escápula hasta el elevador de la escápula, subclavio); `hombro`: escápula (supraespinoso, infraespinoso, romboides). Pectorales, subescapulares, toracodorsal y serrato anterior van en `axila`. El axilar no cambia (su ⚠ sobre «hombro» sigue pendiente).
+- **9 nervios nuevos**, cada uno en su archivo y con un solo segmento (0–1000): dorsal de la escápula (`r-c5`), torácico largo (`r-c5`, `r-c6`, `r-c7`), supraescapular y subclavio (tronco superior), pectoral lateral (cordón lateral), pectoral medial (cordón medial), subescapular superior, subescapular inferior y toracodorsal (cordón posterior). El origen decide qué respeta una lesión de plexo (p. ej., Erb respeta romboides y serrato).
+- **Supraescapular:** un solo segmento; la escotadura supraescapular y la espinoglenoidea quedan como posiciones (supraespinoso en 450, infraespinoso en 800).
+- **13 músculos nuevos.** El pectoral mayor se divide en porción clavicular y esternocostal. Inervación doble: pectoral mayor esternocostal (pectoral lateral + medial), pectoral menor (medial + lateral por el asa pectoral) y subescapular (subescapular superior + inferior).
+- **Sin raíz C4 (ni C3):** el grafo se queda en C5–T1. El aporte de C3–C4 al elevador de la escápula, los romboides, el supraespinoso y el infraespinoso se anota en `meta.nota` con ⚠.
+- **Raíces de los músculos nuevos:** dentro de las raíces de su nervio; donde Kendall añade otra (p. ej., C7 en subescapular y redondo mayor), va en la nota con ⚠.
+- **Condiciones de raíz y plexo** en `data/condiciones/raices-plexo.json`: radiculopatías C5, C6, C7, C8 y T1; Erb (`pl-tronco-superior`); Klumpke y desfiladero torácico neurógeno (los dos en `pl-tronco-inferior`; la diferencia está en la clínica y la perla). Sin lámina, sin prevalencia y con Se, Sp y LR en `null`.
+- **Tests nuevos:** 7 de fuerza (retracción de escápula, empuje contra la pared, abducción en el plano de la escápula, lift-off, aducción horizontal, aducción oblicua, extensión-aducción) y 4 de provocación/neurodinámicos (Spurling, distracción cervical, ULTT A, Roos).
+- **Reflejos:** no se añade ninguno (el pectoral se descarta por su poco uso).
+- **Motor:** `efectos()` y `candidatas()` siguen solo con lesiones de segmento. Las de raíz y plexo se calcularán en una tarea aparte, antes de P2.2. Los tests de referencia del prototipo comprueban las 32 condiciones de segmento.
+- **Peso de raíz en lesiones de raíz y plexo (Amador):** un músculo cuenta como afectado si tiene la raíz lesionada como `principal` **o** como `secundaria`. Resuelve el ⚠ de `02_modelo_de_datos.md`.
+
+## 2026-12-04 · Fase 2 · Motor de raíz y plexo
+- **Raíz:** afectado todo músculo con esa raíz (`principal` o `secundaria`), los reflejos que la llevan en `raices` y su dermatoma. Preservados: el resto de músculos de los nervios que llevan esa raíz (C6 → eminencia tenar preservada). La sensibilidad de una raíz se lee en el dermatoma, no en los territorios de nervio.
+- **Plexo:** raíces del elemento (recorriendo `de`) → nervios que salen de él o de elementos distales (por `origen`) → afectado lo que comparte raíz. Preservados: lo que comparte raíz pero cuyo nervio sale antes (Erb → romboides, serrato, elevador de la escápula) y lo de los nervios lesionados que no comparte raíz (cordón lateral → eminencia tenar). Inervación doble con un solo nervio lesionado → «en riesgo». Territorios cutáneos con la misma regla; reflejos según sus músculos.
+- **Salida de `efectos()`:** grupo nuevo `dermatomas`, solo con contenido en lesiones de raíz.
+- **`candidatas()`:** incluye raíz y plexo; admite un dermatoma (`d-`) o una zona del mapa de dermatomas. Sigue siendo exactamente el inverso de `efectos()` (test).
+- ⚠ **Consecuencia conocida de la regla de raíces** (aproximación, no se corrige a mano): un músculo con varias raíces sale afectado si comparte cualquiera con el elemento, aunque sus fibras vayan por otro cordón (p. ej., tríceps en Erb por su C6 secundaria, con reflejo tricipital disminuido; flexor común superficial en el cordón lateral por C7). Se ajusta revisando los pesos de raíz de los músculos, no el motor.

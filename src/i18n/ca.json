@@ -48,6 +48,8 @@
     "alejar": "Allunyar",
     "encuadrar": "Enquadrar",
     "niveles": {
+      "cuello": "Coll",
+      "hombro": "Espatlla",
       "axila": "Aixella",
       "brazo": "Braç",
       "codo": "Colze",

@@ -48,6 +48,8 @@
     "alejar": "Alejar",
     "encuadrar": "Encuadrar",
     "niveles": {
+      "cuello": "Cuello",
+      "hombro": "Hombro",
       "axila": "Axila",
       "brazo": "Brazo",
       "codo": "Codo",

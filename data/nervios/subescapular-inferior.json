@@ -1,0 +1,52 @@
+{
+  "id": "n-subescapular-inferior",
+  "nombre": {
+    "es": "Nervio subescapular inferior",
+    "ca": "Nervi subescapular inferior",
+    "en": "Lower subscapular nerve"
+  },
+  "origen": [
+    "pl-cordon-posterior"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6"
+  ],
+  "segmentos": [
+    {
+      "id": "s-subescapular-inferior",
+      "padre": null,
+      "nombre": {
+        "es": "N. subescapular inferior",
+        "ca": "N. subescapular inferior",
+        "en": "Lower subscapular nerve"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Sale del cordón posterior, da ramas a la parte inferior del subescapular y termina en el redondo mayor.",
+    "ca": "Surt del fascicle posterior, dona branques a la part inferior del subescapular i acaba al rodó major.",
+    "en": "It arises from the posterior cord, gives branches to the lower part of subscapularis and ends in teres major."
+  },
+  "signoClave": {
+    "es": "Rotación interna y extensión del hombro débiles (subescapular y redondo mayor).",
+    "ca": "Rotació interna i extensió de l'espatlla febles (subescapular i rodó major).",
+    "en": "Weak internal rotation and extension of the shoulder (subscapularis and teres major)."
+  },
+  "variantes": {
+    "es": "A veces sale del axilar o del toracodorsal en lugar del cordón posterior.",
+    "ca": "A vegades surt de l'axil·lar o del toracodorsal en lloc del fascicle posterior.",
+    "en": "It sometimes arises from the axillary or thoracodorsal nerve instead of the posterior cord."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "n-subclavio",
+  "nombre": {
+    "es": "Nervio del subclavio",
+    "ca": "Nervi del subclavi",
+    "en": "Nerve to subclavius"
+  },
+  "origen": [
+    "pl-tronco-superior"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6"
+  ],
+  "segmentos": [
+    {
+      "id": "s-subclavio",
+      "padre": null,
+      "nombre": {
+        "es": "N. del subclavio",
+        "ca": "N. del subclavi",
+        "en": "Nerve to subclavius"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Rama fina del tronco superior que baja por delante del plexo y de la arteria subclavia hasta el músculo subclavio.",
+    "ca": "Branca fina del tronc superior que baixa per davant del plexe i de l'artèria subclàvia fins al múscul subclavi.",
+    "en": "A thin branch of the upper trunk that descends in front of the plexus and the subclavian artery to subclavius."
+  },
+  "signoClave": {
+    "es": "Sin signo clínico útil: su déficit no se puede explorar de forma aislada.",
+    "ca": "Sense signe clínic útil: el seu dèficit no es pot explorar de manera aïllada.",
+    "en": "No useful clinical sign: its deficit cannot be tested in isolation."
+  },
+  "variantes": {
+    "es": "Puede dar un nervio frénico accesorio, que se une al frénico en el tórax.",
+    "ca": "Pot donar un nervi frènic accessori, que s'uneix al frènic al tòrax.",
+    "en": "It may give an accessory phrenic nerve, which joins the phrenic nerve in the thorax."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

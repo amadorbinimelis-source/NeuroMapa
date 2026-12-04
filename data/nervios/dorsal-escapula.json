@@ -1,0 +1,51 @@
+{
+  "id": "n-dorsal-escapula",
+  "nombre": {
+    "es": "Nervio dorsal de la escápula",
+    "ca": "Nervi dorsal de l'escàpula",
+    "en": "Dorsal scapular nerve"
+  },
+  "origen": [
+    "r-c5"
+  ],
+  "raices": [
+    "r-c5"
+  ],
+  "segmentos": [
+    {
+      "id": "s-dorsal-escapula",
+      "padre": null,
+      "nombre": {
+        "es": "N. dorsal de la escápula",
+        "ca": "N. dorsal de l'escàpula",
+        "en": "Dorsal scapular nerve"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Sale de la cara posterior de la raíz C5, antes de que forme el tronco superior. Atraviesa el escaleno medio y baja por debajo del elevador de la escápula y de los romboides, junto al borde medial de la escápula.",
+    "ca": "Surt de la cara posterior de l'arrel C5, abans que formi el tronc superior. Travessa l'escalè mitjà i baixa per sota de l'elevador de l'escàpula i dels romboides, al costat de la vora medial de l'escàpula.",
+    "en": "It arises from the posterior aspect of the C5 root, before the upper trunk forms. It pierces scalenus medius and descends deep to levator scapulae and the rhomboids, along the medial border of the scapula."
+  },
+  "signoClave": {
+    "es": "Retracción y elevación de la escápula débiles; el borde medial se separa algo del tórax.",
+    "ca": "Retracció i elevació de l'escàpula febles; la vora medial se separa una mica del tòrax.",
+    "en": "Weak scapular retraction and elevation; the medial border lifts slightly off the chest wall."
+  },
+  "variantes": {
+    "es": "Puede recibir fibras de C4. Al atravesar el escaleno medio puede quedar comprimido.",
+    "ca": "Pot rebre fibres de C4. En travessar l'escalè mitjà pot quedar comprimit.",
+    "en": "It may receive fibres from C4. It can be compressed where it pierces scalenus medius."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

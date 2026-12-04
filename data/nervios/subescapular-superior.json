@@ -1,0 +1,52 @@
+{
+  "id": "n-subescapular-superior",
+  "nombre": {
+    "es": "Nervio subescapular superior",
+    "ca": "Nervi subescapular superior",
+    "en": "Upper subscapular nerve"
+  },
+  "origen": [
+    "pl-cordon-posterior"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6"
+  ],
+  "segmentos": [
+    {
+      "id": "s-subescapular-superior",
+      "padre": null,
+      "nombre": {
+        "es": "N. subescapular superior",
+        "ca": "N. subescapular superior",
+        "en": "Upper subscapular nerve"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Sale del cordón posterior y entra en la parte superior del subescapular.",
+    "ca": "Surt del fascicle posterior i entra a la part superior del subescapular.",
+    "en": "It arises from the posterior cord and enters the upper part of subscapularis."
+  },
+  "signoClave": {
+    "es": "Rotación interna del hombro débil (lift-off).",
+    "ca": "Rotació interna de l'espatlla feble (lift-off).",
+    "en": "Weak internal rotation of the shoulder (lift-off)."
+  },
+  "variantes": {
+    "es": "Puede haber dos o tres ramas subescapulares superiores.",
+    "ca": "Hi pot haver dues o tres branques subescapulars superiors.",
+    "en": "There may be two or three upper subscapular branches."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

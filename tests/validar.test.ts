@@ -208,11 +208,11 @@ describe('npm run validar', () => {
   it('detecta una pos sin nivel y un nivel que no está en la lista', () => {
     const d = datosMinimos();
     delete d['territorios.json'][0].nivel;
-    d['musculos.json'][0].inervacion[0].nivel = 'hombro';
+    d['musculos.json'][0].inervacion[0].nivel = 'pie';
     delete d['condiciones/prueba.json'][0].lugar.nivel;
     const errores = validar(d).join('\n');
     expect(errores).toContain('ct-prueba › nivel: Falta «nivel» junto a la pos');
-    expect(errores).toContain('nivel «hombro» no está en la lista');
+    expect(errores).toContain('nivel «pie» no está en la lista');
     expect(errores).toContain('i-prueba › lugar.nivel: Falta «nivel» junto a la pos');
   });
 

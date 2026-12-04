@@ -36,7 +36,7 @@ export const Meta = z.strictObject({
 /** Posición a lo largo de un nervio: escala única de 0 (proximal) a 1000 (distal). */
 export const Pos = z.number().min(0, 'pos menor que 0').max(1000, 'pos mayor que 1000');
 
-export const NIVELES = ['axila', 'brazo', 'codo', 'antebrazo', 'muneca', 'mano'] as const;
+export const NIVELES = ['cuello', 'hombro', 'axila', 'brazo', 'codo', 'antebrazo', 'muneca', 'mano'] as const;
 export const Nivel = z.enum(NIVELES, {
   error: (issue) =>
     issue.input === undefined

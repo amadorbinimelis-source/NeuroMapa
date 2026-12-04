@@ -12,7 +12,7 @@ El corazón de la app es un **grafo**. Todo es una entidad con ID estable, y las
   ```
   `revision` puede ser `borrador`, `revisado` o `validado`. Solo el autor marca `validado`.
 - **Posición a lo largo de un nervio (`pos`):** cada nervio tiene **una única escala de 0 a 1000**, de proximal a distal. Todos sus segmentos comparten esa escala: el segmento principal ocupa su tramo `desde`–`hasta` y cada rama ocupa el suyo, empezando en el punto del padre del que sale (`origenPos`). Ejemplo: el interóseo anterior sale del mediano en 478 y llega hasta 745; el FLP, inervado por él, está en 575. Una `pos` siempre se interpreta dentro del segmento al que va unida y debe caer en su tramo. Los mapas 2D usan `pos` para dibujar y el motor la usa para saber qué es distal a qué.
-- **Nivel (`nivel`):** toda `pos` va acompañada de `nivel` (`axila`, `brazo`, `codo`, `antebrazo`, `muneca`, `mano`). Es una etiqueta para mostrar y filtrar; el motor ordena solo por `pos`.
+- **Nivel (`nivel`):** toda `pos` va acompañada de `nivel` (`cuello`, `hombro`, `axila`, `brazo`, `codo`, `antebrazo`, `muneca`, `mano`). `cuello` y `hombro` son para los nervios que salen del plexo por encima de la axila (dorsal de la escápula, supraescapular…). Es una etiqueta para mostrar y filtrar; el motor ordena solo por `pos`.
 - **Cifras diagnósticas:** sensibilidad y especificidad como **proporción de 0 a 1** (0,85 = 85 %); LR+ y LR− mayores que 0.
 
 ## Entidades
@@ -127,11 +127,11 @@ La ficha de exploración muestra el valor diagnóstico leyendo los `hallazgosCla
 ```
 
 ## Funciones del motor (`src/engine/`, funciones puras con tests)
-- `efectos(condicion) → { musculos: {afectados, preservados, enRiesgo}, territorios: {...}, reflejos: {...} }`. Depende del tipo de `lugar`:
+- `efectos(condicion) → { musculos: {afectados, preservados, enRiesgo}, territorios: {...}, reflejos: {...}, dermatomas: {...} }`. `dermatomas` solo se rellena en las lesiones de raíz. Depende del tipo de `lugar`:
   - **Segmento:** recorre el árbol desde `lugar.pos` hacia distal (incluye las ramas cuyo `origenPos` es distal a la lesión). Los reflejos del nervio lesionado siguen a sus `musculos`: afectado si alguno está afectado, en riesgo si alguno está en riesgo y, si la lesión queda por debajo de todos, preservado.
-  - **Raíz:** usa `raices` de músculos, dermatomas y reflejos.
-  - **Plexo:** 1) calcula las raíces que lleva el elemento lesionado (recorriendo `de`); 2) busca los nervios que salen de él o de elementos distales a él (por `origen`); 3) dentro de esos nervios, marca como afectados los músculos y territorios cuyas raíces coinciden con las del elemento. Así, una lesión del cordón lateral afecta al pronador redondo (C6–C7) pero no a la eminencia tenar (C8–T1), aunque ambos sean del mediano, y respeta el romboides y el supraespinoso, cuyos nervios salen antes. ⚠ revisar: qué peso de raíz (`principal` o también `secundaria`) basta para considerar afectado un músculo.
-- `candidatas(musculo | zona) → condicion[]`: el razonamiento inverso.
+  - **Raíz:** afectado todo músculo que tiene esa raíz (`principal` o `secundaria`), los reflejos con esa raíz en `raices` y su dermatoma; los territorios de nervio no se usan. Preservados: el resto de músculos de los nervios que llevan esa raíz (p. ej., C6 → eminencia tenar).
+  - **Plexo:** 1) calcula las raíces que lleva el elemento lesionado (recorriendo `de`); 2) busca los nervios que salen de él o de elementos distales a él (por `origen`); 3) dentro de esos nervios, marca como afectados los músculos y territorios cuyas raíces coinciden con las del elemento. Así, una lesión del cordón lateral afecta al pronador redondo (C6–C7) pero no a la eminencia tenar (C8–T1), aunque ambos sean del mediano, y respeta el romboides y el supraespinoso, cuyos nervios salen antes. Basta con que el músculo tenga la raíz como `principal` o como `secundaria` para considerarlo afectado. Preservados: lo que comparte raíz pero cuyo nervio sale antes del elemento lesionado, y lo que está en los nervios lesionados sin compartir raíz. Con inervación doble y solo uno de sus nervios lesionado, «en riesgo». Los reflejos siguen a sus `musculos`, como en las lesiones de nervio.
+- `candidatas(musculo | territorio | dermatoma | zona) → condicion[]`: el razonamiento inverso. Incluye las lesiones de raíz y plexo; una zona del mapa de dermatomas apunta a la radiculopatía de su raíz.
 - `localizar(hallazgos) → ranking`: para cada condición, compara lo esperado con lo observado. Devuelve una puntuación de coherencia, la lista de lo que **explica**, lo que **contradice** y lo que **no evalúa**. Después ajusta con `prevalenciaRelativa` y los LR de los `hallazgosClave` de cada condición.
 - `siguienteTest(ranking) → test`: el hallazgo que mejor separa las dos o tres primeras opciones.
 
