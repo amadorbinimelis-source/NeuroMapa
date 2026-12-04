@@ -109,7 +109,7 @@
       "paraDiferenciar": "Para diferenciar",
       "perlaMusculo": "si este músculo está débil, compara con músculos de las mismas raíces ({{raices}}) inervados por otros nervios: si también fallan, sospecha raíz o plexo.",
       "perlaTerritorio": "si la alteración sensitiva no respeta este territorio y sigue una banda longitudinal, revisa los dermatomas en el mapa corporal.",
-      "perlaDermatoma": "compáralo con el territorio del nervio periférico: una banda longitudinal que cruza varios territorios nerviosos apunta a la raíz. Las lesiones de raíz llegan en la Fase 2.",
+      "perlaDermatoma": "compáralo con el territorio del nervio periférico: una banda longitudinal que cruza varios territorios nerviosos apunta a la raíz. Las lesiones de raíz están en la vista Raíces y plexo.",
       "vistas": "Vistas",
       "origen": "Origen",
       "signoClave": "Signo clave",
@@ -430,5 +430,99 @@
         "distancia": "≈ 9 cm"
       }
     }
+  },
+  "raices": {
+    "modos": {
+      "aria": "Modo de la vista",
+      "recorrido": "Recorrido",
+      "lesion": "Lesión",
+      "comparar": "Comparar"
+    },
+    "columnas": {
+      "raices": "Raíces",
+      "troncos": "Troncos",
+      "divisiones": "Div.",
+      "cordones": "Cordones",
+      "nervios": "Nervios"
+    },
+    "corto": {
+      "pl-tronco-superior": "S",
+      "pl-tronco-medio": "M",
+      "pl-tronco-inferior": "I",
+      "pl-division-anterior-superior": "A",
+      "pl-division-posterior-superior": "P",
+      "pl-division-anterior-medio": "A",
+      "pl-division-posterior-medio": "P",
+      "pl-division-anterior-inferior": "A",
+      "pl-division-posterior-inferior": "P",
+      "pl-cordon-lateral": "L",
+      "pl-cordon-medial": "M",
+      "pl-cordon-posterior": "P"
+    },
+    "tipos": {
+      "raiz": "Raíz",
+      "tronco": "Tronco",
+      "division": "División",
+      "cordon": "Cordón",
+      "nervio": "Nervio"
+    },
+    "aria": {
+      "diagrama": "Diagrama del plexo braquial derecho: raíces, troncos, divisiones, cordones y nervios",
+      "elegirRaiz": "Elegir raíz"
+    },
+    "dermatoma": "Dermatoma {{raiz}}",
+    "leyenda": {
+      "recorrido": "Recorrido",
+      "afectado": "Afectado",
+      "riesgo": "En riesgo",
+      "a": "A",
+      "b": "B"
+    },
+    "panel": {
+      "musculosPorNervio": "Músculos con esta raíz ({{n}}), por nervio",
+      "secundaria": "sec.",
+      "notaSecundaria": "«sec.»: la raíz es secundaria en ese músculo. Basta para contarlo como afectado en una lesión de raíz.",
+      "dermatoma": "Dermatoma",
+      "reflejos": "Reflejos",
+      "sinReflejo": "Sin reflejo osteotendinoso habitual",
+      "recorrido": "Recorrido",
+      "vieneDe": "Viene de",
+      "sigueEn": "Continúa en",
+      "salen": "Nervios que salen",
+      "raices": "Raíces",
+      "lesionesAqui": "Lesiones en este punto",
+      "musculos": "Músculos ({{n}})",
+      "abrirAtlas": "Abrir en el Atlas",
+      "perlaRaiz": "si fallan músculos de varios nervios que comparten esta raíz, piensa en raíz o plexo antes que en un nervio periférico.",
+      "lesiones": "Lesiones de raíz y plexo",
+      "eligeLesion": "Toca una lesión para ver qué afecta, qué está en riesgo y qué se respeta.",
+      "lesionRaiz": "Lesión de raíz",
+      "lesionPlexo": "Lesión de plexo",
+      "compararCon": "Comparar con su diferencial",
+      "titulo": "Raíces y plexo"
+    },
+    "comparar": {
+      "a": "A",
+      "b": "B",
+      "intercambiar": "Intercambiar A y B",
+      "elegirA": "Condición A",
+      "elegirB": "Condición B",
+      "grupoRaizPlexo": "Raíz y plexo",
+      "sugeridos": "Diferencial de A",
+      "frente": "{{a}} frente a {{b}}",
+      "diferencian": "Lo que las diferencia ({{n}})",
+      "comparten": "Lo que comparten ({{n}})",
+      "nada": "Nada.",
+      "sensibilidad": "Sensibilidad",
+      "sinSensitivo": "Sin déficit sensitivo",
+      "prueba": "Prueba: {{test}}",
+      "estado": {
+        "afectado": "Afectado",
+        "enRiesgo": "(posible)",
+        "normal": "Normal"
+      },
+      "nota": "Sale de lo que calcula el motor para cada condición. Un músculo o reflejo que una condición no menciona cuenta como normal en ella. La sensibilidad no se cruza: una raíz da un dermatoma y un nervio, su territorio cutáneo."
+    },
+    "pie": "Herramienta educativa. Esquema simplificado del plexo braquial derecho (C5–T1); existe variabilidad (plexo prefijado y posfijado, aportes de C4 y T2). No sustituye la exploración ni el EMG."
   }
 }

@@ -1,0 +1,193 @@
+/* Vista Raíces y plexo. Reutiliza la hoja inferior, los chips y el panel del Atlas (atlas.css). */
+.raices-vista {
+  position: relative;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+.seg-modo { display: grid; grid-template-columns: repeat(3, 1fr); }
+.seg-modo button { min-height: var(--tactil); }
+.tarjeta-plexo { overflow-y: auto; overscroll-behavior: contain; padding: 4px 8px var(--alto-hoja-baja); }
+
+/* ---------- Diagrama ---------- */
+.plexo {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  aspect-ratio: 360 / 790;
+  font-size: 13px;
+}
+.plexo-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pl { fill: none; stroke: var(--nerve); stroke-width: 2.4; stroke-linecap: round; transition: opacity 0.2s, stroke 0.2s; }
+.pl.dim { opacity: 0.22; }
+.pl.route { stroke: var(--route); stroke-width: 3.4; }
+.pl.aff { stroke: var(--aff); stroke-width: 3.6; }
+.pl.risk { stroke: var(--risk); stroke-width: 3.2; }
+.plexo-col {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.plexo-col.izq { transform: translate(-8px, -50%); }
+
+/* Nodos: botones de 44 px centrados en su punto. */
+.pn {
+  position: absolute;
+  min-width: var(--tactil);
+  min-height: var(--tactil);
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.pn.dim { opacity: 0.4; }
+.pn-caja {
+  display: grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 5px;
+  border-radius: 7px;
+  background: var(--panel2);
+  border: 1.6px solid color-mix(in srgb, var(--nerve) 70%, transparent);
+  font: 700 12px ui-monospace, 'JetBrains Mono', monospace;
+}
+.pn-raiz .pn-caja { min-width: 38px; height: 30px; border-radius: 999px; font-size: 14px; border-width: 2px; }
+.pn.route .pn-caja { border-color: var(--route); background: color-mix(in srgb, var(--route) 16%, var(--panel)); }
+.pn.aff .pn-caja { border-color: var(--aff); background: color-mix(in srgb, var(--aff) 16%, var(--panel)); }
+.pn.risk .pn-caja { border-color: var(--risk); background: color-mix(in srgb, var(--risk) 16%, var(--panel)); }
+.pn.sel .pn-caja { box-shadow: 0 0 0 3px color-mix(in srgb, var(--route) 45%, transparent); }
+
+/* Nervio: punto en su columna y rótulo hacia la derecha, hasta el borde. */
+.pn-nervio {
+  transform: translate(-9px, -50%);
+  right: 0;
+  justify-content: flex-start;
+  gap: 6px;
+  text-align: left;
+  border-radius: 10px;
+  padding-right: 4px;
+}
+.pn-punto { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--nerve); border: 2px solid var(--halo); }
+.pn-texto { font-size: 12px; line-height: 1.15; font-weight: 500; }
+.pn-texto small { white-space: nowrap; font: 500 10.5px ui-monospace, 'JetBrains Mono', monospace; color: var(--muted); }
+.pn-nervio.route .pn-punto { background: var(--route); }
+.pn-nervio.aff .pn-punto { background: var(--aff); }
+.pn-nervio.risk .pn-punto { background: var(--risk); }
+.pn-nervio.aff .pn-texto { color: var(--aff); font-weight: 600; }
+.pn-nervio.risk .pn-texto { color: var(--risk); font-weight: 600; }
+.pn-nervio.route .pn-texto { color: var(--route); font-weight: 600; }
+.pn-nervio.sel { background: color-mix(in srgb, var(--route) 10%, transparent); }
+.pn-marca {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  font-size: 10px;
+  line-height: 1;
+  padding: 2px 4px;
+  border-radius: 6px;
+  background: var(--ink);
+  color: var(--bg);
+}
+.pn-nervio .pn-marca { position: static; flex: none; }
+.pn:focus { outline: none; }
+.pn:focus-visible .pn-caja, .pn-nervio:focus-visible { outline: 2px solid var(--route); outline-offset: 2px; }
+
+.plexo-leyenda { justify-content: center; }
+.ley-risk { background: var(--risk); }
+.plexo-pie { max-width: 520px; margin: 8px auto 0; }
+
+/* ---------- Panel ---------- */
+.selector-raiz { display: grid; grid-template-columns: repeat(5, 1fr); margin-bottom: 12px; }
+.selector-raiz button { min-height: var(--tactil); font: 700 14px ui-monospace, 'JetBrains Mono', monospace; }
+.chip.route { border-color: color-mix(in srgb, var(--route) 55%, transparent); background: color-mix(in srgb, var(--route) 11%, var(--panel)); }
+.grupo-nervio h5 { margin: 10px 0 5px; font-size: 13px; }
+.con-sec { display: inline-flex; align-items: center; gap: 3px; }
+.con-sec .chip { border-style: dashed; }
+.sec small.sec, .con-sec .sec { font-size: 11px; color: var(--muted); font-style: italic; }
+.mini-dermatomas { display: block; width: 100%; max-width: 300px; margin: 8px auto 0; height: auto; }
+.mini-relleno { fill: var(--limb); }
+.dz.mini.apagada { opacity: 0.16; }
+.boton-ancho {
+  width: 100%;
+  min-height: var(--tactil);
+  margin-top: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Comparar */
+.par { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 6px; align-items: end; }
+.selector-condicion { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--muted); font-weight: 600; min-width: 0; }
+.selector-condicion select {
+  min-height: var(--tactil);
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0 6px;
+}
+.intercambiar { font-size: 20px; }
+.comparar-titulo { font-size: 16px; margin-top: 14px; line-height: 1.6; }
+.etq-a, .etq-b {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--aff);
+  margin-right: 4px;
+  vertical-align: 2px;
+}
+.etq-b { background: var(--route); }
+table.comparacion { width: 100%; border-collapse: collapse; font-size: 14px; }
+.comparacion th, .comparacion td { padding: 6px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.comparacion thead th { font-size: 12px; color: var(--muted); text-align: center; }
+.comparacion tbody th { text-align: left; font-weight: 500; }
+.comparacion td { text-align: center; width: 76px; }
+.comparacion .prueba, .comparacion .tipo { display: block; font-size: 11.5px; color: var(--muted); font-weight: 400; }
+.comparacion .tipo { display: inline; }
+.comparacion .punto-revision { display: inline-block; vertical-align: middle; }
+.estado { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); }
+.estado.aff { color: var(--aff); border-color: color-mix(in srgb, var(--aff) 55%, transparent); background: color-mix(in srgb, var(--aff) 11%, var(--panel)); }
+.estado.risk { color: var(--risk); border-color: color-mix(in srgb, var(--risk) 55%, transparent); background: color-mix(in srgb, var(--risk) 11%, var(--panel)); }
+.estado.spare { color: var(--muted); }
+.sens-ab { display: grid; gap: 8px; }
+.sens-ab > div { display: flex; gap: 6px; align-items: flex-start; }
+
+/* ---------- Pantalla ancha: diagrama y panel en columnas ---------- */
+@media (min-width: 900px) {
+  .raices-vista {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 460px);
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas: 'cab cab' 'diag hoja';
+    gap: 12px;
+    padding: 0 12px 12px;
+  }
+  .raices-vista .atlas-cabecera { grid-area: cab; border: 0; padding: 10px 0 0; max-width: 460px; }
+  .tarjeta-plexo { grid-area: diag; padding: 12px; }
+  .raices-vista .hoja { grid-area: hoja; }
+}

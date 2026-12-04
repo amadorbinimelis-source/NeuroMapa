@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import type { Meta } from '../../../schema/index';
 
-export type EstadoChip = 'aff' | 'risk' | 'spare' | '';
+export type EstadoChip = 'aff' | 'risk' | 'spare' | 'route' | '';
 
 /** Etiqueta «Borrador» / «Revisado» de un dato que todavía no está validado. */
 export function MarcaRevision({ meta }: { meta: Meta | undefined }) {

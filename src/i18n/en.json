@@ -109,7 +109,7 @@
       "paraDiferenciar": "To tell apart",
       "perlaMusculo": "if this muscle is weak, compare it with muscles of the same roots ({{raices}}) supplied by other nerves: if they are weak too, suspect the root or plexus.",
       "perlaTerritorio": "if the sensory change does not match this territory and follows a longitudinal band, check the dermatomes on the body map.",
-      "perlaDermatoma": "compare it with the peripheral nerve territory: a longitudinal band crossing several nerve territories points to the root. Root lesions arrive in Phase 2.",
+      "perlaDermatoma": "compare it with the peripheral nerve territory: a longitudinal band crossing several nerve territories points to the root. Root lesions are in the Roots and plexus view.",
       "vistas": "Views",
       "origen": "Origin",
       "signoClave": "Key sign",
@@ -430,5 +430,99 @@
         "distancia": "≈ 9 cm"
       }
     }
+  },
+  "raices": {
+    "modos": {
+      "aria": "View mode",
+      "recorrido": "Pathway",
+      "lesion": "Lesion",
+      "comparar": "Compare"
+    },
+    "columnas": {
+      "raices": "Roots",
+      "troncos": "Trunks",
+      "divisiones": "Div.",
+      "cordones": "Cords",
+      "nervios": "Nerves"
+    },
+    "corto": {
+      "pl-tronco-superior": "U",
+      "pl-tronco-medio": "M",
+      "pl-tronco-inferior": "L",
+      "pl-division-anterior-superior": "A",
+      "pl-division-posterior-superior": "P",
+      "pl-division-anterior-medio": "A",
+      "pl-division-posterior-medio": "P",
+      "pl-division-anterior-inferior": "A",
+      "pl-division-posterior-inferior": "P",
+      "pl-cordon-lateral": "L",
+      "pl-cordon-medial": "M",
+      "pl-cordon-posterior": "P"
+    },
+    "tipos": {
+      "raiz": "Root",
+      "tronco": "Trunk",
+      "division": "Division",
+      "cordon": "Cord",
+      "nervio": "Nerve"
+    },
+    "aria": {
+      "diagrama": "Diagram of the right brachial plexus: roots, trunks, divisions, cords and nerves",
+      "elegirRaiz": "Choose root"
+    },
+    "dermatoma": "{{raiz}} dermatome",
+    "leyenda": {
+      "recorrido": "Pathway",
+      "afectado": "Affected",
+      "riesgo": "At risk",
+      "a": "A",
+      "b": "B"
+    },
+    "panel": {
+      "musculosPorNervio": "Muscles with this root ({{n}}), by nerve",
+      "secundaria": "sec.",
+      "notaSecundaria": "\"sec.\": the root is secondary for that muscle. That is enough to count it as affected in a root lesion.",
+      "dermatoma": "Dermatome",
+      "reflejos": "Reflexes",
+      "sinReflejo": "No usual deep tendon reflex",
+      "recorrido": "Pathway",
+      "vieneDe": "Comes from",
+      "sigueEn": "Continues into",
+      "salen": "Nerves arising here",
+      "raices": "Roots",
+      "lesionesAqui": "Lesions at this point",
+      "musculos": "Muscles ({{n}})",
+      "abrirAtlas": "Open in the Atlas",
+      "perlaRaiz": "if muscles of several nerves sharing this root are weak, think root or plexus before a peripheral nerve.",
+      "lesiones": "Root and plexus lesions",
+      "eligeLesion": "Tap a lesion to see what it affects, what is at risk and what is spared.",
+      "lesionRaiz": "Root lesion",
+      "lesionPlexo": "Plexus lesion",
+      "compararCon": "Compare with its differential",
+      "titulo": "Roots and plexus"
+    },
+    "comparar": {
+      "a": "A",
+      "b": "B",
+      "intercambiar": "Swap A and B",
+      "elegirA": "Condition A",
+      "elegirB": "Condition B",
+      "grupoRaizPlexo": "Root and plexus",
+      "sugeridos": "Differential of A",
+      "frente": "{{a}} vs {{b}}",
+      "diferencian": "What tells them apart ({{n}})",
+      "comparten": "What they share ({{n}})",
+      "nada": "Nothing.",
+      "sensibilidad": "Sensation",
+      "sinSensitivo": "No sensory deficit",
+      "prueba": "Test: {{test}}",
+      "estado": {
+        "afectado": "Affected",
+        "enRiesgo": "(possible)",
+        "normal": "Normal"
+      },
+      "nota": "Comes from what the engine calculates for each condition. A muscle or reflex a condition does not mention counts as normal in it. Sensation is not cross-matched: a root gives a dermatome and a nerve gives its cutaneous territory."
+    },
+    "pie": "Educational tool. Simplified diagram of the right brachial plexus (C5–T1); there is variability (prefixed and postfixed plexus, C4 and T2 contributions). It does not replace examination or EMG."
   }
 }

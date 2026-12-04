@@ -31,10 +31,10 @@ neuromapa/
 ├─ scripts/validar.ts
 ├─ public/  icons/  models/ (3D, se cargan bajo demanda)
 ├─ src/
-│  ├─ engine/   efectos.ts  candidatas.ts  localizar.ts  siguienteTest.ts  (+ *.test.ts)
+│  ├─ engine/   efectos.ts  candidatas.ts  comparar.ts  localizar.ts  siguienteTest.ts  (+ *.test.ts)
 │  ├─ data/     carga y acceso al grafo (índices por ID)
 │  ├─ components/   Diagrama/  MapaCorporal/  Lamina/  Chip/  Panel/
-│  ├─ dibujo/   coordenadas de dibujo del Atlas (carriles del diagrama, formas del mapa corporal); no es anatomía
+│  ├─ dibujo/   coordenadas de dibujo (carriles del diagrama, formas del mapa corporal, posiciones del plexo); no es anatomía
 │  ├─ laminas/  una lámina SVG por interfase, como componente
 │  ├─ views/    Atlas  RaicesPlexo  PacienteVirtual  Fichas  Casos  Visor3D  Ajustes
 │  ├─ i18n/     es.json  ca.json  en.json

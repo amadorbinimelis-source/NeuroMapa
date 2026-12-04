@@ -5,23 +5,34 @@
  */
 import { useEffect, useRef, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useAtlas, type AlturaHoja } from '../../views/atlas/estado';
 
+export type AlturaHoja = 'baja' | 'media' | 'alta';
 const ORDEN: AlturaHoja[] = ['baja', 'media', 'alta'];
 
-export function HojaInferior({ titulo, children }: { titulo: ReactNode; children: ReactNode }) {
+/**
+ * `hoja` y `cambiarHoja` vienen del estado de cada vista (Atlas, Raíces).
+ * Cuando cambia `reinicio` (lo seleccionado), el panel vuelve arriba.
+ */
+export function HojaInferior({
+  titulo,
+  children,
+  hoja,
+  cambiarHoja,
+  reinicio,
+}: {
+  titulo: ReactNode;
+  children: ReactNode;
+  hoja: AlturaHoja;
+  cambiarHoja: (h: AlturaHoja) => void;
+  reinicio?: unknown;
+}) {
   const { t } = useTranslation();
-  const hoja = useAtlas((s) => s.hoja);
-  const cambiarHoja = useAtlas((s) => s.cambiarHoja);
   const ref = useRef<HTMLDivElement>(null);
   const cuerpo = useRef<HTMLDivElement>(null);
-  const seleccion = useAtlas((s) => s.seleccion);
-  const nervio = useAtlas((s) => s.nervio);
 
-  // Al cambiar lo seleccionado, el panel vuelve arriba.
   useEffect(() => {
     cuerpo.current?.scrollTo({ top: 0 });
-  }, [seleccion, nervio]);
+  }, [reinicio]);
   const arrastre = useRef<{ y: number; alto: number; movido: number } | null>(null);
 
   const abajo = (e: React.PointerEvent) => {

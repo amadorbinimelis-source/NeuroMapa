@@ -84,24 +84,27 @@ export function efectos(condicion: Condicion, g: Grafo): Efectos {
 }
 
 // ── Raíz y plexo ────────────────────────────────────────────────────────
-// Regla (07 · P2.1): una raíz cuenta si el músculo la tiene como «principal» o como «secundaria».
+// Peso de raíz (07 · P2.2, Amador): en una lesión de raíz, la raíz principal da «afectado» y la secundaria,
+// «en riesgo / posible». En una lesión de plexo solo cuenta la raíz principal (Erb respeta el tríceps, C7).
 
 const tieneAlguna = (raices: readonly string[], buscadas: Set<string>) => raices.some((r) => buscadas.has(r));
-const raicesMusculo = (m: Grafo['musculos'][number]) => m.raices.map((r) => r.raiz);
+const raicesPrincipales = (m: Grafo['musculos'][number]) => m.raices.filter((r) => r.peso === 'principal').map((r) => r.raiz);
 
 /**
- * Lesión de raíz: afecta a todo músculo con esa raíz, a los reflejos con esa raíz y a su dermatoma.
+ * Lesión de raíz: afecta a los músculos con esa raíz como principal («en riesgo» si es secundaria), a los reflejos
+ * con esa raíz y a su dermatoma.
  * Preservados: el resto de músculos de los nervios que llevan esa raíz (p. ej., C6 → la eminencia tenar
  * del mediano), para poder compararla con una lesión de nervio.
  */
 function efectosRaiz(condicion: Condicion, raiz: string, g: Grafo): Efectos {
-  const buscadas = new Set([raiz]);
   const nerviosConRaiz = new Set(g.nervios.filter((n) => n.raices.includes(raiz)).map((n) => n.id));
   const enRiesgoForzado = (id: string) => condicion.enRiesgoSinDeficit === true || condicion.preservaFrecuente.includes(id);
 
   const musculos = vacio();
   for (const m of g.musculos) {
-    if (tieneAlguna(raicesMusculo(m), buscadas)) (enRiesgoForzado(m.id) ? musculos.enRiesgo : musculos.afectados).push(m.id);
+    const peso = m.raices.find((r) => r.raiz === raiz)?.peso;
+    if (peso === 'principal') (enRiesgoForzado(m.id) ? musculos.enRiesgo : musculos.afectados).push(m.id);
+    else if (peso === 'secundaria') musculos.enRiesgo.push(m.id);
     else if (m.inervacion.some((p) => nerviosConRaiz.has(g.segmento.get(p.segmento)?.nervio ?? ''))) musculos.preservados.push(m.id);
   }
 
@@ -127,7 +130,7 @@ export function raicesDePlexo(id: string, g: Grafo): Set<string> {
 }
 
 /** El elemento y todos los que están por debajo de él (los que lo tienen en su cadena de «de»). */
-function elementosDistales(id: string, g: Grafo): Set<string> {
+export function elementosDistales(id: string, g: Grafo): Set<string> {
   const salida = new Set([id]);
   let crece = true;
   while (crece) {
@@ -144,7 +147,7 @@ function elementosDistales(id: string, g: Grafo): Set<string> {
 
 /**
  * Lesión de plexo (02 · Motor): 1) raíces del elemento; 2) nervios que salen de él o de elementos distales;
- * 3) en esos nervios, afectado lo que comparte raíz con el elemento.
+ * 3) en esos nervios, afectado lo que comparte raíz con el elemento (en los músculos, solo su raíz principal).
  * Preservados: lo que comparte raíz pero cuyo nervio sale antes (p. ej., Erb → romboides y serrato) y lo que
  * está en esos nervios sin compartir raíz (p. ej., cordón lateral → eminencia tenar).
  * Inervación doble con solo uno de los nervios lesionado → «en riesgo», como en las lesiones de nervio.
@@ -168,7 +171,7 @@ function efectosPlexo(condicion: Condicion, plexo: string, g: Grafo): Efectos {
     return r;
   };
 
-  const musculos = repartir(g.musculos.map((m) => ({ id: m.id, raices: raicesMusculo(m), segmentos: m.inervacion.map((p) => p.segmento) })));
+  const musculos = repartir(g.musculos.map((m) => ({ id: m.id, raices: raicesPrincipales(m), segmentos: m.inervacion.map((p) => p.segmento) })));
   const territorios = repartir(g.territorios.map((t) => ({ id: t.id, raices: t.raices, segmentos: [t.segmento] })));
 
   // Reflejos: siguen a sus músculos, como en las lesiones de nervio.
