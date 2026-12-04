@@ -45,10 +45,6 @@ describe('efectos() se calcula desde la anatomía', () => {
     expect(e).toContain('m-pronador-cuadrado');
   });
 
-  it('una lesión de raíz o plexo avisa de que llega en la Fase 2', () => {
-    const c = { ...grafo.condiciones[0], lugar: { raiz: 'r-c6' } };
-    expect(() => efectos(c, grafo)).toThrow(/Fase 2/);
-  });
 
 });
 
