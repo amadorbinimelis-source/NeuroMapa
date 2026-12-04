@@ -13,7 +13,7 @@
 | 3D (fase 4) | three.js con @react-three/fiber y @react-three/drei; modelos glTF/GLB comprimidos de Z-Anatomy (CC BY-SA 4.0, con atribución) |
 | Almacenamiento local | localStorage o IndexedDB (favoritos, progreso, idioma) |
 | Código | GitHub (repositorio `neuromapa`) |
-| Publicación | Cloudflare Pages, despliegue automático en cada cambio de `main` |
+| Publicación | Cloudflare Workers (recursos estáticos), despliegue automático en cada cambio de `main`. URL: https://neuromapa.amadorbinimelis.workers.dev |
 | Herramienta de desarrollo | Claude Code sobre el repositorio |
 
 ## Estructura de carpetas

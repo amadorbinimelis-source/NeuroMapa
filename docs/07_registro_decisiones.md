@@ -19,3 +19,9 @@
 - **Esquemas Zod:** en la Fase 0 solo existe el esquema común (`I18n` y `meta`). Los de cada entidad se escriben en la Fase 1 (P1.1).
 - **Test de idiomas:** un test falla si es, ca y en no tienen exactamente las mismas claves de traducción.
 - **Iconos de la app:** provisionales, generados a partir del logotipo del prototipo.
+
+## 2026-12-04 · Publicación
+- **Hosting:** Cloudflare **Workers** (recursos estáticos) en lugar de Cloudflare Pages. Gratis, con despliegue automático en cada cambio de `main` desde GitHub (`amadorbinimelis-source/NeuroMapa`).
+- **URL de producción:** https://neuromapa.amadorbinimelis.workers.dev
+- **Configuración:** comando de compilación `npm run build`; comando de despliegue `npx wrangler deploy`.
+- La URL «Preview» de Cloudflare sirve para probar cambios antes de publicarlos; no se instala.
