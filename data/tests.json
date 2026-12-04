@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "t-flexion-codo-supinacion",
+    "nombre": {
+      "es": "Flexión de codo resistida en supinación",
+      "ca": "Flexió de colze resistida en supinació",
+      "en": "Resisted elbow flexion in supination"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Codo a 90° y antebrazo en supinación. Se resiste la flexión de codo.",
+      "ca": "Colze a 90° i avantbraç en supinació. Es resisteix la flexió de colze.",
+      "en": "Elbow at 90° with the forearm supinated. Resist elbow flexion."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (bíceps braquial).",
+      "ca": "Feblesa respecte al costat sa (bíceps braquial).",
+      "en": "Weakness compared with the other side (biceps brachii)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-flexion-codo",
+    "nombre": {
+      "es": "Flexión de codo resistida",
+      "ca": "Flexió de colze resistida",
+      "en": "Resisted elbow flexion"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Codo a 90°, en supinación y en pronación. Se resiste la flexión.",
+      "ca": "Colze a 90°, en supinació i en pronació. Es resisteix la flexió.",
+      "en": "Elbow at 90°, in supination and in pronation. Resist flexion."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (bíceps y braquial).",
+      "ca": "Feblesa respecte al costat sa (bíceps i braquial).",
+      "en": "Weakness compared with the other side (biceps and brachialis)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-abduccion-hombro-90",
+    "nombre": {
+      "es": "Abducción de hombro resistida a 90°",
+      "ca": "Abducció d'espatlla resistida a 90°",
+      "en": "Resisted shoulder abduction at 90°"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Brazo abducido a 90° con el codo flexionado. Se empuja el brazo hacia abajo.",
+      "ca": "Braç abduït a 90° amb el colze flexionat. S'empeny el braç cap avall.",
+      "en": "Arm abducted to 90° with the elbow flexed. Push the arm down."
+    },
+    "positivo": {
+      "es": "Debilidad para mantener la abducción (deltoides medio).",
+      "ca": "Feblesa per mantenir l'abducció (deltoide mitjà).",
+      "en": "Weakness holding abduction (middle deltoid)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-lag-extension-deltoides",
+    "nombre": {
+      "es": "Signo del retraso en extensión del deltoides (lag sign)",
+      "ca": "Signe del retard en extensió del deltoide (lag sign)",
+      "en": "Deltoid extension lag sign"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "El examinador lleva el brazo a extensión casi máxima con el codo extendido y pide mantener la posición al soltarlo.",
+      "ca": "L'examinador porta el braç a extensió gairebé màxima amb el colze estès i demana mantenir la posició en deixar-lo anar.",
+      "en": "The examiner takes the arm into near-full extension with the elbow straight and asks the person to hold it when released."
+    },
+    "positivo": {
+      "es": "El brazo cae hacia delante: debilidad del deltoides posterior.",
+      "ca": "El braç cau cap endavant: feblesa del deltoide posterior.",
+      "en": "The arm drops forward: posterior deltoid weakness."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-rotacion-externa-hombro",
+    "nombre": {
+      "es": "Rotación externa resistida del hombro",
+      "ca": "Rotació externa resistida de l'espatlla",
+      "en": "Resisted shoulder external rotation"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se resiste la rotación externa con el brazo en aducción y, después, en 90° de abducción (en esta posición predomina el redondo menor).",
+      "ca": "Es resisteix la rotació externa amb el braç en adducció i, després, en 90° d'abducció (en aquesta posició predomina el rodó menor).",
+      "en": "Resist external rotation with the arm adducted and then at 90° abduction (teres minor dominates in this position)."
+    },
+    "positivo": {
+      "es": "Debilidad, sobre todo a 90° de abducción.",
+      "ca": "Feblesa, sobretot a 90° d'abducció.",
+      "en": "Weakness, especially at 90° abduction."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-flexion-hombro",
+    "nombre": {
+      "es": "Flexión de hombro resistida",
+      "ca": "Flexió d'espatlla resistida",
+      "en": "Resisted shoulder flexion"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Hombro en flexión de unos 90° con el codo extendido. Se empuja el brazo hacia abajo.",
+      "ca": "Espatlla en flexió d'uns 90° amb el colze estès. S'empeny el braç cap avall.",
+      "en": "Shoulder flexed to about 90° with the elbow straight. Push the arm down."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (deltoides anterior).",
+      "ca": "Feblesa respecte al costat sa (deltoide anterior).",
+      "en": "Weakness compared with the other side (anterior deltoid)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-palpacion-deltoides-anterior",
+    "nombre": {
+      "es": "Palpación de la contracción del deltoides anterior",
+      "ca": "Palpació de la contracció del deltoide anterior",
+      "en": "Palpation of anterior deltoid contraction"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se palpan las fibras anteriores mientras se resiste la flexión de hombro.",
+      "ca": "Es palpen les fibres anteriors mentre es resisteix la flexió d'espatlla.",
+      "en": "Palpate the anterior fibres while resisting shoulder flexion."
+    },
+    "positivo": {
+      "es": "No se nota contracción o es claramente menor que en el lado sano.",
+      "ca": "No es nota contracció o és clarament menor que al costat sa.",
+      "en": "No contraction is felt, or it is clearly less than on the other side."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: procedimiento y criterio de positivo redactados en la migración; el prototipo solo nombraba el test."
+    }
+  },
+  {
+    "id": "t-mano-bendicion",
+    "nombre": {
+      "es": "Signo de la mano de bendición",
+      "ca": "Signe de la mà de benedicció",
+      "en": "Hand of benediction sign"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se pide cerrar el puño.",
+      "ca": "Es demana tancar el puny.",
+      "en": "Ask the person to make a fist."
+    },
+    "positivo": {
+      "es": "El índice y el medio quedan extendidos mientras anular y meñique se flexionan.",
+      "ca": "L'índex i el mitjà queden estesos mentre l'anular i el dit petit es flexionen.",
+      "en": "The index and middle fingers stay extended while the ring and little fingers flex."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-pronacion-resistida",
+    "nombre": {
+      "es": "Pronación resistida",
+      "ca": "Pronació resistida",
+      "en": "Resisted pronation"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Codo a 90° y antebrazo en posición neutra. Se resiste la pronación.",
+      "ca": "Colze a 90° i avantbraç en posició neutra. Es resisteix la pronació.",
+      "en": "Elbow at 90° with the forearm in neutral. Resist pronation."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (pronador redondo).",
+      "ca": "Feblesa respecte al costat sa (pronador rodó).",
+      "en": "Weakness compared with the other side (pronator teres)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-pronacion-codo-flexionado",
+    "nombre": {
+      "es": "Pronación resistida con el codo en flexión máxima",
+      "ca": "Pronació resistida amb el colze en flexió màxima",
+      "en": "Resisted pronation with the elbow fully flexed"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Con el codo en flexión máxima (el pronador redondo pierde ventaja) se resiste la pronación.",
+      "ca": "Amb el colze en flexió màxima (el pronador rodó perd avantatge) es resisteix la pronació.",
+      "en": "With the elbow fully flexed (pronator teres at a disadvantage), resist pronation."
+    },
+    "positivo": {
+      "es": "Debilidad: aísla el pronador cuadrado.",
+      "ca": "Feblesa: aïlla el pronador quadrat.",
+      "en": "Weakness: isolates pronator quadratus."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-signo-o",
+    "nombre": {
+      "es": "Signo de la «O» (pinch test)",
+      "ca": "Signe de la «O» (pinch test)",
+      "en": "\"OK\" sign (pinch test)"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se pide hacer una «O» redonda con la punta del pulgar y del índice.",
+      "ca": "Es demana fer una «O» rodona amb la punta del polze i de l'índex.",
+      "en": "Ask the person to make a round \"O\" with the tips of the thumb and index finger."
+    },
+    "positivo": {
+      "es": "La pinza se hace con las yemas y las falanges distales en extensión (pinza en lágrima): debilidad del flexor largo del pulgar y del profundo del índice.",
+      "ca": "La pinça es fa amb els tous i les falanges distals en extensió (pinça en llàgrima): feblesa del flexor llarg del polze i del profund de l'índex.",
+      "en": "The pinch is made with the pulps and the distal joints extended (teardrop pinch): weakness of flexor pollicis longus and the index profundus."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-fuerza-flp-fcp-indice",
+    "nombre": {
+      "es": "Fuerza del flexor largo del pulgar y del flexor profundo del índice",
+      "ca": "Força del flexor llarg del polze i del flexor profund de l'índex",
+      "en": "Strength of flexor pollicis longus and index flexor digitorum profundus"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se estabiliza la falange proximal y se resiste la flexión de la interfalángica del pulgar; luego, la de la interfalángica distal del índice.",
+      "ca": "S'estabilitza la falange proximal i es resisteix la flexió de la interfalàngica del polze; després, la de la interfalàngica distal de l'índex.",
+      "en": "Stabilise the proximal phalanx and resist flexion of the thumb IP joint, then of the index DIP joint."
+    },
+    "positivo": {
+      "es": "Debilidad en uno o ambos.",
+      "ca": "Feblesa en un o tots dos.",
+      "en": "Weakness in one or both."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-abduccion-palmar-pulgar",
+    "nombre": {
+      "es": "Abducción palmar resistida del pulgar",
+      "ca": "Abducció palmar resistida del polze",
+      "en": "Resisted palmar abduction of the thumb"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "El pulgar se separa de la palma en ángulo recto con ella; se resiste el movimiento.",
+      "ca": "El polze se separa del palmell en angle recte amb aquest; es resisteix el moviment.",
+      "en": "The thumb is lifted away from the palm at a right angle to it; resist the movement."
+    },
+    "positivo": {
+      "es": "Debilidad (abductor corto del pulgar), a menudo con atrofia tenar.",
+      "ca": "Feblesa (abductor curt del polze), sovint amb atròfia tenar.",
+      "en": "Weakness (abductor pollicis brevis), often with thenar wasting."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-oposicion-pulgar",
+    "nombre": {
+      "es": "Oposición pulgar–meñique",
+      "ca": "Oposició polze–dit petit",
+      "en": "Thumb–little finger opposition"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se pide tocar la yema del meñique con la del pulgar y mantener la posición contra resistencia.",
+      "ca": "Es demana tocar el tou del dit petit amb el del polze i mantenir la posició contra resistència.",
+      "en": "Ask the person to touch the tip of the little finger with the thumb and hold it against resistance."
+    },
+    "positivo": {
+      "es": "Debilidad o pérdida de la rotación del pulgar (oponente del pulgar).",
+      "ca": "Feblesa o pèrdua de la rotació del polze (oponent del polze).",
+      "en": "Weakness or loss of thumb rotation (opponens pollicis)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-froment",
+    "nombre": {
+      "es": "Signo de Froment",
+      "ca": "Signe de Froment",
+      "en": "Froment's sign"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se pide sujetar un papel entre el pulgar y el lateral del índice mientras el examinador tira de él.",
+      "ca": "Es demana subjectar un paper entre el polze i el lateral de l'índex mentre l'examinador l'estira.",
+      "en": "Ask the person to hold a sheet of paper between the thumb and the side of the index finger while the examiner pulls it."
+    },
+    "positivo": {
+      "es": "Flexiona la interfalángica del pulgar para sujetar el papel: debilidad del aductor del pulgar compensada por el flexor largo.",
+      "ca": "Flexiona la interfalàngica del polze per subjectar el paper: feblesa de l'adductor del polze compensada pel flexor llarg.",
+      "en": "The thumb IP joint flexes to grip the paper: adductor pollicis weakness compensated by flexor pollicis longus."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-wartenberg",
+    "nombre": {
+      "es": "Signo de Wartenberg",
+      "ca": "Signe de Wartenberg",
+      "en": "Wartenberg's sign"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Con los dedos extendidos, se pide juntarlos.",
+      "ca": "Amb els dits estesos, es demana ajuntar-los.",
+      "en": "With the fingers extended, ask the person to bring them together."
+    },
+    "positivo": {
+      "es": "El meñique queda separado en abducción: debilidad del tercer interóseo palmar.",
+      "ca": "El dit petit queda separat en abducció: feblesa del tercer interossi palmar.",
+      "en": "The little finger stays abducted: weakness of the third palmar interosseous."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-cross-finger",
+    "nombre": {
+      "es": "Cross-finger test",
+      "ca": "Cross-finger test",
+      "en": "Cross-finger test"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Con la mano plana sobre la mesa, se pide cruzar el medio sobre el índice.",
+      "ca": "Amb la mà plana sobre la taula, es demana creuar el mitjà sobre l'índex.",
+      "en": "With the hand flat on the table, ask the person to cross the middle finger over the index."
+    },
+    "positivo": {
+      "es": "No puede cruzarlos: debilidad de los interóseos.",
+      "ca": "No els pot creuar: feblesa dels interossis.",
+      "en": "Unable to cross them: interosseous weakness."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-abduccion-menique",
+    "nombre": {
+      "es": "Abducción resistida del meñique",
+      "ca": "Abducció resistida del dit petit",
+      "en": "Resisted little finger abduction"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se resiste la separación del meñique con la mano apoyada.",
+      "ca": "Es resisteix la separació del dit petit amb la mà recolzada.",
+      "en": "Resist abduction of the little finger with the hand supported."
+    },
+    "positivo": {
+      "es": "Debilidad (abductor del meñique, eminencia hipotenar).",
+      "ca": "Feblesa (abductor del dit petit, eminència hipotenar).",
+      "en": "Weakness (abductor digiti minimi, hypothenar eminence)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-extension-codo",
+    "nombre": {
+      "es": "Extensión de codo resistida",
+      "ca": "Extensió de colze resistida",
+      "en": "Resisted elbow extension"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Codo a unos 90°. Se resiste la extensión.",
+      "ca": "Colze a uns 90°. Es resisteix l'extensió.",
+      "en": "Elbow at about 90°. Resist extension."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (tríceps).",
+      "ca": "Feblesa respecte al costat sa (tríceps).",
+      "en": "Weakness compared with the other side (triceps)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-extension-muneca",
+    "nombre": {
+      "es": "Extensión de muñeca resistida",
+      "ca": "Extensió de canell resistida",
+      "en": "Resisted wrist extension"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Antebrazo en pronación y apoyado. Se resiste la extensión de muñeca y se observa hacia dónde se desvía.",
+      "ca": "Avantbraç en pronació i recolzat. Es resisteix l'extensió del canell i s'observa cap a on es desvia.",
+      "en": "Forearm pronated and supported. Resist wrist extension and watch which way the wrist deviates."
+    },
+    "positivo": {
+      "es": "Debilidad (mano caída) o desviación radial al extender (extensor cubital del carpo débil con extensor radial largo íntegro).",
+      "ca": "Feblesa (mà caiguda) o desviació radial en estendre (extensor cubital del carp feble amb l'extensor radial llarg íntegre).",
+      "en": "Weakness (wrist drop) or radial deviation on extension (weak extensor carpi ulnaris with intact extensor carpi radialis longus)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-extension-mcf",
+    "nombre": {
+      "es": "Extensión resistida de las metacarpofalángicas",
+      "ca": "Extensió resistida de les metacarpofalàngiques",
+      "en": "Resisted MCP extension"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Con la muñeca sostenida en posición neutra (y la mano apoyada si hay mano caída), se resiste la extensión de las metacarpofalángicas.",
+      "ca": "Amb el canell sostingut en posició neutra (i la mà recolzada si hi ha mà caiguda), es resisteix l'extensió de les metacarpofalàngiques.",
+      "en": "With the wrist held in neutral (and the hand supported if there is wrist drop), resist MCP extension."
+    },
+    "positivo": {
+      "es": "Dedos caídos o debilidad (extensores de los dedos).",
+      "ca": "Dits caiguts o feblesa (extensors dels dits).",
+      "en": "Finger drop or weakness (finger extensors)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-extension-aislada-dedos",
+    "nombre": {
+      "es": "Extensión aislada de cada dedo",
+      "ca": "Extensió aïllada de cada dit",
+      "en": "Isolated extension of each finger"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Se resiste por separado la extensión de cada dedo y del pulgar.",
+      "ca": "Es resisteix per separat l'extensió de cada dit i del polze.",
+      "en": "Resist extension of each finger and the thumb separately."
+    },
+    "positivo": {
+      "es": "Debilidad solo en algunos dedos (afectación parcial).",
+      "ca": "Feblesa només en alguns dits (afectació parcial).",
+      "en": "Weakness in some fingers only (partial involvement)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-reflejo-bicipital",
+    "nombre": {
+      "es": "Reflejo bicipital",
+      "ca": "Reflex bicipital",
+      "en": "Biceps reflex"
+    },
+    "tipo": "reflejo",
+    "procedimiento": {
+      "es": "Codo flexionado y relajado. Se percute sobre el pulgar del examinador apoyado en el tendón del bíceps.",
+      "ca": "Colze flexionat i relaxat. Es percudeix sobre el polze de l'examinador recolzat al tendó del bíceps.",
+      "en": "Elbow flexed and relaxed. Tap the examiner's thumb placed on the biceps tendon."
+    },
+    "positivo": {
+      "es": "Respuesta disminuida o ausente frente al lado sano (C5–C6, musculocutáneo).",
+      "ca": "Resposta disminuïda o absent respecte al costat sa (C5–C6, musculocutani).",
+      "en": "Reduced or absent response compared with the other side (C5–C6, musculocutaneous)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-reflejo-tricipital",
+    "nombre": {
+      "es": "Reflejo tricipital",
+      "ca": "Reflex tricipital",
+      "en": "Triceps reflex"
+    },
+    "tipo": "reflejo",
+    "procedimiento": {
+      "es": "Brazo sostenido con el codo a 90°. Se percute el tendón del tríceps sobre el olécranon.",
+      "ca": "Braç sostingut amb el colze a 90°. Es percudeix el tendó del tríceps sobre l'olècran.",
+      "en": "Arm supported with the elbow at 90°. Tap the triceps tendon above the olecranon."
+    },
+    "positivo": {
+      "es": "Respuesta disminuida o ausente frente al lado sano (C7, radial).",
+      "ca": "Resposta disminuïda o absent respecte al costat sa (C7, radial).",
+      "en": "Reduced or absent response compared with the other side (C7, radial)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-reflejo-estilorradial",
+    "nombre": {
+      "es": "Reflejo estilorradial",
+      "ca": "Reflex estiloradial",
+      "en": "Brachioradialis reflex"
+    },
+    "tipo": "reflejo",
+    "procedimiento": {
+      "es": "Antebrazo en posición neutra y relajado. Se percute el radio distal, unos centímetros proximal a la estiloides.",
+      "ca": "Avantbraç en posició neutra i relaxat. Es percudeix el radi distal, uns centímetres proximal a l'estiloide.",
+      "en": "Forearm in neutral and relaxed. Tap the distal radius a few centimetres above the styloid."
+    },
+    "positivo": {
+      "es": "Respuesta disminuida o ausente frente al lado sano (C5–C6, braquiorradial).",
+      "ca": "Resposta disminuïda o absent respecte al costat sa (C5–C6, braquioradial).",
+      "en": "Reduced or absent response compared with the other side (C5–C6, brachioradialis)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-sensibilidad-antebrazo-lateral",
+    "nombre": {
+      "es": "Sensibilidad de la cara lateral del antebrazo",
+      "ca": "Sensibilitat de la cara lateral de l'avantbraç",
+      "en": "Sensation of the lateral forearm"
+    },
+    "tipo": "sensibilidad",
+    "procedimiento": {
+      "es": "Se compara el tacto ligero y el pinchazo en la cara lateral del antebrazo con el lado sano.",
+      "ca": "Es compara el tacte lleuger i la punxada a la cara lateral de l'avantbraç amb el costat sa.",
+      "en": "Compare light touch and pinprick over the lateral forearm with the other side."
+    },
+    "positivo": {
+      "es": "Hipoestesia o disestesia en ese territorio.",
+      "ca": "Hipoestèsia o disestèsia en aquest territori.",
+      "en": "Reduced or altered sensation in that territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-sensibilidad-parche-sargento",
+    "nombre": {
+      "es": "Sensibilidad del parche de sargento",
+      "ca": "Sensibilitat del pegat de sergent",
+      "en": "Sensation of the sergeant's patch"
+    },
+    "tipo": "sensibilidad",
+    "procedimiento": {
+      "es": "Se compara el tacto ligero sobre la mitad inferior del deltoides con el lado sano.",
+      "ca": "Es compara el tacte lleuger sobre la meitat inferior del deltoide amb el costat sa.",
+      "en": "Compare light touch over the lower half of the deltoid with the other side."
+    },
+    "positivo": {
+      "es": "Hipoestesia en el parche de sargento.",
+      "ca": "Hipoestèsia al pegat de sergent.",
+      "en": "Reduced sensation in the sergeant's patch."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-sensibilidad-dorso-radial-mano",
+    "nombre": {
+      "es": "Sensibilidad del dorso radial de la mano",
+      "ca": "Sensibilitat del dors radial de la mà",
+      "en": "Sensation of the radial dorsum of the hand"
+    },
+    "tipo": "sensibilidad",
+    "procedimiento": {
+      "es": "Se compara el tacto ligero en la tabaquera anatómica y el dorso del primer espacio con el lado sano.",
+      "ca": "Es compara el tacte lleuger a la tabaquera anatòmica i el dors del primer espai amb el costat sa.",
+      "en": "Compare light touch over the anatomical snuffbox and the dorsal first web space with the other side."
+    },
+    "positivo": {
+      "es": "Hipoestesia en ese territorio.",
+      "ca": "Hipoestèsia en aquest territori.",
+      "en": "Reduced sensation in that territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: procedimiento y criterio de positivo redactados en la migración; el prototipo solo nombraba el test."
+    }
+  },
+  {
+    "id": "t-discriminacion-dos-puntos",
+    "nombre": {
+      "es": "Discriminación de dos puntos",
+      "ca": "Discriminació de dos punts",
+      "en": "Two-point discrimination"
+    },
+    "tipo": "sensibilidad",
+    "procedimiento": {
+      "es": "Con un discriminador se tocan uno o dos puntos en la yema, a distintas separaciones, y se pide decir cuántos nota.",
+      "ca": "Amb un discriminador es toquen un o dos punts al tou, a diferents separacions, i es demana dir quants en nota.",
+      "en": "With a discriminator, touch one or two points on the fingertip at various separations and ask how many are felt."
+    },
+    "positivo": {
+      "es": "Necesita más separación que en el lado sano para distinguir dos puntos.",
+      "ca": "Necessita més separació que al costat sa per distingir dos punts.",
+      "en": "Needs a wider separation than on the other side to tell two points apart."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-diagrama-katz",
+    "nombre": {
+      "es": "Diagrama de Katz",
+      "ca": "Diagrama de Katz",
+      "en": "Katz hand diagram"
+    },
+    "tipo": "sensibilidad",
+    "procedimiento": {
+      "es": "La persona marca en un dibujo de la mano dónde nota los síntomas.",
+      "ca": "La persona marca en un dibuix de la mà on nota els símptomes.",
+      "en": "The person marks on a hand drawing where the symptoms are felt."
+    },
+    "positivo": {
+      "es": "Patrón clásico o probable: síntomas en al menos dos de los dedos I–III, sin afectar la palma ni el dorso.",
+      "ca": "Patró clàssic o probable: símptomes en almenys dos dels dits I–III, sense afectar el palmell ni el dors.",
+      "en": "Classic or probable pattern: symptoms in at least two of digits I–III, sparing the palm and dorsum."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico). Es un cuestionario de síntomas, no una exploración de la sensibilidad."
+    }
+  },
+  {
+    "id": "t-palpacion-coracobraquial",
+    "nombre": {
+      "es": "Palpación del coracobraquial en la axila",
+      "ca": "Palpació del coracobraquial a l'aixella",
+      "en": "Palpation of coracobrachialis in the axilla"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se palpa el vientre del coracobraquial en la axila.",
+      "ca": "Es palpa el ventre del coracobraquial a l'aixella.",
+      "en": "Palpate the belly of coracobrachialis in the axilla."
+    },
+    "positivo": {
+      "es": "Dolor local o parestesias en la cara lateral del antebrazo.",
+      "ca": "Dolor local o parestèsies a la cara lateral de l'avantbraç.",
+      "en": "Local pain or tingling in the lateral forearm."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: procedimiento y criterio de positivo redactados en la migración; el prototipo solo nombraba el test."
+    }
+  },
+  {
+    "id": "t-tinel-cutaneo-lateral-antebrazo",
+    "nombre": {
+      "es": "Tinel lateral al tendón del bíceps",
+      "ca": "Tinel lateral al tendó del bíceps",
+      "en": "Tinel lateral to the biceps tendon"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute justo lateral al tendón del bíceps en el pliegue del codo.",
+      "ca": "Es percudeix just lateral al tendó del bíceps al plec del colze.",
+      "en": "Tap just lateral to the biceps tendon at the elbow crease."
+    },
+    "positivo": {
+      "es": "Parestesias irradiadas a la cara lateral del antebrazo.",
+      "ca": "Parestèsies irradiades a la cara lateral de l'avantbraç.",
+      "en": "Tingling radiating to the lateral forearm."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-extension-pronacion-codo",
+    "nombre": {
+      "es": "Extensión de codo con pronación",
+      "ca": "Extensió de colze amb pronació",
+      "en": "Elbow extension with pronation"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se lleva el codo a extensión completa con el antebrazo en pronación y se mantiene.",
+      "ca": "Es porta el colze a extensió completa amb l'avantbraç en pronació i es manté.",
+      "en": "Take the elbow into full extension with the forearm pronated and hold."
+    },
+    "positivo": {
+      "es": "Reproduce el dolor o las parestesias de la cara lateral del antebrazo.",
+      "ca": "Reprodueix el dolor o les parestèsies de la cara lateral de l'avantbraç.",
+      "en": "Reproduces the pain or tingling in the lateral forearm."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-abd-re-mantenida",
+    "nombre": {
+      "es": "Abducción y rotación externa mantenidas",
+      "ca": "Abducció i rotació externa mantingudes",
+      "en": "Sustained abduction and external rotation"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se mantiene el hombro en abducción y rotación externa (posición de lanzamiento) durante 1 minuto.",
+      "ca": "Es manté l'espatlla en abducció i rotació externa (posició de llançament) durant 1 minut.",
+      "en": "Hold the shoulder in abduction and external rotation (throwing position) for 1 minute."
+    },
+    "positivo": {
+      "es": "Reproduce el dolor posterior del hombro.",
+      "ca": "Reprodueix el dolor posterior de l'espatlla.",
+      "en": "Reproduces the posterior shoulder pain."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-palpacion-espacio-cuadrilatero",
+    "nombre": {
+      "es": "Palpación del espacio cuadrilátero",
+      "ca": "Palpació de l'espai quadrilàter",
+      "en": "Palpation of the quadrilateral space"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se palpa el espacio cuadrilátero por detrás, entre redondo menor, redondo mayor, cabeza larga del tríceps y húmero.",
+      "ca": "Es palpa l'espai quadrilàter per darrere, entre el rodó menor, el rodó major, el cap llarg del tríceps i l'húmer.",
+      "en": "Palpate the quadrilateral space posteriorly, between teres minor, teres major, the long head of triceps and the humerus."
+    },
+    "positivo": {
+      "es": "Dolor a la palpación frente al lado sano.",
+      "ca": "Dolor a la palpació respecte al costat sa.",
+      "en": "Tenderness compared with the other side."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-palpacion-proceso-supracondileo",
+    "nombre": {
+      "es": "Palpación del proceso supracondíleo",
+      "ca": "Palpació del procés supracondili",
+      "en": "Palpation of the supracondylar process"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se palpa la cara anteromedial del húmero unos 5 cm proximal al epicóndilo medial.",
+      "ca": "Es palpa la cara anteromedial de l'húmer uns 5 cm proximal a l'epicòndil medial.",
+      "en": "Palpate the anteromedial humerus about 5 cm above the medial epicondyle."
+    },
+    "positivo": {
+      "es": "Se nota una prominencia ósea, a veces dolorosa o con Tinel.",
+      "ca": "Es nota una prominència òssia, de vegades dolorosa o amb Tinel.",
+      "en": "A bony prominence is felt, sometimes tender or with a Tinel sign."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico)."
+    }
+  },
+  {
+    "id": "t-lacertus-flexion-supinacion",
+    "nombre": {
+      "es": "Flexión de codo resistida en supinación (lacertus)",
+      "ca": "Flexió de colze resistida en supinació (lacertus)",
+      "en": "Resisted elbow flexion in supination (lacertus)"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Con el codo flexionado y el antebrazo en supinación se resiste la flexión, lo que tensa el lacertus fibrosus.",
+      "ca": "Amb el colze flexionat i l'avantbraç en supinació es resisteix la flexió, cosa que tensa el lacertus fibrosus.",
+      "en": "With the elbow flexed and forearm supinated, resist flexion, which tightens the lacertus fibrosus."
+    },
+    "positivo": {
+      "es": "Reproduce el dolor o las parestesias en el territorio del mediano.",
+      "ca": "Reprodueix el dolor o les parestèsies al territori del mitjà.",
+      "en": "Reproduces pain or tingling in the median nerve territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-scratch-collapse",
+    "nombre": {
+      "es": "Scratch-collapse test",
+      "ca": "Scratch-collapse test",
+      "en": "Scratch-collapse test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Brazos a los lados, codos a 90° y rotación externa resistida bilateral. Se rasca la piel sobre el punto sospechoso y se repite la resistencia.",
+      "ca": "Braços als costats, colzes a 90° i rotació externa resistida bilateral. Es grata la pell sobre el punt sospitós i es repeteix la resistència.",
+      "en": "Arms by the sides, elbows at 90° and bilateral resisted external rotation. Scratch the skin over the suspected site and repeat the resistance."
+    },
+    "positivo": {
+      "es": "Pérdida breve de la resistencia en rotación externa del lado explorado.",
+      "ca": "Pèrdua breu de la resistència en rotació externa del costat explorat.",
+      "en": "Brief loss of external rotation resistance on the tested side."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-pronacion-resistida-codo-extendido",
+    "nombre": {
+      "es": "Pronación resistida con el codo extendido",
+      "ca": "Pronació resistida amb el colze estès",
+      "en": "Resisted pronation with the elbow extended"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Con el codo extendido se resiste la pronación de forma mantenida.",
+      "ca": "Amb el colze estès es resisteix la pronació de manera mantinguda.",
+      "en": "With the elbow extended, apply sustained resistance to pronation."
+    },
+    "positivo": {
+      "es": "Reproduce el dolor o las parestesias en el antebrazo y los dedos.",
+      "ca": "Reprodueix el dolor o les parestèsies a l'avantbraç i els dits.",
+      "en": "Reproduces pain or tingling in the forearm and fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-pronador",
+    "nombre": {
+      "es": "Tinel en el antebrazo proximal",
+      "ca": "Tinel a l'avantbraç proximal",
+      "en": "Tinel in the proximal forearm"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute sobre el pronador redondo en el antebrazo proximal.",
+      "ca": "Es percudeix sobre el pronador rodó a l'avantbraç proximal.",
+      "en": "Tap over pronator teres in the proximal forearm."
+    },
+    "positivo": {
+      "es": "Parestesias irradiadas a los dedos del mediano.",
+      "ca": "Parestèsies irradiades als dits del mitjà.",
+      "en": "Tingling radiating to the median-innervated fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-compresion-pronador",
+    "nombre": {
+      "es": "Compresión sobre el pronador",
+      "ca": "Compressió sobre el pronador",
+      "en": "Pronator compression test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Presión con el pulgar sobre el pronador redondo durante 30 segundos.",
+      "ca": "Pressió amb el polze sobre el pronador rodó durant 30 segons.",
+      "en": "Thumb pressure over pronator teres for 30 seconds."
+    },
+    "positivo": {
+      "es": "Aparecen parestesias en los dedos del mediano.",
+      "ca": "Apareixen parestèsies als dits del mitjà.",
+      "en": "Tingling appears in the median-innervated fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-flexion-fcs-tercer-dedo",
+    "nombre": {
+      "es": "Flexión resistida aislada del flexor superficial del 3.er dedo",
+      "ca": "Flexió resistida aïllada del flexor superficial del 3r dit",
+      "en": "Isolated resisted superficialis flexion of the middle finger"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Con los demás dedos sujetos en extensión, se resiste la flexión de la interfalángica proximal del dedo medio.",
+      "ca": "Amb els altres dits subjectes en extensió, es resisteix la flexió de la interfalàngica proximal del dit mitjà.",
+      "en": "With the other fingers held in extension, resist flexion of the middle finger PIP joint."
+    },
+    "positivo": {
+      "es": "Reproduce el dolor o las parestesias en el antebrazo proximal y los dedos.",
+      "ca": "Reprodueix el dolor o les parestèsies a l'avantbraç proximal i els dits.",
+      "en": "Reproduces pain or tingling in the proximal forearm and fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-phalen",
+    "nombre": {
+      "es": "Test de Phalen",
+      "ca": "Test de Phalen",
+      "en": "Phalen's test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Flexión máxima de ambas muñecas, dorso con dorso, durante 60 segundos.",
+      "ca": "Flexió màxima de tots dos canells, dors amb dors, durant 60 segons.",
+      "en": "Full flexion of both wrists, back to back, for 60 seconds."
+    },
+    "positivo": {
+      "es": "Parestesias en el territorio del mediano.",
+      "ca": "Parestèsies al territori del mitjà.",
+      "en": "Tingling in the median nerve territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-phalen-invertido",
+    "nombre": {
+      "es": "Test de Phalen invertido",
+      "ca": "Test de Phalen invertit",
+      "en": "Reverse Phalen's test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Extensión máxima de ambas muñecas, palma con palma, durante 60 segundos.",
+      "ca": "Extensió màxima de tots dos canells, palmell amb palmell, durant 60 segons.",
+      "en": "Full extension of both wrists, palm to palm, for 60 seconds."
+    },
+    "positivo": {
+      "es": "Parestesias en el territorio del mediano.",
+      "ca": "Parestèsies al territori del mitjà.",
+      "en": "Tingling in the median nerve territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-carpo",
+    "nombre": {
+      "es": "Tinel en el carpo",
+      "ca": "Tinel al carp",
+      "en": "Tinel at the wrist"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute sobre el mediano en el pliegue palmar de la muñeca.",
+      "ca": "Es percudeix sobre el mitjà al plec palmar del canell.",
+      "en": "Tap over the median nerve at the palmar wrist crease."
+    },
+    "positivo": {
+      "es": "Parestesias irradiadas a los dedos del mediano.",
+      "ca": "Parestèsies irradiades als dits del mitjà.",
+      "en": "Tingling radiating to the median-innervated fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-durkan",
+    "nombre": {
+      "es": "Test de Durkan (compresión carpiana)",
+      "ca": "Test de Durkan (compressió carpiana)",
+      "en": "Durkan's test (carpal compression)"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Presión con ambos pulgares sobre el túnel carpiano durante 30 segundos.",
+      "ca": "Pressió amb tots dos polzes sobre el túnel carpià durant 30 segons.",
+      "en": "Pressure with both thumbs over the carpal tunnel for 30 seconds."
+    },
+    "positivo": {
+      "es": "Parestesias en el territorio del mediano.",
+      "ca": "Parestèsies al territori del mitjà.",
+      "en": "Tingling in the median nerve territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-digital",
+    "nombre": {
+      "es": "Tinel sobre el nervio digital",
+      "ca": "Tinel sobre el nervi digital",
+      "en": "Tinel over the digital nerve"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute a lo largo del nervio digital palmar sospechoso.",
+      "ca": "Es percudeix al llarg del nervi digital palmar sospitós.",
+      "en": "Tap along the suspected palmar digital nerve."
+    },
+    "positivo": {
+      "es": "Parestesias en el borde del dedo correspondiente.",
+      "ca": "Parestèsies a la vora del dit corresponent.",
+      "en": "Tingling along the edge of the corresponding finger."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-arcada-struthers",
+    "nombre": {
+      "es": "Tinel en la cara medial del brazo distal",
+      "ca": "Tinel a la cara medial del braç distal",
+      "en": "Tinel over the distal medial arm"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute el cubital en la cara medial del brazo, unos 8 cm proximal al epicóndilo medial.",
+      "ca": "Es percudeix el cubital a la cara medial del braç, uns 8 cm proximal a l'epicòndil medial.",
+      "en": "Tap the ulnar nerve on the medial arm, about 8 cm above the medial epicondyle."
+    },
+    "positivo": {
+      "es": "Parestesias en el 4.º–5.º dedos.",
+      "ca": "Parestèsies al 4t–5è dits.",
+      "en": "Tingling in the ring and little fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-flexion-codo-mantenida",
+    "nombre": {
+      "es": "Flexión de codo mantenida",
+      "ca": "Flexió de colze mantinguda",
+      "en": "Sustained elbow flexion test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Flexión máxima del codo con la muñeca en extensión, mantenida durante 1 minuto.",
+      "ca": "Flexió màxima del colze amb el canell en extensió, mantinguda durant 1 minut.",
+      "en": "Full elbow flexion with the wrist extended, held for 1 minute."
+    },
+    "positivo": {
+      "es": "Parestesias en el territorio cubital.",
+      "ca": "Parestèsies al territori cubital.",
+      "en": "Tingling in the ulnar territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-retroepitroclear",
+    "nombre": {
+      "es": "Tinel retroepitroclear",
+      "ca": "Tinel retroepitroclear",
+      "en": "Tinel at the retroepicondylar groove"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute el cubital en el surco detrás del epicóndilo medial.",
+      "ca": "Es percudeix el cubital al solc darrere l'epicòndil medial.",
+      "en": "Tap the ulnar nerve in the groove behind the medial epicondyle."
+    },
+    "positivo": {
+      "es": "Parestesias irradiadas al 4.º–5.º dedos.",
+      "ca": "Parestèsies irradiades al 4t–5è dits.",
+      "en": "Tingling radiating to the ring and little fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-flexion-codo-presion",
+    "nombre": {
+      "es": "Flexión de codo con presión sobre el túnel cubital",
+      "ca": "Flexió de colze amb pressió sobre el túnel cubital",
+      "en": "Elbow flexion with pressure over the cubital tunnel"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Flexión máxima del codo y presión sobre el cubital, justo distal al epicóndilo medial, durante 60 segundos.",
+      "ca": "Flexió màxima del colze i pressió sobre el cubital, just distal a l'epicòndil medial, durant 60 segons.",
+      "en": "Full elbow flexion with pressure over the ulnar nerve just distal to the medial epicondyle for 60 seconds."
+    },
+    "positivo": {
+      "es": "Parestesias en el territorio cubital.",
+      "ca": "Parestèsies al territori cubital.",
+      "en": "Tingling in the ulnar territory."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-tunel-cubital",
+    "nombre": {
+      "es": "Tinel en el túnel cubital",
+      "ca": "Tinel al túnel cubital",
+      "en": "Tinel at the cubital tunnel"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute el cubital entre las dos cabezas del flexor cubital del carpo, justo distal al epicóndilo medial.",
+      "ca": "Es percudeix el cubital entre els dos caps del flexor cubital del carp, just distal a l'epicòndil medial.",
+      "en": "Tap the ulnar nerve between the two heads of flexor carpi ulnaris, just distal to the medial epicondyle."
+    },
+    "positivo": {
+      "es": "Parestesias irradiadas al 4.º–5.º dedos.",
+      "ca": "Parestèsies irradiades al 4t–5è dits.",
+      "en": "Tingling radiating to the ring and little fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-aponeurosis-flexor-pronadora",
+    "nombre": {
+      "es": "Tinel 4–5 cm distal al epicóndilo medial",
+      "ca": "Tinel 4–5 cm distal a l'epicòndil medial",
+      "en": "Tinel 4–5 cm distal to the medial epicondyle"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute el cubital en la cara medial del antebrazo, 4–5 cm distal al epicóndilo medial.",
+      "ca": "Es percudeix el cubital a la cara medial de l'avantbraç, 4–5 cm distal a l'epicòndil medial.",
+      "en": "Tap the ulnar nerve on the medial forearm, 4–5 cm distal to the medial epicondyle."
+    },
+    "positivo": {
+      "es": "Parestesias irradiadas al 4.º–5.º dedos.",
+      "ca": "Parestèsies irradiades al 4t–5è dits.",
+      "en": "Tingling radiating to the ring and little fingers."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tinel-guyon",
+    "nombre": {
+      "es": "Tinel en el canal de Guyon",
+      "ca": "Tinel al canal de Guyon",
+      "en": "Tinel at Guyon's canal"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute entre el pisiforme y el gancho del ganchoso.",
+      "ca": "Es percudeix entre el pisiforme i el ganxo del ganxut.",
+      "en": "Tap between the pisiform and the hook of the hamate."
+    },
+    "positivo": {
+      "es": "Parestesias en el 4.º–5.º dedos (cara palmar).",
+      "ca": "Parestèsies al 4t–5è dits (cara palmar).",
+      "en": "Tingling in the ring and little fingers (palmar side)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-allen",
+    "nombre": {
+      "es": "Test de Allen",
+      "ca": "Test d'Allen",
+      "en": "Allen test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se ocluyen las arterias radial y cubital en la muñeca, se pide abrir y cerrar la mano y se libera solo la cubital.",
+      "ca": "S'oclouen les artèries radial i cubital al canell, es demana obrir i tancar la mà i s'allibera només la cubital.",
+      "en": "Occlude the radial and ulnar arteries at the wrist, ask the person to open and close the hand, then release the ulnar artery only."
+    },
+    "positivo": {
+      "es": "La palma tarda en recuperar el color: flujo cubital insuficiente (trombosis o aneurisma de la arteria cubital).",
+      "ca": "El palmell triga a recuperar el color: flux cubital insuficient (trombosi o aneurisma de l'artèria cubital).",
+      "en": "The palm is slow to recolour: poor ulnar flow (ulnar artery thrombosis or aneurysm)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico). Es una prueba vascular."
+    }
+  },
+  {
+    "id": "t-supinacion-resistida",
+    "nombre": {
+      "es": "Supinación resistida con el codo extendido",
+      "ca": "Supinació resistida amb el colze estès",
+      "en": "Resisted supination with the elbow extended"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Con el codo extendido se resiste la supinación.",
+      "ca": "Amb el colze estès es resisteix la supinació.",
+      "en": "With the elbow extended, resist supination."
+    },
+    "positivo": {
+      "es": "Dolor en la cara lateral del antebrazo proximal, sobre el supinador.",
+      "ca": "Dolor a la cara lateral de l'avantbraç proximal, sobre el supinador.",
+      "en": "Pain over the lateral proximal forearm, over supinator."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-maudsley",
+    "nombre": {
+      "es": "Test de Maudsley (extensión resistida del 3.er dedo)",
+      "ca": "Test de Maudsley (extensió resistida del 3r dit)",
+      "en": "Maudsley's test (resisted middle finger extension)"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Con el codo extendido, se resiste la extensión del dedo medio.",
+      "ca": "Amb el colze estès, es resisteix l'extensió del dit mitjà.",
+      "en": "With the elbow extended, resist extension of the middle finger."
+    },
+    "positivo": {
+      "es": "Dolor en la cara lateral del codo o del antebrazo proximal.",
+      "ca": "Dolor a la cara lateral del colze o de l'avantbraç proximal.",
+      "en": "Pain over the lateral elbow or proximal forearm."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-palpacion-supinador",
+    "nombre": {
+      "es": "Palpación sobre el supinador",
+      "ca": "Palpació sobre el supinador",
+      "en": "Palpation over supinator"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se palpa 4–5 cm distal al epicóndilo lateral, sobre el supinador, y se compara con la palpación del epicóndilo.",
+      "ca": "Es palpa 4–5 cm distal a l'epicòndil lateral, sobre el supinador, i es compara amb la palpació de l'epicòndil.",
+      "en": "Palpate 4–5 cm distal to the lateral epicondyle, over supinator, and compare with palpation of the epicondyle."
+    },
+    "positivo": {
+      "es": "El punto más doloroso está sobre el supinador y no sobre el epicóndilo.",
+      "ca": "El punt més dolorós és sobre el supinador i no sobre l'epicòndil.",
+      "en": "The most tender point is over supinator rather than the epicondyle."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-tenodesis",
+    "nombre": {
+      "es": "Efecto tenodesis",
+      "ca": "Efecte tenodesi",
+      "en": "Tenodesis effect"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se flexiona y extiende pasivamente la muñeca y se observan los dedos.",
+      "ca": "Es flexiona i s'estén passivament el canell i s'observen els dits.",
+      "en": "Passively flex and extend the wrist and watch the fingers."
+    },
+    "positivo": {
+      "es": "Los dedos se extienden al flexionar la muñeca: los tendones están íntegros (orienta a lesión nerviosa y no a rotura tendinosa).",
+      "ca": "Els dits s'estenen en flexionar el canell: els tendons són íntegres (orienta a lesió nerviosa i no a ruptura tendinosa).",
+      "en": "The fingers extend as the wrist flexes: the tendons are intact (points to a nerve lesion rather than tendon rupture)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico). Aquí «positivo» significa tendones íntegros."
+    }
+  },
+  {
+    "id": "t-tinel-radial-superficial",
+    "nombre": {
+      "es": "Tinel sobre la rama superficial del radial",
+      "ca": "Tinel sobre la branca superficial del radial",
+      "en": "Tinel over the superficial radial nerve"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se percute la rama superficial del radial unos 9 cm proximal a la estiloides radial, entre braquiorradial y extensor radial largo del carpo.",
+      "ca": "Es percudeix la branca superficial del radial uns 9 cm proximal a l'estiloide radial, entre el braquioradial i l'extensor radial llarg del carp.",
+      "en": "Tap the superficial radial nerve about 9 cm proximal to the radial styloid, between brachioradialis and extensor carpi radialis longus."
+    },
+    "positivo": {
+      "es": "Parestesias en el dorso radial de la mano y del pulgar.",
+      "ca": "Parestèsies al dors radial de la mà i del polze.",
+      "en": "Tingling over the radial dorsum of the hand and thumb."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-pronacion-desviacion-cubital",
+    "nombre": {
+      "es": "Pronación forzada con desviación cubital",
+      "ca": "Pronació forçada amb desviació cubital",
+      "en": "Forced pronation with ulnar deviation"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Se mantiene el antebrazo en pronación máxima con la muñeca en flexión y desviación cubital durante 30–60 segundos.",
+      "ca": "Es manté l'avantbraç en pronació màxima amb el canell en flexió i desviació cubital durant 30–60 segons.",
+      "en": "Hold the forearm in full pronation with the wrist flexed and ulnarly deviated for 30–60 seconds."
+    },
+    "positivo": {
+      "es": "Parestesias en el dorso radial de la mano.",
+      "ca": "Parestèsies al dors radial de la mà.",
+      "en": "Tingling over the radial dorsum of the hand."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-finkelstein",
+    "nombre": {
+      "es": "Test de Finkelstein",
+      "ca": "Test de Finkelstein",
+      "en": "Finkelstein test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Pulgar dentro del puño y desviación cubital de la muñeca.",
+      "ca": "Polze dins del puny i desviació cubital del canell.",
+      "en": "Thumb inside the fist and ulnar deviation of the wrist."
+    },
+    "positivo": {
+      "es": "Dolor sobre la estiloides radial.",
+      "ca": "Dolor sobre l'estiloide radial.",
+      "en": "Pain over the radial styloid."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  }
+]

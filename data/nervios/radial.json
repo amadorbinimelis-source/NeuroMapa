@@ -1,0 +1,82 @@
+{
+  "id": "n-radial",
+  "nombre": {
+    "es": "Nervio radial",
+    "ca": "Nervi radial",
+    "en": "Radial nerve"
+  },
+  "origen": [
+    "pl-cordon-posterior"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6",
+    "r-c7",
+    "r-c8",
+    "r-t1"
+  ],
+  "segmentos": [
+    {
+      "id": "s-radial",
+      "padre": null,
+      "nombre": {
+        "es": "N. radial",
+        "ca": "N. radial",
+        "en": "Radial nerve"
+      },
+      "tipo": "mixto",
+      "desde": 0,
+      "hasta": 440
+    },
+    {
+      "id": "s-radial-superficial",
+      "padre": "s-radial",
+      "origenPos": 440,
+      "nombre": {
+        "es": "Rama superficial",
+        "ca": "Branca superficial",
+        "en": "Superficial branch"
+      },
+      "tipo": "sensitivo",
+      "desde": 440,
+      "hasta": 805
+    },
+    {
+      "id": "s-interoseo-posterior",
+      "padre": "s-radial",
+      "origenPos": 440,
+      "nombre": {
+        "es": "N. interóseo posterior",
+        "ca": "N. interossi posterior",
+        "en": "Posterior interosseous nerve"
+      },
+      "tipo": "motor",
+      "desde": 440,
+      "hasta": 795
+    }
+  ],
+  "descripcion": {
+    "es": "Inerva todos los extensores. Rodea el húmero por el surco espiral, perfora el septo intermuscular lateral y en el codo se divide en rama superficial (sensitiva) y profunda (n. interóseo posterior), que atraviesa el supinador. Da los nervios cutáneos posterior del brazo, posterior del antebrazo y lateral inferior del brazo; la rama superficial inerva el dorso radial de la mano (tabaquera anatómica), el dorso del pulgar y las falanges proximales de índice, medio y mitad del anular.",
+    "ca": "Innerva tots els extensors. Envolta l'húmer pel solc espiral, perfora el septe intermuscular lateral i al colze es divideix en branca superficial (sensitiva) i profunda (n. interossi posterior), que travessa el supinador. Dona els nervis cutanis posterior del braç, posterior de l'avantbraç i lateral inferior del braç; la branca superficial innerva el dors radial de la mà (tabaquera anatòmica), el dors del polze i les falanges proximals de l'índex, el mitjà i la meitat de l'anular.",
+    "en": "It supplies all the extensors. It winds around the humerus in the spiral groove, pierces the lateral intermuscular septum and at the elbow divides into a superficial (sensory) branch and a deep branch (posterior interosseous nerve), which passes through supinator. It gives off the posterior cutaneous nerve of the arm, the posterior cutaneous nerve of the forearm and the inferior lateral cutaneous nerve of the arm; the superficial branch supplies the radial dorsum of the hand (anatomical snuffbox), the dorsum of the thumb and the proximal phalanges of the index, middle and half of the ring finger."
+  },
+  "signoClave": {
+    "es": "Mano caída (lesión proximal) · dedos caídos sin mano caída (interóseo posterior).",
+    "ca": "Mà caiguda (lesió proximal) · dits caiguts sense mà caiguda (interossi posterior).",
+    "en": "Wrist drop (proximal lesion) · finger drop without wrist drop (posterior interosseous)."
+  },
+  "variantes": {
+    "es": "La rama al extensor radial corto del carpo puede nacer de la rama superficial; las ramas al tríceps y los nervios cutáneos posteriores varían en su punto de origen respecto al surco espiral.",
+    "ca": "La branca a l'extensor radial curt del carp pot néixer de la branca superficial; les branques al tríceps i els nervis cutanis posteriors varien en el seu punt d'origen respecte al solc espiral.",
+    "en": "The branch to extensor carpi radialis brevis may arise from the superficial branch; the branches to triceps and the posterior cutaneous nerves vary in their origin relative to the spiral groove."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7",
+      "f-stewart-4"
+    ],
+    "revision": "borrador",
+    "nota": "⚠ revisar: la contribución de T1 al radial es inconstante (muchas fuentes dan C5–C8)."
+  }
+}

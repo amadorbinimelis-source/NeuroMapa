@@ -1,0 +1,92 @@
+[
+  {
+    "id": "d-c5",
+    "raiz": "r-c5",
+    "zonas": [
+      "z-a-dermatoma-c5",
+      "z-p-dermatoma-c5"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: mapa de dermatomas simplificado del prototipo (mismo dibujo en anterior y posterior). Los mapas publicados no coinciden entre sí; falta decidir cuál se toma como referencia."
+    }
+  },
+  {
+    "id": "d-c6",
+    "raiz": "r-c6",
+    "zonas": [
+      "z-a-dermatoma-c6",
+      "z-p-dermatoma-c6"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: mapa de dermatomas simplificado del prototipo (mismo dibujo en anterior y posterior). Los mapas publicados no coinciden entre sí; falta decidir cuál se toma como referencia."
+    }
+  },
+  {
+    "id": "d-c7",
+    "raiz": "r-c7",
+    "zonas": [
+      "z-a-dermatoma-c7",
+      "z-p-dermatoma-c7"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: mapa de dermatomas simplificado del prototipo (mismo dibujo en anterior y posterior). Los mapas publicados no coinciden entre sí; falta decidir cuál se toma como referencia."
+    }
+  },
+  {
+    "id": "d-c8",
+    "raiz": "r-c8",
+    "zonas": [
+      "z-a-dermatoma-c8",
+      "z-p-dermatoma-c8"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: mapa de dermatomas simplificado del prototipo (mismo dibujo en anterior y posterior). Los mapas publicados no coinciden entre sí; falta decidir cuál se toma como referencia."
+    }
+  },
+  {
+    "id": "d-t1",
+    "raiz": "r-t1",
+    "zonas": [
+      "z-a-dermatoma-t1",
+      "z-p-dermatoma-t1"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: mapa de dermatomas simplificado del prototipo (mismo dibujo en anterior y posterior). Los mapas publicados no coinciden entre sí; falta decidir cuál se toma como referencia."
+    }
+  },
+  {
+    "id": "d-t2",
+    "raiz": "r-t2",
+    "zonas": [
+      "z-a-dermatoma-t2",
+      "z-p-dermatoma-t2"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: mapa de dermatomas simplificado del prototipo (mismo dibujo en anterior y posterior). Los mapas publicados no coinciden entre sí; falta decidir cuál se toma como referencia."
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "pl-tronco-superior",
+    "tipo": "tronco",
+    "nombre": {
+      "es": "Tronco superior",
+      "ca": "Tronc superior",
+      "en": "Upper trunk"
+    },
+    "de": [
+      "r-c5",
+      "r-c6"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-tronco-medio",
+    "tipo": "tronco",
+    "nombre": {
+      "es": "Tronco medio",
+      "ca": "Tronc mitjà",
+      "en": "Middle trunk"
+    },
+    "de": [
+      "r-c7"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-tronco-inferior",
+    "tipo": "tronco",
+    "nombre": {
+      "es": "Tronco inferior",
+      "ca": "Tronc inferior",
+      "en": "Lower trunk"
+    },
+    "de": [
+      "r-c8",
+      "r-t1"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-division-anterior-superior",
+    "tipo": "division",
+    "nombre": {
+      "es": "División anterior del tronco superior",
+      "ca": "Divisió anterior del tronc superior",
+      "en": "Anterior division of the upper trunk"
+    },
+    "de": [
+      "pl-tronco-superior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-division-posterior-superior",
+    "tipo": "division",
+    "nombre": {
+      "es": "División posterior del tronco superior",
+      "ca": "Divisió posterior del tronc superior",
+      "en": "Posterior division of the upper trunk"
+    },
+    "de": [
+      "pl-tronco-superior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-division-anterior-medio",
+    "tipo": "division",
+    "nombre": {
+      "es": "División anterior del tronco medio",
+      "ca": "Divisió anterior del tronc mitjà",
+      "en": "Anterior division of the middle trunk"
+    },
+    "de": [
+      "pl-tronco-medio"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-division-posterior-medio",
+    "tipo": "division",
+    "nombre": {
+      "es": "División posterior del tronco medio",
+      "ca": "Divisió posterior del tronc mitjà",
+      "en": "Posterior division of the middle trunk"
+    },
+    "de": [
+      "pl-tronco-medio"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-division-anterior-inferior",
+    "tipo": "division",
+    "nombre": {
+      "es": "División anterior del tronco inferior",
+      "ca": "Divisió anterior del tronc inferior",
+      "en": "Anterior division of the lower trunk"
+    },
+    "de": [
+      "pl-tronco-inferior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-division-posterior-inferior",
+    "tipo": "division",
+    "nombre": {
+      "es": "División posterior del tronco inferior",
+      "ca": "Divisió posterior del tronc inferior",
+      "en": "Posterior division of the lower trunk"
+    },
+    "de": [
+      "pl-tronco-inferior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-cordon-lateral",
+    "tipo": "cordon",
+    "nombre": {
+      "es": "Cordón lateral",
+      "ca": "Fascicle lateral",
+      "en": "Lateral cord"
+    },
+    "de": [
+      "pl-division-anterior-superior",
+      "pl-division-anterior-medio"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-cordon-medial",
+    "tipo": "cordon",
+    "nombre": {
+      "es": "Cordón medial",
+      "ca": "Fascicle medial",
+      "en": "Medial cord"
+    },
+    "de": [
+      "pl-division-anterior-inferior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "pl-cordon-posterior",
+    "tipo": "cordon",
+    "nombre": {
+      "es": "Cordón posterior",
+      "ca": "Fascicle posterior",
+      "en": "Posterior cord"
+    },
+    "de": [
+      "pl-division-posterior-superior",
+      "pl-division-posterior-medio",
+      "pl-division-posterior-inferior"
+    ],
+    "meta": {
+      "fuentes": [
+        "f-grays-42",
+        "f-netter-7"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "id": "n-intercostobraquial",
+  "nombre": {
+    "es": "Nervio intercostobraquial",
+    "ca": "Nervi intercostobraquial",
+    "en": "Intercostobrachial nerve"
+  },
+  "origen": [
+    "r-t2"
+  ],
+  "raices": [
+    "r-t2"
+  ],
+  "segmentos": [
+    {
+      "id": "s-intercostobraquial",
+      "padre": null,
+      "nombre": {
+        "es": "N. intercostobraquial",
+        "ca": "N. intercostobraquial",
+        "en": "Intercostobrachial nerve"
+      },
+      "tipo": "sensitivo",
+      "desde": 0,
+      "hasta": 300
+    }
+  ],
+  "descripcion": {
+    "es": "Rama cutánea lateral del segundo nervio intercostal (T2). No sale del plexo braquial. Inerva la axila y la parte proximal de la cara medial del brazo.",
+    "ca": "Branca cutània lateral del segon nervi intercostal (T2). No surt del plexe braquial. Innerva l'aixella i la part proximal de la cara medial del braç.",
+    "en": "Lateral cutaneous branch of the second intercostal nerve (T2). It does not arise from the brachial plexus. It supplies the axilla and the proximal medial arm."
+  },
+  "signoClave": {
+    "es": "Hipoestesia axilar y medial proximal del brazo (T2).",
+    "ca": "Hipoestèsia axil·lar i medial proximal del braç (T2).",
+    "en": "Numbness of the axilla and proximal medial arm (T2)."
+  },
+  "variantes": {
+    "es": "Puede haber más de un intercostobraquial (contribución de T3).",
+    "ca": "Hi pot haver més d'un intercostobraquial (contribució de T3).",
+    "en": "There may be more than one intercostobrachial nerve (T3 contribution)."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42"
+    ],
+    "revision": "borrador",
+    "nota": "⚠ revisar: el prototipo agrupaba este nervio con el cutáneo medial del brazo en un solo territorio; aquí comparten las mismas zonas. La pos (0–300) es esquemática."
+  }
+}

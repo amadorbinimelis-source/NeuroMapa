@@ -36,3 +36,16 @@
 - **Archivos:** un nervio por archivo en `nervios/`; `condiciones/` y `casos/` contienen listas. Cualquier otro JSON en `data/` es un error.
 - **Esquemas estrictos:** un campo que no está en el modelo es un error (evita datos «colados», como cifras dentro de un test).
 - **Fuentes iniciales:** `f-stewart-4`, `f-brazis-8`, `f-kendall-5`, `f-netter-7`, `f-grays-42`, `f-cleland-3`. Los artículos se añaden con su DOI cuando se usen.
+
+## 2026-12-04 · Fase 1 · P1.2 Migración de datos del prototipo
+- **Escala pos:** se reutilizan las posiciones del prototipo (0–975) como `pos`; `nivel` sale de sus bandas (axila <130, brazo <390, codo <480, antebrazo <760, muñeca <830, mano).
+- **Axilar:** sin nivel «hombro»; `axila` hasta el espacio cuadrilátero y `brazo` para las ramas del deltoides (⚠ pendiente).
+- **Cubital:** el tronco termina en Guyon (pos 815) y se divide en rama superficial y profunda, que salen como hermanas.
+- **Raíces y plexo mínimos adelantados** (C5–T2; troncos, divisiones y cordones) porque los datos los referencian. Se completan en la Fase 2.
+- **Territorios del cordón medial y T2:** tres nervios sensitivos propios (`n-cutaneo-medial-antebrazo`, `n-cutaneo-medial-brazo`, `n-intercostobraquial`).
+- **Pruebas de imagen** (RM, Rx): van como frase en `clinica`, no como test.
+- **Sin campo en el modelo:** la descripción de cada territorio y la rama articular del axilar pasan a la `descripcion` del nervio. Las etiquetas cortas y las coordenadas de dibujo no se migran; se rehacen con el Atlas.
+- **Peso de raíz** asignado según Kendall; las discrepancias se anotan en `meta.nota`.
+- **Nombres de músculos** según 05 (p. ej., «flexor común profundo de los dedos»). Abreviaturas en castellano, salvo FCU, ECRL, ECRB y ECU.
+- **Sin cifras:** todas las Se, Sp, LR y `prevalenciaRelativa` en `null` hasta tener fuente con referencia concreta.
+- **Contenido clínico del prototipo:** se basa en los apuntes de los profesores de Amador y se mantiene tal cual; los ⚠ solo señalan discrepancias con los libros de referencia.
