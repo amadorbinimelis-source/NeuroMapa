@@ -75,3 +75,22 @@
 - **Marca de revisión:** etiqueta «Borrador» / «Revisado» en la cabecera del panel y punto naranja en cada chip cuyo dato no está `validado`. Las `meta.nota` no se muestran en la app (solo están en castellano).
 - **Diferencias con el prototipo:** sin párrafo de «área» en los territorios (P1.2); el axilar muestra las bandas Axila / Brazo; láminas y miniaturas, en P1.5.
 - **Estado:** Zustand (nervio activo y capa del mapa se guardan en el dispositivo).
+
+## 2026-12-04 · Fase 1 · P1.5 Láminas
+- **Un archivo por lámina:** `src/laminas/<ID>.tsx` (el nombre es el ID). Exporta `ID`, opcionalmente `ALTO` y el dibujo. Piezas de dibujo comunes en `piezas.tsx`; fondos que comparten varias láminas en `bases.tsx` (hombro luxado, espacio cuadrilátero, codo anterior y posterior, canal de Guyon, túnel radial).
+- **Sin anatomía nueva:** coordenadas del prototipo. Solo se han movido rótulos para que quepan. El túnel radial usa un lienzo más alto (360 × 340) con la leyenda 1–5 debajo del dibujo.
+- **Textos:** `laminas.<ID>.vista` (vista y lado), `laminas.<ID>.pie` (opcional) y `laminas.<ID>.r.*`; los rótulos compartidos, en `laminas.comun.*`. Un rótulo puede tener varias líneas («\n» en la traducción). Los números 1–5 y los romanos de las zonas de Guyon no se traducen.
+- **Abreviaturas** definidas en el pie de la lámina (p. ej., «FCU: flexor cubital del carpo»). Castellano: FCS, FCP, FLP; catalán: FSD, FPD, FLP (⚠ revisar con el TERMCAT); inglés: FDS, FDP, FPL. Se mantienen FCU, ECRL y ECRB.
+- **Tamaño de rótulo:** 14 unidades de lámina, ≈ 13 px en un móvil de 390 px (prototipo: 10,5).
+- **Sin cortes ni solapes:** comprobado en el navegador en es, ca y en. No está en `npm test` porque necesita un navegador.
+- **Cifras:** se quita «~1 %» (prevalencia sin fuente, regla 4) del pie de la lámina de Struthers y de la etiología de `i-ligamento-struthers` en es, ca y en. Las distancias anatómicas (5–7 cm, ~8 cm, ≈ 5 cm, ≈ 9 cm) se mantienen como en la etiología.
+- **En el Atlas:** lámina arriba del panel de la interfase seleccionada y miniatura sin rótulos en cada fila de la lista. Al tocar la lámina se abre a pantalla completa: pellizco (hasta 5×) o doble toque (2,5×) para acercar. Se cierra con ✕ abajo a la derecha, deslizando hacia abajo, con «atrás» o con Escape.
+- **Test:** falla si una condición apunta a una lámina que no existe, si una lámina no la usa ninguna condición, si el archivo no se llama como su ID, si falta un texto de lámina en es, ca o en, o si sobra alguno.
+- **Página de revisión:** `npm run muestra` genera `muestras/laminas.html` con las 32 láminas en los tres idiomas (no se sube al repositorio).
+- **Correcciones anatómicas respecto al prototipo** (revisadas por Claude y aceptadas por Amador):
+  - *Luxación anterior* (`lam-musculocutaneo-axila`, `lam-axilar-luxacion-anterior`): se dibuja como subcoracoidea, con la cabeza anterior, inferior y medial, bajo una coracoides más corta, sobre el cuello de la escápula. Antes quedaba lateral a su posición normal. El n. axilar pasa bajo la cabeza y por detrás del cuello quirúrgico (discontinuo).
+  - *`lam-radial-axila`* y *`lam-holstein-lewis`*: en espejo, para que correspondan a un miembro derecho (axila: pared torácica medial a la derecha; vista lateral del brazo: anterior a la derecha).
+  - *`lam-mediano-brazo`*: pasa a «corte longitudinal, medial arriba»; la a. braquial y el n. mediano quedan entre la piel y el húmero, donde los aplasta la presión.
+  - *`lam-axilar-rama-anterior-transdeltoidea`*: la rama anterior, en línea discontinua por ir por la cara profunda del deltoides.
+  - *`lam-mediano-digital`*: la arteria digital, dorsal al nervio, se dibuja por debajo y algo más periférica. La vista pasa a «dedo de la mano derecha, radial a la izquierda».
+  - *`lam-interoseo-anterior`*: el músculo de Gantzer, por detrás del n. mediano (coinciden todos los estudios). Con el NIA la relación es discutida: Dellon y Mackinnon lo describen anterior al NIA y Caetano et al. (2015, doi:10.1590/1413-78522015230200955), posterior. Se dibuja el NIA por debajo del músculo y se avisa en el pie.

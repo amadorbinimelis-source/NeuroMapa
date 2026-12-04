@@ -122,5 +122,311 @@
       "revisado": "Reviewed",
       "aviso": "Data pending validation"
     }
+  },
+  "lamina": {
+    "ampliar": "Enlarge illustration",
+    "cerrar": "Close",
+    "encuadrar": "Reset zoom",
+    "pista": "Pinch or double-tap to zoom · swipe down to close"
+  },
+  "laminas": {
+    "comun": {
+      "apofisisCoracoides": "Coracoid process",
+      "cabezaLuxada": "Dislocated\nhumeral head",
+      "glenoideVacia": "Empty glenoid",
+      "redondoMenor": "Teres minor",
+      "redondoMayor": "Teres major",
+      "cabezaLargaTriceps": "Long head\nof triceps",
+      "humero": "Humerus",
+      "pisiforme": "Pisiform",
+      "ganchoGanchoso": "Hook of\nhamate",
+      "ligCarpianoVolar": "Volar carpal lig. (roof)",
+      "ramaSuperficial": "Superficial branch",
+      "ramaProfunda": "Deep branch",
+      "arteriaCubital": "Ulnar a.",
+      "nRadial": "Radial n.",
+      "rSuperficial": "Superficial br.",
+      "supinador": "Supinator",
+      "nInteroseoPosterior": "Posterior\ninterosseous n.",
+      "punto1": "Fibrous bands",
+      "punto2": "Leash of Henry",
+      "punto3": "ECRB edge",
+      "punto4": "Arcade of Frohse",
+      "punto5": "Distal supinator edge"
+    },
+    "lam-musculocutaneo-axila": {
+      "vista": "Anterior view · right shoulder",
+      "pie": "Subcoracoid dislocation: the dislocated head stretches the nerve",
+      "r": {
+        "nMusculocutaneo": "Musculocutaneous n."
+      }
+    },
+    "lam-musculocutaneo-coracobraquial": {
+      "vista": "Anterior view · right proximal arm",
+      "r": {
+        "apofisisCoracoides": "Coracoid process",
+        "coracobraquial": "Coracobrachialis",
+        "nMusculocutaneo": "Musculocutaneous n.",
+        "ramaCoracobraquial": "Branch to coracobrachialis\n(proximal)",
+        "humero": "Humerus"
+      }
+    },
+    "lam-cutaneo-lateral-antebrazo-codo": {
+      "vista": "Anterior view · right elbow",
+      "r": {
+        "tendonBiceps": "Biceps tendon",
+        "fascia": "Brachial fascia",
+        "nCutaneoLateral": "Lat. antebrachial\ncutaneous n.",
+        "venaCefalica": "Cephalic v. (venepuncture)"
+      }
+    },
+    "lam-axilar-luxacion-anterior": {
+      "vista": "Anterior view · right shoulder",
+      "pie": "Subcoracoid dislocation: the axillary n. is stretched under the dislocated head",
+      "r": {
+        "nAxilar": "Axillary n."
+      }
+    },
+    "lam-espacio-cuadrilatero": {
+      "vista": "Posterior view · right shoulder",
+      "r": {
+        "nAxilarArteria": "Axillary n. + posterior\ncircumflex humeral a.",
+        "espacio": "Quadrangular space"
+      }
+    },
+    "lam-axilar-fractura-cuello-quirurgico": {
+      "vista": "Anterolateral view · right proximal humerus",
+      "r": {
+        "fractura": "Fracture",
+        "nAxilar": "Axillary n.\n(behind the neck)",
+        "deltoides": "Deltoid"
+      }
+    },
+    "lam-axilar-rama-posterior": {
+      "vista": "Posterior view · right shoulder",
+      "pie": "Compression of the posterior branch",
+      "r": {
+        "ramaRedondoMenor": "Branch to\nteres minor"
+      }
+    },
+    "lam-axilar-rama-anterior-transdeltoidea": {
+      "vista": "Lateral view · right shoulder",
+      "r": {
+        "distancia": "5–7 cm",
+        "acromion": "Acromion",
+        "deltoides": "Deltoid",
+        "ramaAnterior": "Anterior branch\nof axillary n.",
+        "separacion": "Deltoid\nsplit"
+      }
+    },
+    "lam-mediano-brazo": {
+      "vista": "Longitudinal section · right arm",
+      "pie": "Medial side up: pressure squeezes the bundle against the humerus",
+      "r": {
+        "presion": "External pressure",
+        "arteriaBraquial": "Brachial a.",
+        "nMediano": "Median n.",
+        "humero": "Humerus"
+      }
+    },
+    "lam-ligamento-struthers": {
+      "vista": "Anterior view · right distal humerus",
+      "pie": "Uncommon anatomical variant",
+      "r": {
+        "proceso": "Supracondylar\nprocess",
+        "ligamento": "Ligament of\nStruthers",
+        "epicondiloMedial": "Medial epicondyle",
+        "nMedianoArteria": "Median n. + brachial a."
+      }
+    },
+    "lam-lacertus-fibrosus": {
+      "vista": "Anterior view · right cubital fossa",
+      "r": {
+        "tendonBiceps": "Biceps\ntendon",
+        "lacertus": "Lacertus\nfibrosus",
+        "nMediano": "Median n.",
+        "arteriaBraquial": "Brachial a.",
+        "pronador": "Pronator\nteres"
+      }
+    },
+    "lam-sindrome-pronador": {
+      "vista": "Anterior view · right proximal forearm",
+      "r": {
+        "cabezaHumeral": "Humeral head\n(superficial)",
+        "cabezaCubital": "Ulnar head\n(deep)",
+        "nMediano": "Median n.",
+        "nInteroseoAnterior": "Anterior\ninterosseous n.",
+        "epicondiloMedial": "Medial\nepicondyle"
+      }
+    },
+    "lam-arcada-fcs": {
+      "vista": "Anterior view · right proximal forearm",
+      "r": {
+        "arcada": "Fibrous arch\nof FDS",
+        "fcs": "Flexor digitorum\nsuperficialis\n(FDS)",
+        "nMediano": "Median n."
+      }
+    },
+    "lam-interoseo-anterior": {
+      "vista": "Deep anterior view · right forearm",
+      "pie": "FPL: flexor pollicis longus · FDP: flexor digitorum profundus. Gantzer's muscle lies behind the median n.; its relation to the AIN varies between studies",
+      "r": {
+        "flp": "FPL",
+        "fcp": "FDP",
+        "gantzer": "Gantzer's\nmuscle",
+        "nInteroseoAnterior": "Anterior\ninterosseous n.",
+        "nMediano": "Median n."
+      }
+    },
+    "lam-tunel-carpiano": {
+      "vista": "Cross-section · right carpal tunnel",
+      "pie": "Palmar side up",
+      "r": {
+        "ligamento": "Transverse\ncarpal lig.",
+        "ramaPalmar": "Palmar cutaneous br.",
+        "nMediano": "Median n.",
+        "tendones": "9 flexor tendons",
+        "guyon": "Guyon's canal",
+        "radial": "Radial",
+        "cubital": "Ulnar"
+      }
+    },
+    "lam-mediano-rama-recurrente": {
+      "vista": "Palmar view · right hand",
+      "pie": "Dashed line: transligamentous variant",
+      "r": {
+        "retinaculo": "Flexor\nretinaculum",
+        "ramaRecurrente": "Recurrent\nbranch",
+        "tenar": "Thenar eminence",
+        "digitales": "Digital nn."
+      }
+    },
+    "lam-mediano-digital": {
+      "vista": "Palmar view · finger of the right hand",
+      "pie": "Radial on the left. The artery lies dorsal to the nerve",
+      "r": {
+        "presion": "Pressure",
+        "nDigital": "Proper palmar\ndigital n.",
+        "arteriaDigital": "Digital a."
+      }
+    },
+    "lam-arcada-struthers-cubital": {
+      "vista": "Medial view · right distal arm",
+      "r": {
+        "braquial": "Brachialis",
+        "triceps": "Triceps",
+        "septo": "Intermuscular\nseptum",
+        "arcada": "Arcade of Struthers\n(~8 cm proximal)",
+        "epicondiloMedial": "Medial epicondyle",
+        "nCubital": "Ulnar n."
+      }
+    },
+    "lam-surco-retroepitroclear": {
+      "vista": "Posterior view · right elbow",
+      "pie": "Medial on the left",
+      "r": {
+        "epicondiloMedial": "Medial epicondyle",
+        "olecranon": "Olecranon",
+        "surco": "Retroepicondylar\ngroove",
+        "nCubital": "Ulnar n.",
+        "apoyo": "Leaning\non the elbow"
+      }
+    },
+    "lam-tunel-cubital": {
+      "vista": "Posterior view · right elbow",
+      "pie": "Medial on the left. FCU: flexor carpi ulnaris",
+      "r": {
+        "osborne": "Osborne's\nligament",
+        "fcuHumeral": "FCU, humeral\nhead",
+        "fcuCubital": "FCU, ulnar\nhead",
+        "epicondiloMedial": "Medial epicondyle",
+        "olecranon": "Olecranon",
+        "nCubital": "Ulnar n."
+      }
+    },
+    "lam-aponeurosis-flexor-pronadora": {
+      "vista": "Medial view · right proximal forearm",
+      "pie": "Proximal on the left. FCU: flexor carpi ulnaris · FDP: flexor digitorum profundus",
+      "r": {
+        "distancia": "≈ 5 cm",
+        "aponeurosis": "Deep flexor-pronator\naponeurosis",
+        "fcu": "FCU",
+        "fcp": "FDP",
+        "epicondiloMedial": "Medial\nepicondyle",
+        "nCubital": "Ulnar n."
+      }
+    },
+    "lam-guyon-zona-1": {
+      "vista": "Palmar view · right wrist",
+      "pie": "Zone I: before the bifurcation"
+    },
+    "lam-guyon-zona-2": {
+      "vista": "Palmar view · right wrist",
+      "pie": "Zone II: deep (motor) branch"
+    },
+    "lam-guyon-zona-3": {
+      "vista": "Palmar view · right wrist",
+      "pie": "Zone III: superficial (sensory) branch"
+    },
+    "lam-cubital-gancho-ganchoso": {
+      "vista": "Palmar view · right wrist",
+      "pie": "Deep branch, distal to the hypothenar branches",
+      "r": {
+        "ramasHipotenares": "Hypothenar branches\n(spared)"
+      }
+    },
+    "lam-radial-axila": {
+      "vista": "Anterior view · right axilla",
+      "r": {
+        "pared": "Chest wall",
+        "muleta": "Crutch",
+        "nRadial": "Radial n.\n(posterior cord)",
+        "humero": "Humerus"
+      }
+    },
+    "lam-radial-surco-espiral": {
+      "vista": "Posterior view · right arm",
+      "r": {
+        "surco": "Spiral groove",
+        "nRadialArteria": "Radial n. + profunda brachii a.",
+        "fractura": "Shaft\nfracture",
+        "silla": "Chair\nback",
+        "triceps": "Triceps\n(lateral head)"
+      }
+    },
+    "lam-holstein-lewis": {
+      "vista": "Lateral view · right distal humerus",
+      "pie": "Anterior on the right",
+      "r": {
+        "septo": "Lateral intermuscular\nseptum",
+        "fractura": "Spiral\nfracture",
+        "nRadial": "Radial n. tethered\nto the septum",
+        "braquiorradial": "Brachioradialis"
+      }
+    },
+    "lam-tunel-radial": {
+      "vista": "Anterolateral view · right elbow",
+      "pie": "Five sites of dynamic compression. ECRB: extensor carpi radialis brevis"
+    },
+    "lam-arcada-frohse": {
+      "vista": "Anterolateral view · right elbow",
+      "pie": "ECRB: extensor carpi radialis brevis"
+    },
+    "lam-supinador-borde-distal": {
+      "vista": "Anterolateral view · right elbow",
+      "pie": "ECRB: extensor carpi radialis brevis"
+    },
+    "lam-wartenberg": {
+      "vista": "Dorsoradial view · right distal forearm",
+      "pie": "Proximal on the left. ECRL: extensor carpi radialis longus",
+      "r": {
+        "braquiorradial": "Brachioradialis",
+        "ecrl": "ECRL",
+        "ramaSuperficial": "Superficial branch\nof radial n.",
+        "estiloides": "Radial styloid",
+        "reloj": "Watch / bracelet",
+        "distancia": "≈ 9 cm"
+      }
+    }
   }
 }

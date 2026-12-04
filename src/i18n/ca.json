@@ -122,5 +122,311 @@
       "revisado": "Revisat",
       "aviso": "Dada pendent de validació"
     }
+  },
+  "lamina": {
+    "ampliar": "Ampliar la làmina",
+    "cerrar": "Tancar",
+    "encuadrar": "Tornar a enquadrar",
+    "pista": "Pessiga o toca dues vegades per ampliar · llisca cap avall per tancar"
+  },
+  "laminas": {
+    "comun": {
+      "apofisisCoracoides": "Apòfisi coracoide",
+      "cabezaLuxada": "Cap humeral\nluxat",
+      "glenoideVacia": "Glenoide buida",
+      "redondoMenor": "Rodó menor",
+      "redondoMayor": "Rodó major",
+      "cabezaLargaTriceps": "Cap llarg\ndel tríceps",
+      "humero": "Húmer",
+      "pisiforme": "Pisiforme",
+      "ganchoGanchoso": "Ganxo de\nl'os ganxut",
+      "ligCarpianoVolar": "Lig. carpià volar (sostre)",
+      "ramaSuperficial": "Branca superficial",
+      "ramaProfunda": "Branca profunda",
+      "arteriaCubital": "A. cubital",
+      "nRadial": "N. radial",
+      "rSuperficial": "B. superficial",
+      "supinador": "Supinador",
+      "nInteroseoPosterior": "N. interossi\nposterior",
+      "punto1": "Bandes fibroses",
+      "punto2": "Arcada de Henry",
+      "punto3": "Vora de l'ECRB",
+      "punto4": "Arcada de Frohse",
+      "punto5": "Vora distal del supinador"
+    },
+    "lam-musculocutaneo-axila": {
+      "vista": "Vista anterior · espatlla dreta",
+      "pie": "Luxació subcoracoïdal: el cap luxat estira el nervi",
+      "r": {
+        "nMusculocutaneo": "N. musculocutani"
+      }
+    },
+    "lam-musculocutaneo-coracobraquial": {
+      "vista": "Vista anterior · braç proximal dret",
+      "r": {
+        "apofisisCoracoides": "Apòfisi coracoide",
+        "coracobraquial": "M. coracobraquial",
+        "nMusculocutaneo": "N. musculocutani",
+        "ramaCoracobraquial": "Branca al coracobraquial\n(proximal)",
+        "humero": "Húmer"
+      }
+    },
+    "lam-cutaneo-lateral-antebrazo-codo": {
+      "vista": "Vista anterior · colze dret",
+      "r": {
+        "tendonBiceps": "Tendó del bíceps",
+        "fascia": "Fàscia braquial",
+        "nCutaneoLateral": "N. cutani lateral\nde l'avantbraç",
+        "venaCefalica": "V. cefàlica (venopunció)"
+      }
+    },
+    "lam-axilar-luxacion-anterior": {
+      "vista": "Vista anterior · espatlla dreta",
+      "pie": "Luxació subcoracoïdal: el n. axil·lar s'estira sota el cap luxat",
+      "r": {
+        "nAxilar": "N. axil·lar"
+      }
+    },
+    "lam-espacio-cuadrilatero": {
+      "vista": "Vista posterior · espatlla dreta",
+      "r": {
+        "nAxilarArteria": "N. axil·lar + a. circumflexa\nhumeral posterior",
+        "espacio": "Espai quadrilàter"
+      }
+    },
+    "lam-axilar-fractura-cuello-quirurgico": {
+      "vista": "Vista anterolateral · húmer proximal dret",
+      "r": {
+        "fractura": "Fractura",
+        "nAxilar": "N. axil·lar\n(posterior al coll)",
+        "deltoides": "Deltoide"
+      }
+    },
+    "lam-axilar-rama-posterior": {
+      "vista": "Vista posterior · espatlla dreta",
+      "pie": "Compressió de la branca posterior",
+      "r": {
+        "ramaRedondoMenor": "Branca al\nrodó menor"
+      }
+    },
+    "lam-axilar-rama-anterior-transdeltoidea": {
+      "vista": "Vista lateral · espatlla dreta",
+      "r": {
+        "distancia": "5–7 cm",
+        "acromion": "Acromi",
+        "deltoides": "Deltoide",
+        "ramaAnterior": "Branca anterior\ndel n. axil·lar",
+        "separacion": "Separació\ndel deltoide"
+      }
+    },
+    "lam-mediano-brazo": {
+      "vista": "Tall longitudinal · braç dret",
+      "pie": "Medial a dalt: la pressió aixafa el paquet contra el húmer",
+      "r": {
+        "presion": "Pressió externa",
+        "arteriaBraquial": "A. braquial",
+        "nMediano": "N. mitjà",
+        "humero": "Húmer"
+      }
+    },
+    "lam-ligamento-struthers": {
+      "vista": "Vista anterior · húmer distal dret",
+      "pie": "Variant anatòmica poc freqüent",
+      "r": {
+        "proceso": "Procés\nsupracondil·li",
+        "ligamento": "Lligament\nde Struthers",
+        "epicondiloMedial": "Epicòndil medial",
+        "nMedianoArteria": "N. mitjà + a. braquial"
+      }
+    },
+    "lam-lacertus-fibrosus": {
+      "vista": "Vista anterior · fossa cubital dreta",
+      "r": {
+        "tendonBiceps": "Tendó\ndel bíceps",
+        "lacertus": "Lacertus\nfibrosus",
+        "nMediano": "N. mitjà",
+        "arteriaBraquial": "A. braquial",
+        "pronador": "Pronador\nrodó"
+      }
+    },
+    "lam-sindrome-pronador": {
+      "vista": "Vista anterior · avantbraç proximal dret",
+      "r": {
+        "cabezaHumeral": "Cap humeral\n(superficial)",
+        "cabezaCubital": "Cap cubital\n(profund)",
+        "nMediano": "N. mitjà",
+        "nInteroseoAnterior": "N. interossi\nanterior",
+        "epicondiloMedial": "Epicòndil\nmedial"
+      }
+    },
+    "lam-arcada-fcs": {
+      "vista": "Vista anterior · avantbraç proximal dret",
+      "r": {
+        "arcada": "Arcada fibrosa\ndel FSD",
+        "fcs": "Flexor\nsuperficial dels\ndits (FSD)",
+        "nMediano": "N. mitjà"
+      }
+    },
+    "lam-interoseo-anterior": {
+      "vista": "Vista anterior profunda · avantbraç dret",
+      "pie": "FLP: flexor llarg del polze · FPD: flexor profund dels dits. El múscul de Gantzer passa per darrere del n. mitjà; la relació amb el NIA varia segons els estudis",
+      "r": {
+        "flp": "FLP",
+        "fcp": "FPD",
+        "gantzer": "Múscul de\nGantzer",
+        "nInteroseoAnterior": "N. interossi\nanterior",
+        "nMediano": "N. mitjà"
+      }
+    },
+    "lam-tunel-carpiano": {
+      "vista": "Tall transversal · túnel carpià dret",
+      "pie": "Palmar a dalt",
+      "r": {
+        "ligamento": "Lig. transvers\ndel carp",
+        "ramaPalmar": "B. cutània palmar",
+        "nMediano": "N. mitjà",
+        "tendones": "9 tendons flexors",
+        "guyon": "Canal de Guyon",
+        "radial": "Radial",
+        "cubital": "Cubital"
+      }
+    },
+    "lam-mediano-rama-recurrente": {
+      "vista": "Vista palmar · mà dreta",
+      "pie": "Línia discontínua: variant transligamentosa",
+      "r": {
+        "retinaculo": "Retinacle\nflexor",
+        "ramaRecurrente": "Branca\nrecurrent",
+        "tenar": "Eminència tenar",
+        "digitales": "Nn. digitals"
+      }
+    },
+    "lam-mediano-digital": {
+      "vista": "Vista palmar · dit de la mà dreta",
+      "pie": "Radial a l'esquerra. L'artèria va dorsal al nervi",
+      "r": {
+        "presion": "Pressió",
+        "nDigital": "N. digital\npalmar propi",
+        "arteriaDigital": "A. digital"
+      }
+    },
+    "lam-arcada-struthers-cubital": {
+      "vista": "Vista medial · braç distal dret",
+      "r": {
+        "braquial": "Braquial",
+        "triceps": "Tríceps",
+        "septo": "Septe\nintermuscular",
+        "arcada": "Arcada de Struthers\n(~8 cm proximal)",
+        "epicondiloMedial": "Epicòndil medial",
+        "nCubital": "N. cubital"
+      }
+    },
+    "lam-surco-retroepitroclear": {
+      "vista": "Vista posterior · colze dret",
+      "pie": "Medial a l'esquerra",
+      "r": {
+        "epicondiloMedial": "Epicòndil medial",
+        "olecranon": "Olècranon",
+        "surco": "Solc\nretroepitroclear",
+        "nCubital": "N. cubital",
+        "apoyo": "Recolzament\ndel colze"
+      }
+    },
+    "lam-tunel-cubital": {
+      "vista": "Vista posterior · colze dret",
+      "pie": "Medial a l'esquerra. FCU: flexor cubital del carp",
+      "r": {
+        "osborne": "Lig.\nd'Osborne",
+        "fcuHumeral": "FCU, cap\nhumeral",
+        "fcuCubital": "FCU, cap\ncubital",
+        "epicondiloMedial": "Epicòndil medial",
+        "olecranon": "Olècranon",
+        "nCubital": "N. cubital"
+      }
+    },
+    "lam-aponeurosis-flexor-pronadora": {
+      "vista": "Vista medial · avantbraç proximal dret",
+      "pie": "Proximal a l'esquerra. FCU: flexor cubital del carp · FPD: flexor profund dels dits",
+      "r": {
+        "distancia": "≈ 5 cm",
+        "aponeurosis": "Aponeurosi profunda\nflexora-pronadora",
+        "fcu": "FCU",
+        "fcp": "FPD",
+        "epicondiloMedial": "Epicòndil\nmedial",
+        "nCubital": "N. cubital"
+      }
+    },
+    "lam-guyon-zona-1": {
+      "vista": "Vista palmar · canell dret",
+      "pie": "Zona I: abans de la bifurcació"
+    },
+    "lam-guyon-zona-2": {
+      "vista": "Vista palmar · canell dret",
+      "pie": "Zona II: branca profunda (motora)"
+    },
+    "lam-guyon-zona-3": {
+      "vista": "Vista palmar · canell dret",
+      "pie": "Zona III: branca superficial (sensitiva)"
+    },
+    "lam-cubital-gancho-ganchoso": {
+      "vista": "Vista palmar · canell dret",
+      "pie": "Branca profunda, distal a les branques hipotenars",
+      "r": {
+        "ramasHipotenares": "Branques hipotenars\n(preservades)"
+      }
+    },
+    "lam-radial-axila": {
+      "vista": "Vista anterior · aixella dreta",
+      "r": {
+        "pared": "Paret toràcica",
+        "muleta": "Crossa",
+        "nRadial": "N. radial\n(cordó posterior)",
+        "humero": "Húmer"
+      }
+    },
+    "lam-radial-surco-espiral": {
+      "vista": "Vista posterior · braç dret",
+      "r": {
+        "surco": "Solc espiral",
+        "nRadialArteria": "N. radial + a. braquial profunda",
+        "fractura": "Fractura\ndiafisària",
+        "silla": "Respatller\nde cadira",
+        "triceps": "Tríceps\n(cap lateral)"
+      }
+    },
+    "lam-holstein-lewis": {
+      "vista": "Vista lateral · húmer distal dret",
+      "pie": "Anterior a la dreta",
+      "r": {
+        "septo": "Septe intermuscular\nlateral",
+        "fractura": "Fractura\nespiroide",
+        "nRadial": "N. radial fix\nal septe",
+        "braquiorradial": "Braquioradial"
+      }
+    },
+    "lam-tunel-radial": {
+      "vista": "Vista anterolateral · colze dret",
+      "pie": "Cinc punts de compressió dinàmica. ECRB: extensor radial curt del carp"
+    },
+    "lam-arcada-frohse": {
+      "vista": "Vista anterolateral · colze dret",
+      "pie": "ECRB: extensor radial curt del carp"
+    },
+    "lam-supinador-borde-distal": {
+      "vista": "Vista anterolateral · colze dret",
+      "pie": "ECRB: extensor radial curt del carp"
+    },
+    "lam-wartenberg": {
+      "vista": "Vista dorsoradial · avantbraç distal dret",
+      "pie": "Proximal a l'esquerra. ECRL: extensor radial llarg del carp",
+      "r": {
+        "braquiorradial": "Braquioradial",
+        "ecrl": "ECRL",
+        "ramaSuperficial": "Branca superficial\ndel n. radial",
+        "estiloides": "Estiloide radial",
+        "reloj": "Rellotge / polsera",
+        "distancia": "≈ 9 cm"
+      }
+    }
   }
 }

@@ -122,5 +122,311 @@
       "revisado": "Revisado",
       "aviso": "Dato pendiente de validación"
     }
+  },
+  "lamina": {
+    "ampliar": "Ampliar la lámina",
+    "cerrar": "Cerrar",
+    "encuadrar": "Volver a encuadrar",
+    "pista": "Pellizca o toca dos veces para ampliar · desliza hacia abajo para cerrar"
+  },
+  "laminas": {
+    "comun": {
+      "apofisisCoracoides": "Apófisis coracoides",
+      "cabezaLuxada": "Cabeza humeral\nluxada",
+      "glenoideVacia": "Glenoide vacía",
+      "redondoMenor": "Redondo menor",
+      "redondoMayor": "Redondo mayor",
+      "cabezaLargaTriceps": "Cabeza larga\ndel tríceps",
+      "humero": "Húmero",
+      "pisiforme": "Pisiforme",
+      "ganchoGanchoso": "Gancho del\nganchoso",
+      "ligCarpianoVolar": "Lig. carpiano volar (techo)",
+      "ramaSuperficial": "Rama superficial",
+      "ramaProfunda": "Rama profunda",
+      "arteriaCubital": "A. cubital",
+      "nRadial": "N. radial",
+      "rSuperficial": "R. superficial",
+      "supinador": "Supinador",
+      "nInteroseoPosterior": "N. interóseo\nposterior",
+      "punto1": "Bandas fibrosas",
+      "punto2": "Arcada de Henry",
+      "punto3": "Borde del ECRB",
+      "punto4": "Arcada de Frohse",
+      "punto5": "Borde distal del supinador"
+    },
+    "lam-musculocutaneo-axila": {
+      "vista": "Vista anterior · hombro derecho",
+      "pie": "Luxación subcoracoidea: la cabeza luxada tracciona el nervio",
+      "r": {
+        "nMusculocutaneo": "N. musculocutáneo"
+      }
+    },
+    "lam-musculocutaneo-coracobraquial": {
+      "vista": "Vista anterior · brazo proximal derecho",
+      "r": {
+        "apofisisCoracoides": "Apófisis coracoides",
+        "coracobraquial": "M. coracobraquial",
+        "nMusculocutaneo": "N. musculocutáneo",
+        "ramaCoracobraquial": "Rama al coracobraquial\n(proximal)",
+        "humero": "Húmero"
+      }
+    },
+    "lam-cutaneo-lateral-antebrazo-codo": {
+      "vista": "Vista anterior · codo derecho",
+      "r": {
+        "tendonBiceps": "Tendón del bíceps",
+        "fascia": "Fascia braquial",
+        "nCutaneoLateral": "N. cut. lateral\ndel antebrazo",
+        "venaCefalica": "V. cefálica (venopunción)"
+      }
+    },
+    "lam-axilar-luxacion-anterior": {
+      "vista": "Vista anterior · hombro derecho",
+      "pie": "Luxación subcoracoidea: el n. axilar se estira bajo la cabeza luxada",
+      "r": {
+        "nAxilar": "N. axilar"
+      }
+    },
+    "lam-espacio-cuadrilatero": {
+      "vista": "Vista posterior · hombro derecho",
+      "r": {
+        "nAxilarArteria": "N. axilar + a. circunfleja\nhumeral posterior",
+        "espacio": "Espacio cuadrilátero"
+      }
+    },
+    "lam-axilar-fractura-cuello-quirurgico": {
+      "vista": "Vista anterolateral · húmero proximal derecho",
+      "r": {
+        "fractura": "Fractura",
+        "nAxilar": "N. axilar\n(posterior al cuello)",
+        "deltoides": "Deltoides"
+      }
+    },
+    "lam-axilar-rama-posterior": {
+      "vista": "Vista posterior · hombro derecho",
+      "pie": "Compresión de la rama posterior",
+      "r": {
+        "ramaRedondoMenor": "Rama al\nredondo menor"
+      }
+    },
+    "lam-axilar-rama-anterior-transdeltoidea": {
+      "vista": "Vista lateral · hombro derecho",
+      "r": {
+        "distancia": "5–7 cm",
+        "acromion": "Acromion",
+        "deltoides": "Deltoides",
+        "ramaAnterior": "Rama anterior\ndel n. axilar",
+        "separacion": "Separación\ndel deltoides"
+      }
+    },
+    "lam-mediano-brazo": {
+      "vista": "Corte longitudinal · brazo derecho",
+      "pie": "Medial arriba: la presión aplasta el paquete contra el húmero",
+      "r": {
+        "presion": "Presión externa",
+        "arteriaBraquial": "A. braquial",
+        "nMediano": "N. mediano",
+        "humero": "Húmero"
+      }
+    },
+    "lam-ligamento-struthers": {
+      "vista": "Vista anterior · húmero distal derecho",
+      "pie": "Variante anatómica poco frecuente",
+      "r": {
+        "proceso": "Proceso\nsupracondíleo",
+        "ligamento": "Lig. de\nStruthers",
+        "epicondiloMedial": "Epicóndilo medial",
+        "nMedianoArteria": "N. mediano + a. braquial"
+      }
+    },
+    "lam-lacertus-fibrosus": {
+      "vista": "Vista anterior · fosa cubital derecha",
+      "r": {
+        "tendonBiceps": "Tendón\ndel bíceps",
+        "lacertus": "Lacertus\nfibrosus",
+        "nMediano": "N. mediano",
+        "arteriaBraquial": "A. braquial",
+        "pronador": "Pronador\nredondo"
+      }
+    },
+    "lam-sindrome-pronador": {
+      "vista": "Vista anterior · antebrazo proximal derecho",
+      "r": {
+        "cabezaHumeral": "Cabeza humeral\n(superficial)",
+        "cabezaCubital": "Cabeza cubital\n(profunda)",
+        "nMediano": "N. mediano",
+        "nInteroseoAnterior": "N. interóseo\nanterior",
+        "epicondiloMedial": "Epicóndilo\nmedial"
+      }
+    },
+    "lam-arcada-fcs": {
+      "vista": "Vista anterior · antebrazo proximal derecho",
+      "r": {
+        "arcada": "Arcada fibrosa\ndel FCS",
+        "fcs": "Flexor común\nsuperficial de los\ndedos (FCS)",
+        "nMediano": "N. mediano"
+      }
+    },
+    "lam-interoseo-anterior": {
+      "vista": "Vista anterior profunda · antebrazo derecho",
+      "pie": "FLP: flexor largo del pulgar · FCP: flexor común profundo de los dedos. El músculo de Gantzer pasa por detrás del n. mediano; su relación con el NIA varía entre estudios",
+      "r": {
+        "flp": "FLP",
+        "fcp": "FCP",
+        "gantzer": "Músculo de\nGantzer",
+        "nInteroseoAnterior": "N. interóseo\nanterior",
+        "nMediano": "N. mediano"
+      }
+    },
+    "lam-tunel-carpiano": {
+      "vista": "Corte transversal · túnel carpiano derecho",
+      "pie": "Palmar arriba",
+      "r": {
+        "ligamento": "Lig. transverso\ndel carpo",
+        "ramaPalmar": "R. cutánea palmar",
+        "nMediano": "N. mediano",
+        "tendones": "9 tendones flexores",
+        "guyon": "Canal de Guyon",
+        "radial": "Radial",
+        "cubital": "Cubital"
+      }
+    },
+    "lam-mediano-rama-recurrente": {
+      "vista": "Vista palmar · mano derecha",
+      "pie": "Línea discontinua: variante transligamentosa",
+      "r": {
+        "retinaculo": "Retináculo\nflexor",
+        "ramaRecurrente": "Rama\nrecurrente",
+        "tenar": "Eminencia tenar",
+        "digitales": "Nn. digitales"
+      }
+    },
+    "lam-mediano-digital": {
+      "vista": "Vista palmar · dedo de la mano derecha",
+      "pie": "Radial a la izquierda. La arteria va dorsal al nervio",
+      "r": {
+        "presion": "Presión",
+        "nDigital": "N. digital\npalmar propio",
+        "arteriaDigital": "A. digital"
+      }
+    },
+    "lam-arcada-struthers-cubital": {
+      "vista": "Vista medial · brazo distal derecho",
+      "r": {
+        "braquial": "Braquial",
+        "triceps": "Tríceps",
+        "septo": "Septo\nintermuscular",
+        "arcada": "Arcada de Struthers\n(~8 cm proximal)",
+        "epicondiloMedial": "Epicóndilo medial",
+        "nCubital": "N. cubital"
+      }
+    },
+    "lam-surco-retroepitroclear": {
+      "vista": "Vista posterior · codo derecho",
+      "pie": "Medial a la izquierda",
+      "r": {
+        "epicondiloMedial": "Epicóndilo medial",
+        "olecranon": "Olécranon",
+        "surco": "Surco\nretroepitroclear",
+        "nCubital": "N. cubital",
+        "apoyo": "Apoyo\ndel codo"
+      }
+    },
+    "lam-tunel-cubital": {
+      "vista": "Vista posterior · codo derecho",
+      "pie": "Medial a la izquierda. FCU: flexor cubital del carpo",
+      "r": {
+        "osborne": "Lig. de\nOsborne",
+        "fcuHumeral": "FCU, cabeza\nhumeral",
+        "fcuCubital": "FCU, cabeza\ncubital",
+        "epicondiloMedial": "Epicóndilo medial",
+        "olecranon": "Olécranon",
+        "nCubital": "N. cubital"
+      }
+    },
+    "lam-aponeurosis-flexor-pronadora": {
+      "vista": "Vista medial · antebrazo proximal derecho",
+      "pie": "Proximal a la izquierda. FCU: flexor cubital del carpo · FCP: flexor común profundo de los dedos",
+      "r": {
+        "distancia": "≈ 5 cm",
+        "aponeurosis": "Aponeurosis profunda\nflexor-pronadora",
+        "fcu": "FCU",
+        "fcp": "FCP",
+        "epicondiloMedial": "Epicóndilo\nmedial",
+        "nCubital": "N. cubital"
+      }
+    },
+    "lam-guyon-zona-1": {
+      "vista": "Vista palmar · muñeca derecha",
+      "pie": "Zona I: antes de la bifurcación"
+    },
+    "lam-guyon-zona-2": {
+      "vista": "Vista palmar · muñeca derecha",
+      "pie": "Zona II: rama profunda (motora)"
+    },
+    "lam-guyon-zona-3": {
+      "vista": "Vista palmar · muñeca derecha",
+      "pie": "Zona III: rama superficial (sensitiva)"
+    },
+    "lam-cubital-gancho-ganchoso": {
+      "vista": "Vista palmar · muñeca derecha",
+      "pie": "Rama profunda, distal a las ramas hipotenares",
+      "r": {
+        "ramasHipotenares": "Ramas hipotenares\n(preservadas)"
+      }
+    },
+    "lam-radial-axila": {
+      "vista": "Vista anterior · axila derecha",
+      "r": {
+        "pared": "Pared torácica",
+        "muleta": "Muleta",
+        "nRadial": "N. radial\n(cordón posterior)",
+        "humero": "Húmero"
+      }
+    },
+    "lam-radial-surco-espiral": {
+      "vista": "Vista posterior · brazo derecho",
+      "r": {
+        "surco": "Surco espiral",
+        "nRadialArteria": "N. radial + a. braquial profunda",
+        "fractura": "Fractura\ndiafisaria",
+        "silla": "Respaldo\nde silla",
+        "triceps": "Tríceps\n(cabeza lateral)"
+      }
+    },
+    "lam-holstein-lewis": {
+      "vista": "Vista lateral · húmero distal derecho",
+      "pie": "Anterior a la derecha",
+      "r": {
+        "septo": "Septo intermuscular\nlateral",
+        "fractura": "Fractura\nespiroidea",
+        "nRadial": "N. radial fijo\nal septo",
+        "braquiorradial": "Braquiorradial"
+      }
+    },
+    "lam-tunel-radial": {
+      "vista": "Vista anterolateral · codo derecho",
+      "pie": "Cinco puntos de compresión dinámica. ECRB: extensor radial corto del carpo"
+    },
+    "lam-arcada-frohse": {
+      "vista": "Vista anterolateral · codo derecho",
+      "pie": "ECRB: extensor radial corto del carpo"
+    },
+    "lam-supinador-borde-distal": {
+      "vista": "Vista anterolateral · codo derecho",
+      "pie": "ECRB: extensor radial corto del carpo"
+    },
+    "lam-wartenberg": {
+      "vista": "Vista dorsorradial · antebrazo distal derecho",
+      "pie": "Proximal a la izquierda. ECRL: extensor radial largo del carpo",
+      "r": {
+        "braquiorradial": "Braquiorradial",
+        "ecrl": "ECRL",
+        "ramaSuperficial": "Rama superficial\ndel n. radial",
+        "estiloides": "Estiloides radial",
+        "reloj": "Reloj / pulsera",
+        "distancia": "≈ 9 cm"
+      }
+    }
   }
 }

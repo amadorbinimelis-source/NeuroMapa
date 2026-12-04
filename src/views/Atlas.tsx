@@ -6,6 +6,7 @@ import { Diagrama } from '../components/Diagrama/Diagrama';
 import { MapaCorporal } from '../components/MapaCorporal/MapaCorporal';
 import { HojaInferior } from '../components/Panel/HojaInferior';
 import { PanelClinico, TituloPanel } from '../components/Panel/PanelClinico';
+import { DefinicionesLaminas } from '../laminas/piezas';
 import { useTr } from './atlas/analisis';
 import { useAtlas } from './atlas/estado';
 import '../styles/atlas.css';
@@ -18,6 +19,7 @@ export default function Atlas() {
 
   return (
     <div className="atlas" data-vista={vista}>
+      <DefinicionesLaminas />
       <div className="atlas-cabecera">
         <nav className="tabs" role="tablist" aria-label={t('atlas.nervios')}>
           {nervios.map((n) => (
