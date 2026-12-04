@@ -143,3 +143,12 @@
 - **Fallo:** «síndrome del pronador» sale 4.º; 1.º, lacertus fibrosus. En los datos, el FCR se inerva en pos 450, antes del síndrome del pronador (470) y después del lacertus (432); el caso tiene el FCR débil y el pronador redondo respetado. ⚠ revisar en datos si el FCR debe quedar por debajo del punto del síndrome del pronador.
 - **Empates ganados por el orden de `data/`** (sin nada que los separe en el grafo): surco espiral = Holstein-Lewis y arcada de Frohse = borde distal del supinador. Se agrupan como «nivel compatible» y `siguienteTest()` propone qué los separaría.
 
+## 2026-12-04 · Fase 3 · P3.3 Pantalla del paciente virtual
+- **Distribución:** cuatro pestañas arriba (Fuerza · Sensibilidad · Reflejos · Tests, con el número de hallazgos marcados) y el ranking en vivo en la hoja inferior, cuyo título muestra la 1.ª opción. «Caso nuevo» lo borra todo; lo marcado se guarda en el dispositivo.
+- **Fuerza agrupada por acción (D1):** escápula, hombro, codo, antebrazo y muñeca, dedos, pulgar e intrínsecos de la mano, en `src/paciente/grupos.ts` (presentación, no anatomía; el motor no la usa). Un test exige que cada músculo esté en un solo grupo.
+- **Marcar (D2):** dos botones por fila (Normal / Débil, Normal / Disminuido, Negativo / Positivo); tocar el marcado lo deja sin explorar. Cada músculo muestra su prueba de fuerza y sus raíces.
+- **Sensibilidad:** mapa corporal con las dos capas (nervio y dermatomas); cada toque: alterada → normal → sin explorar. Las zonas marcadas salen debajo para quitarlas.
+- **Tests:** solo los de provocación y neurodinámicos; primero los de los `hallazgosClave` de las 3 primeras opciones.
+- **Ranking:** cada localización compatible con sus puntos y las listas explica (incluye lo que concuerda y lo «posible, ½»), contradice y sin evaluar, más los déficits que predice sin explorar. Los empates del mismo nervio salen como «nivel compatible». Cada una se abre en el Atlas (nervio con pestaña) o en Raíces y plexo.
+- **«¿Qué exploro ahora?»:** muestra `siguienteTest()` con lo que espera cada opción, y «Ir a marcarlo» lleva a la fila o zona y la resalta.
+

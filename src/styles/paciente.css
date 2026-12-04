@@ -1,0 +1,149 @@
+/* Paciente virtual. Reutiliza la hoja inferior, los chips y el panel del Atlas (atlas.css). */
+.paciente-vista {
+  position: relative;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+.seg-pestanas { display: grid; grid-template-columns: repeat(4, 1fr); }
+.seg-pestanas button { min-height: var(--tactil); padding: 0 4px; font-size: 14px; }
+.seg-pestanas .cuenta {
+  display: inline-grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  margin-left: 4px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--route);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+.tarjeta-exploracion { overflow-y: auto; overscroll-behavior: contain; padding: 6px 12px var(--alto-hoja-baja); }
+.exploracion { max-width: 620px; margin: 0 auto; }
+
+/* Filas de fuerza, reflejos y tests */
+.grupo { margin: 8px 0 14px; }
+.grupo h3, .grupo summary { font-size: 13px; font-weight: 700; color: var(--muted); margin: 10px 0 4px; }
+.grupo summary { min-height: var(--tactil); display: flex; align-items: center; cursor: pointer; }
+.grupo h3 small { font-weight: 600; color: var(--route); }
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin: 80px;
+  transition: background 0.3s;
+}
+.fila.destacado { background: color-mix(in srgb, var(--route) 14%, transparent); border-radius: 10px; }
+.fila-texto { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: 14.5px; line-height: 1.25; }
+.fila-texto small { color: var(--muted); font-size: 12px; }
+.fila-botones { display: flex; gap: 4px; flex: none; }
+.op {
+  min-width: 76px;
+  min-height: var(--tactil);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+.op[aria-pressed='true'] { color: #fff; border-color: transparent; }
+.op-normal[aria-pressed='true'], .op-negativo[aria-pressed='true'] { background: var(--muted); }
+.op-debil[aria-pressed='true'], .op-disminuido[aria-pressed='true'], .op-positivo[aria-pressed='true'] { background: var(--aff); }
+
+/* Mapa de sensibilidad */
+.mapa-sensibilidad .mapa-cabecera { justify-content: center; }
+.limb-p { fill: url(#relleno-paciente); stroke: none; }
+.zs { fill: transparent; stroke: color-mix(in srgb, var(--ink) 22%, transparent); stroke-width: 0.7; cursor: pointer; transition: fill 0.2s, opacity 0.2s; }
+.zs.derm { opacity: 0.35; stroke: var(--halo); }
+.zs.alterada { fill: color-mix(in srgb, var(--aff) 70%, transparent); opacity: 1; stroke: var(--aff); stroke-width: 1.6; }
+.zs.normal { fill: color-mix(in srgb, var(--muted) 35%, transparent); opacity: 1; stroke: var(--ink); stroke-dasharray: 3 2; }
+.zs.destacado { stroke: var(--route); stroke-width: 3; }
+.zs:focus { outline: none; }
+.zs:focus-visible { stroke: var(--route); stroke-width: 2.4; }
+.ley-alt { background: var(--aff); }
+.ley-nor { background: color-mix(in srgb, var(--muted) 45%, transparent); }
+.zonas-marcadas { margin-top: 8px; }
+
+/* Panel: siguiente test y ranking */
+.boton-principal {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 12px;
+  border: 0;
+  background: var(--route);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.boton-principal:disabled { opacity: 0.45; cursor: default; }
+.boton-secundario { color: var(--muted); }
+.sugerencia {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--route) 40%, transparent);
+  background: color-mix(in srgb, var(--route) 8%, var(--panel));
+  font-size: 14px;
+}
+.sugerencia ul { margin: 6px 0 0; padding-left: 18px; }
+.sugerencia p { margin: 6px 0 0; }
+.sugerencia small { color: var(--muted); }
+.nivel-compatible { border-left: 3px solid var(--risk); padding-left: 8px; margin: 8px 0; }
+.nivel-compatible h5 { margin: 4px 0; font-size: 12.5px; color: var(--risk); }
+.tarjeta-loc { border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; background: var(--panel); }
+.tarjeta-loc summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 6px 10px;
+  cursor: pointer;
+  list-style: none;
+}
+.tarjeta-loc summary::-webkit-details-marker { display: none; }
+.tarjeta-loc .pos {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  font-weight: 700;
+  font-size: 13px;
+}
+.tarjeta-loc[open] .pos { background: var(--ink); color: var(--bg); }
+.tarjeta-loc .nom { flex: 1; font-weight: 600; font-size: 14.5px; line-height: 1.25; }
+.tarjeta-loc .pts { flex: none; font: 600 12px ui-monospace, 'JetBrains Mono', monospace; color: var(--muted); }
+.tarjeta-loc > :not(summary) { margin-left: 12px; margin-right: 12px; }
+.tarjeta-loc .boton-ancho { width: calc(100% - 24px); margin-bottom: 12px; }
+.hl h5 { margin: 6px 0 2px; font-size: 12px; }
+.hl ul { margin: 0 0 4px; padding-left: 18px; font-size: 13.5px; }
+.hl.ex h5 { color: var(--route); }
+.hl.co h5 { color: var(--aff); }
+.hl.se h5 { color: var(--muted); }
+.hl small { color: var(--muted); }
+.pend { font-size: 12.5px; color: var(--muted); margin: 4px 12px; }
+
+@media (min-width: 900px) {
+  .paciente-vista {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 460px);
+    grid-template-areas: 'cab cab' 'expl hoja';
+    gap: 12px;
+    padding: 0 12px 12px;
+  }
+  .paciente-vista .atlas-cabecera { grid-area: cab; border: 0; padding: 10px 0 0; max-width: 620px; }
+  .tarjeta-exploracion { grid-area: expl; padding: 12px; }
+  .paciente-vista .hoja { grid-area: hoja; }
+  .mapa-sensibilidad .mapa-svg { max-height: 62vh; }
+}
