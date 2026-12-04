@@ -10,6 +10,7 @@ import { rangoRaices } from '../../dibujo/disenoDiagrama';
 import { nervioDeSegmento, origenDe, useAnalisis, useTr } from '../../views/atlas/analisis';
 import { useAtlas } from '../../views/atlas/estado';
 import { Chip, MarcaRevision, type EstadoChip } from '../Chip/Chip';
+import { Lamina, MiniaturaLamina } from '../Lamina/Lamina';
 
 const musculo = (id: string) => grafo.musculos.find((m) => m.id === id)!;
 const territorio = (id: string) => grafo.territorios.find((t) => t.id === id)!;
@@ -109,6 +110,7 @@ export function PanelClinico() {
     const repartoReflejos: Reparto = efectos.reflejos;
     cuerpo = (
       <>
+        {c.lamina && <Lamina key={c.lamina} id={c.lamina} />}
         <Encabezado
           antetitulo={`${t('atlas.panel.interfase')} · ${nivel(l.nivel)} · ${tr(nervio.nombre)}`}
           titulo={tr(c.nombre)}
@@ -314,6 +316,7 @@ export function PanelClinico() {
                 onClick={() => seleccionar({ tipo: 'condicion', id: c.id })}
               >
                 <span className="d" />
+                <MiniaturaLamina id={c.lamina} />
                 <span className="t">{tr(c.nombre)}</span>
                 <span className="lv">{'nivel' in c.lugar ? nivel(c.lugar.nivel) : ''}</span>
               </button>

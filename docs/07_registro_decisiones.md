@@ -75,3 +75,15 @@
 - **Marca de revisión:** etiqueta «Borrador» / «Revisado» en la cabecera del panel y punto naranja en cada chip cuyo dato no está `validado`. Las `meta.nota` no se muestran en la app (solo están en castellano).
 - **Diferencias con el prototipo:** sin párrafo de «área» en los territorios (P1.2); el axilar muestra las bandas Axila / Brazo; láminas y miniaturas, en P1.5.
 - **Estado:** Zustand (nervio activo y capa del mapa se guardan en el dispositivo).
+
+## 2026-12-04 · Fase 1 · P1.5 Láminas
+- **Un archivo por lámina:** `src/laminas/<ID>.tsx` (el nombre es el ID). Exporta `ID`, opcionalmente `ALTO` y el dibujo. Piezas de dibujo comunes en `piezas.tsx`; fondos que comparten varias láminas en `bases.tsx` (hombro luxado, espacio cuadrilátero, codo anterior y posterior, canal de Guyon, túnel radial).
+- **Sin anatomía nueva:** coordenadas del prototipo. Solo se han movido rótulos para que quepan. El túnel radial usa un lienzo más alto (360 × 340) con la leyenda 1–5 debajo del dibujo.
+- **Textos:** `laminas.<ID>.vista` (vista y lado), `laminas.<ID>.pie` (opcional) y `laminas.<ID>.r.*`; los rótulos compartidos, en `laminas.comun.*`. Un rótulo puede tener varias líneas («\n» en la traducción). Los números 1–5 y los romanos de las zonas de Guyon no se traducen.
+- **Abreviaturas** definidas en el pie de la lámina (p. ej., «FCU: flexor cubital del carpo»). Castellano: FCS, FCP, FLP; catalán: FSD, FPD, FLP (⚠ revisar con el TERMCAT); inglés: FDS, FDP, FPL. Se mantienen FCU, ECRL y ECRB.
+- **Tamaño de rótulo:** 14 unidades de lámina, ≈ 13 px en un móvil de 390 px (prototipo: 10,5).
+- **Sin cortes ni solapes:** comprobado en el navegador en es, ca y en. No está en `npm test` porque necesita un navegador.
+- **Cifras:** se quita «~1 %» del pie de la lámina de Struthers (prevalencia sin fuente). Las distancias anatómicas (5–7 cm, ~8 cm, ≈ 5 cm, ≈ 9 cm) se mantienen como en la etiología, pendientes de fuente.
+- **En el Atlas:** lámina arriba del panel de la interfase seleccionada y miniatura sin rótulos en cada fila de la lista. Al tocar la lámina se abre a pantalla completa: pellizco (hasta 5×) o doble toque (2,5×) para acercar. Se cierra con ✕ abajo a la derecha, deslizando hacia abajo, con «atrás» o con Escape.
+- **Test:** falla si una condición apunta a una lámina que no existe, si una lámina no la usa ninguna condición, si el archivo no se llama como su ID, si falta un texto de lámina en es, ca o en, o si sobra alguno.
+- **Página de revisión:** `npm run muestra` genera `muestras/laminas.html` con las 32 láminas en los tres idiomas (no se sube al repositorio).

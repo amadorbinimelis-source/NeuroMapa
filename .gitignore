@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Página de muestra de las láminas (npm run muestra)
+muestras
