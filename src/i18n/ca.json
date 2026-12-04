@@ -518,7 +518,7 @@
       "prueba": "Prova: {{test}}",
       "estado": {
         "afectado": "Afectat",
-        "enRiesgo": "Possible",
+        "enRiesgo": "(possible)",
         "normal": "Normal"
       },
       "nota": "Surt del que calcula el motor per a cada condició. Un múscul o reflex que una condició no esmenta compta com a normal en aquesta. La sensibilitat no es creua: una arrel dona un dermatoma i un nervi, el seu territori cutani."

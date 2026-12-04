@@ -518,7 +518,7 @@
       "prueba": "Test: {{test}}",
       "estado": {
         "afectado": "Affected",
-        "enRiesgo": "Possible",
+        "enRiesgo": "(possible)",
         "normal": "Normal"
       },
       "nota": "Comes from what the engine calculates for each condition. A muscle or reflex a condition does not mention counts as normal in it. Sensation is not cross-matched: a root gives a dermatome and a nerve gives its cutaneous territory."

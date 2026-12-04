@@ -12,15 +12,21 @@ describe('efectos() · lesión de raíz', () => {
 
   it('C6 afecta a músculos de varios nervios', () => {
     const nervios = new Set(c6.musculos.afectados.map(nervioDe));
-    for (const n of ['n-musculocutaneo', 'n-radial', 'n-mediano', 'n-supraescapular']) expect(nervios).toContain(n);
+    for (const n of ['n-musculocutaneo', 'n-radial', 'n-mediano']) expect(nervios).toContain(n);
+    // Supraespinoso: C5 principal, C6 secundaria → «posible» en C6.
+    expect(c6.musculos.enRiesgo).toContain('m-supraespinoso');
   });
 
   it('C6 frente a túnel carpiano: la eminencia tenar sale preservada', () => {
     for (const m of ['m-abductor-corto-pulgar', 'm-oponente-pulgar']) expect(c6.musculos.preservados).toContain(m);
   });
 
-  it('cuenta la raíz secundaria (07 · P2.1): C6 afecta al dorsal ancho', () => {
-    expect(c6.musculos.afectados).toContain('m-dorsal-ancho');
+  it('raíz secundaria → «posible», no debilidad segura (07 · P2.2): C6 y tríceps o dorsal ancho', () => {
+    for (const m of ['m-dorsal-ancho', 'm-triceps-cabeza-larga', 'm-triceps-cabeza-lateral', 'm-triceps-cabeza-medial']) {
+      expect(c6.musculos.enRiesgo, m).toContain(m);
+      expect(c6.musculos.afectados, m).not.toContain(m);
+    }
+    expect(c6.reflejos.afectados).not.toContain('rf-tricipital');
   });
 
   it('reflejos por sus raíces y sensibilidad por su dermatoma', () => {
@@ -49,6 +55,12 @@ describe('efectos() · lesión de plexo', () => {
     expect(e.musculos.afectados).toEqual(expect.arrayContaining(['m-deltoides-medio', 'm-supraespinoso', 'm-infraespinoso', 'm-biceps-braquial']));
     expect(e.musculos.preservados).toEqual(expect.arrayContaining(['m-romboides-mayor', 'm-romboides-menor', 'm-serrato-anterior', 'm-elevador-escapula']));
     expect(e.reflejos.afectados).toEqual(expect.arrayContaining(['rf-bicipital', 'rf-estilorradial']));
+  });
+
+  it('en el plexo solo cuenta la raíz principal (07 · P2.2): Erb respeta el tríceps (C7) y su reflejo', () => {
+    const e = efectos(cond('i-plexopatia-tronco-superior'), grafo);
+    expect(e.musculos.preservados).toEqual(expect.arrayContaining(['m-triceps-cabeza-larga', 'm-triceps-cabeza-lateral', 'm-triceps-cabeza-medial']));
+    expect(e.reflejos.preservados).toContain('rf-tricipital');
   });
 
   it('cordón lateral: pronador redondo sí, eminencia tenar no; respeta lo que sale antes', () => {

@@ -518,7 +518,7 @@
       "prueba": "Prueba: {{test}}",
       "estado": {
         "afectado": "Afectado",
-        "enRiesgo": "Posible",
+        "enRiesgo": "(posible)",
         "normal": "Normal"
       },
       "nota": "Sale de lo que calcula el motor para cada condición. Un músculo o reflejo que una condición no menciona cuenta como normal en ella. La sensibilidad no se cruza: una raíz da un dermatoma y un nervio, su territorio cutáneo."

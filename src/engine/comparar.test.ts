@@ -15,6 +15,10 @@ describe('comparar() · C6 frente a túnel carpiano (04 · Fase 2, «Hecho cuand
     expect(fila('rf-estilorradial')).toMatchObject({ a: 'afectado', b: 'normal' });
   });
 
+  it('el tríceps (C6 secundaria) sale como posible, no como afectado', () => {
+    expect(fila('m-triceps-cabeza-lateral')).toMatchObject({ a: 'enRiesgo', b: 'normal' });
+  });
+
   it('la eminencia tenar separa en sentido contrario', () => {
     expect(fila('m-abductor-corto-pulgar')).toMatchObject({ a: 'normal', b: 'afectado' });
   });
