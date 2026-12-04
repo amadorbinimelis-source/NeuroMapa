@@ -1,0 +1,32 @@
+[
+  {
+    "id": "f-stewart-4",
+    "cita": "Stewart JD. Focal Peripheral Neuropathies. 4.ª ed.",
+    "tipo": "libro"
+  },
+  {
+    "id": "f-brazis-8",
+    "cita": "Brazis PW, Masdeu JC, Biller J. Localization in Clinical Neurology. 8.ª ed.",
+    "tipo": "libro"
+  },
+  {
+    "id": "f-kendall-5",
+    "cita": "Kendall FP, McCreary EK, Provance PG, Rodgers MM, Romani WA. Kendall's Músculos: pruebas funcionales, postura y dolor. 5.ª ed.",
+    "tipo": "libro"
+  },
+  {
+    "id": "f-netter-7",
+    "cita": "Netter FH. Atlas de anatomía humana. 7.ª ed.",
+    "tipo": "libro"
+  },
+  {
+    "id": "f-grays-42",
+    "cita": "Standring S (ed.). Gray's Anatomy: The Anatomical Basis of Clinical Practice. 42.ª ed.",
+    "tipo": "libro"
+  },
+  {
+    "id": "f-cleland-3",
+    "cita": "Cleland JA, Koppenhaver S, Su J. Netter. Exploración clínica en ortopedia: un enfoque basado en la evidencia. 3.ª ed.",
+    "tipo": "libro"
+  }
+]

@@ -25,3 +25,14 @@
 - **URL de producción:** https://neuromapa.amadorbinimelis.workers.dev
 - **Configuración:** comando de compilación `npm run build`; comando de despliegue `npx wrangler deploy`.
 - La URL «Preview» de Cloudflare sirve para probar cambios antes de publicarlos; no se instala.
+
+## 2026-12-04 · Fase 1 · P1.1 Esquemas y validación
+- **Modelo de datos de referencia:** se adopta la versión ampliada de `02_modelo_de_datos.md`: una sola escala de `pos` (0–1000) por nervio, `nivel` obligatorio en cada `pos`, `raices` obligatorias en los territorios cutáneos y valor diagnóstico (Se, Sp, LR) **solo** en los `hallazgosClave` de cada condición, nunca en el test. `docs/` y el proyecto de Claude vuelven a tener la misma versión.
+- **Prefijos de ID:** `f- r- pl- n- s- m- ct- d- z- rf- t- i- lam- caso-`. Cada esquema exige el suyo.
+- **Zona:** `{ id, nombre, vista: anterior | posterior }`, sin `meta` (es una región de dibujo, no una afirmación clínica).
+- **Lámina:** de `lamina` solo se valida el formato del ID; las láminas son componentes, no datos. Puede ser `null`.
+- **`pruebaFuerza`** puede ser `null` mientras no exista el test.
+- **Cifras:** sensibilidad y especificidad como proporción 0–1; LR mayores que 0.
+- **Archivos:** un nervio por archivo en `nervios/`; `condiciones/` y `casos/` contienen listas. Cualquier otro JSON en `data/` es un error.
+- **Esquemas estrictos:** un campo que no está en el modelo es un error (evita datos «colados», como cifras dentro de un test).
+- **Fuentes iniciales:** `f-stewart-4`, `f-brazis-8`, `f-kendall-5`, `f-netter-7`, `f-grays-42`, `f-cleland-3`. Los artículos se añaden con su DOI cuando se usen.
