@@ -1610,5 +1610,291 @@
       "revision": "revisado",
       "nota": null
     }
+  },
+  {
+    "id": "t-retraccion-escapula",
+    "nombre": {
+      "es": "Aducción y elevación resistidas de la escápula",
+      "ca": "Adducció i elevació resistides de l'escàpula",
+      "en": "Resisted scapular adduction and elevation"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "En prono, con la mano apoyada en la zona lumbar. Se pide acercar y elevar la escápula hacia la columna y se resiste empujando el borde medial hacia abajo y hacia fuera.",
+      "ca": "En pron, amb la mà recolzada a la zona lumbar. Es demana apropar i elevar l'escàpula cap a la columna i es resisteix empenyent la vora medial cap avall i cap enfora.",
+      "en": "Prone, with the hand resting on the lower back. Ask the person to draw the scapula up towards the spine and resist by pushing the medial border down and out."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (romboides).",
+      "ca": "Feblesa respecte al costat sa (romboides).",
+      "en": "Weakness compared with the other side (rhomboids)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-escapula-alada",
+    "nombre": {
+      "es": "Empuje contra la pared",
+      "ca": "Empenta contra la paret",
+      "en": "Wall push-up"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "De pie frente a una pared, hombros a 90° de flexión y codos extendidos. Empuja la pared con las manos mientras se observa la escápula desde detrás.",
+      "ca": "Dret davant d'una paret, espatlles a 90° de flexió i colzes estesos. Empeny la paret amb les mans mentre s'observa l'escàpula des del darrere.",
+      "en": "Standing facing a wall, shoulders at 90° of flexion and elbows extended. The person pushes against the wall while the scapula is watched from behind."
+    },
+    "positivo": {
+      "es": "El borde medial y el ángulo inferior se separan del tórax: escápula alada medial (serrato anterior).",
+      "ca": "La vora medial i l'angle inferior se separen del tòrax: escàpula alada medial (serrat anterior).",
+      "en": "The medial border and inferior angle lift off the chest: medial scapular winging (serratus anterior)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-abduccion-plano-escapula",
+    "nombre": {
+      "es": "Abducción resistida en el plano de la escápula",
+      "ca": "Abducció resistida en el pla de l'escàpula",
+      "en": "Resisted abduction in the scapular plane"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Brazo elevado en el plano de la escápula (unos 30° por delante del plano frontal), codo extendido y pulgar hacia arriba. Se resiste empujando el brazo hacia abajo.",
+      "ca": "Braç elevat en el pla de l'escàpula (uns 30° per davant del pla frontal), colze estès i polze cap amunt. Es resisteix empenyent el braç cap avall.",
+      "en": "Arm raised in the scapular plane (about 30° in front of the frontal plane), elbow extended and thumb up. Resist by pushing the arm down."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (supraespinoso).",
+      "ca": "Feblesa respecte al costat sa (supraespinós).",
+      "en": "Weakness compared with the other side (supraspinatus)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall explora el supraespinoso junto con el deltoides; la posición en el plano de la escápula con el pulgar hacia arriba sigue la descripción habitual en la clínica, no una página concreta de Kendall."
+    }
+  },
+  {
+    "id": "t-lift-off",
+    "nombre": {
+      "es": "Lift-off (Gerber)",
+      "ca": "Lift-off (Gerber)",
+      "en": "Lift-off test (Gerber)"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "Dorso de la mano apoyado en la zona lumbar. Se pide separar la mano de la espalda y mantenerla separada contra resistencia.",
+      "ca": "Dors de la mà recolzat a la zona lumbar. Es demana separar la mà de l'esquena i mantenir-la separada contra resistència.",
+      "en": "Back of the hand resting on the lower back. Ask the person to lift the hand off the back and hold it there against resistance."
+    },
+    "positivo": {
+      "es": "No puede separar la mano o no la mantiene (subescapular).",
+      "ca": "No pot separar la mà o no la manté (subescapular).",
+      "en": "Cannot lift the hand off or cannot hold it (subscapularis)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-aduccion-horizontal-hombro",
+    "nombre": {
+      "es": "Aducción horizontal resistida del hombro",
+      "ca": "Adducció horitzontal resistida de l'espatlla",
+      "en": "Resisted horizontal shoulder adduction"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "En supino, hombro a 90° de flexión y codo extendido. Se pide llevar el brazo hacia la línea media y se resiste empujándolo hacia fuera.",
+      "ca": "En supí, espatlla a 90° de flexió i colze estès. Es demana portar el braç cap a la línia mitjana i es resisteix empenyent-lo cap enfora.",
+      "en": "Supine, shoulder at 90° of flexion and elbow extended. Ask the person to bring the arm towards the midline and resist by pushing it outwards."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (pectoral mayor, porción clavicular).",
+      "ca": "Feblesa respecte al costat sa (pectoral major, porció clavicular).",
+      "en": "Weakness compared with the other side (pectoralis major, clavicular head)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-aduccion-oblicua-hombro",
+    "nombre": {
+      "es": "Aducción oblicua resistida del hombro",
+      "ca": "Adducció obliqua resistida de l'espatlla",
+      "en": "Resisted oblique shoulder adduction"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "En supino, hombro en flexión con algo de abducción y codo extendido. Se pide llevar el brazo en diagonal hacia la cadera contraria y se resiste.",
+      "ca": "En supí, espatlla en flexió amb una mica d'abducció i colze estès. Es demana portar el braç en diagonal cap al maluc contrari i es resisteix.",
+      "en": "Supine, shoulder flexed and slightly abducted, elbow extended. Ask the person to bring the arm diagonally towards the opposite hip and resist."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (pectoral mayor, porción esternocostal).",
+      "ca": "Feblesa respecte al costat sa (pectoral major, porció esternocostal).",
+      "en": "Weakness compared with the other side (pectoralis major, sternocostal head)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-extension-aduccion-hombro",
+    "nombre": {
+      "es": "Extensión y aducción resistidas del hombro",
+      "ca": "Extensió i adducció resistides de l'espatlla",
+      "en": "Resisted shoulder extension and adduction"
+    },
+    "tipo": "fuerza",
+    "procedimiento": {
+      "es": "En prono, brazo junto al cuerpo en rotación interna. Se pide llevar el brazo hacia atrás y hacia el cuerpo y se resiste.",
+      "ca": "En pron, braç al costat del cos en rotació interna. Es demana portar el braç cap enrere i cap al cos i es resisteix.",
+      "en": "Prone, arm by the side in internal rotation. Ask the person to move the arm backwards and in towards the body and resist."
+    },
+    "positivo": {
+      "es": "Debilidad frente al lado sano (dorsal ancho y redondo mayor).",
+      "ca": "Feblesa respecte al costat sa (dorsal ample i rodó major).",
+      "en": "Weakness compared with the other side (latissimus dorsi and teres major)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-kendall-5"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-spurling",
+    "nombre": {
+      "es": "Test de Spurling",
+      "ca": "Test de Spurling",
+      "en": "Spurling test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Sentado. Se inclina el cuello hacia el lado de los síntomas y se aplica una compresión suave desde la cabeza hacia abajo.",
+      "ca": "Assegut. S'inclina el coll cap al costat dels símptomes i s'aplica una compressió suau des del cap cap avall.",
+      "en": "Seated. Side-bend the neck towards the symptomatic side and apply gentle downward pressure through the head."
+    },
+    "positivo": {
+      "es": "Reproduce el dolor o las parestesias en el brazo (no basta el dolor cervical).",
+      "ca": "Reprodueix el dolor o les parestèsies al braç (no n'hi ha prou amb el dolor cervical).",
+      "en": "Reproduces arm pain or paraesthesia (neck pain alone does not count)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-distraccion-cervical",
+    "nombre": {
+      "es": "Test de distracción cervical",
+      "ca": "Test de distracció cervical",
+      "en": "Cervical distraction test"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "En supino. Se sujeta la cabeza por el occipucio y la mandíbula y se tracciona suavemente hacia craneal.",
+      "ca": "En supí. Se subjecta el cap per l'occípit i la mandíbula i es tracciona suaument cap a cranial.",
+      "en": "Supine. Hold the head at the occiput and chin and apply gentle traction cranially."
+    },
+    "positivo": {
+      "es": "Los síntomas del brazo disminuyen o desaparecen.",
+      "ca": "Els símptomes del braç disminueixen o desapareixen.",
+      "en": "Arm symptoms decrease or disappear."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-ultt-a",
+    "nombre": {
+      "es": "ULTT A (sesgo mediano)",
+      "ca": "ULTT A (biaix del mitjà)",
+      "en": "ULTT A (median bias)"
+    },
+    "tipo": "neurodinamico",
+    "procedimiento": {
+      "es": "En supino, en este orden: depresión de la escápula, abducción del hombro, supinación con extensión de muñeca y dedos, rotación externa del hombro, extensión del codo y, por último, inclinación cervical hacia el lado contrario y hacia el mismo lado.",
+      "ca": "En supí, en aquest ordre: depressió de l'escàpula, abducció de l'espatlla, supinació amb extensió de canell i dits, rotació externa de l'espatlla, extensió del colze i, finalment, inclinació cervical cap al costat contrari i cap al mateix costat.",
+      "en": "Supine, in this order: scapular depression, shoulder abduction, supination with wrist and finger extension, shoulder external rotation, elbow extension and finally cervical side-bending away from and towards the tested side."
+    },
+    "positivo": {
+      "es": "Reproduce los síntomas; o la extensión de codo difiere más de 10° del otro lado; o la inclinación cervical hacia el lado contrario los aumenta y hacia el mismo lado los alivia.",
+      "ca": "Reprodueix els símptomes; o l'extensió de colze difereix més de 10° de l'altre costat; o la inclinació cervical cap al costat contrari els augmenta i cap al mateix costat els alleuja.",
+      "en": "Reproduces the symptoms; or elbow extension differs by more than 10° from the other side; or side-bending away increases and towards relieves the symptoms."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "t-roos",
+    "nombre": {
+      "es": "Test de Roos (EAST)",
+      "ca": "Test de Roos (EAST)",
+      "en": "Roos test (EAST)"
+    },
+    "tipo": "provocacion",
+    "procedimiento": {
+      "es": "Brazos en abducción de 90° y rotación externa, codos a 90°. Abre y cierra las manos despacio durante 3 minutos.",
+      "ca": "Braços en abducció de 90° i rotació externa, colzes a 90°. Obre i tanca les mans a poc a poc durant 3 minuts.",
+      "en": "Arms abducted to 90° and externally rotated, elbows at 90°. The person slowly opens and closes the hands for 3 minutes."
+    },
+    "positivo": {
+      "es": "Reproduce los síntomas o no puede mantener la posición los 3 minutos.",
+      "ca": "Reprodueix els símptomes o no pot mantenir la posició els 3 minuts.",
+      "en": "Reproduces the symptoms or the position cannot be held for 3 minutes."
+    },
+    "meta": {
+      "fuentes": [
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
   }
 ]

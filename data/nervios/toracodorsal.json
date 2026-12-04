@@ -1,0 +1,53 @@
+{
+  "id": "n-toracodorsal",
+  "nombre": {
+    "es": "Nervio toracodorsal",
+    "ca": "Nervi toracodorsal",
+    "en": "Thoracodorsal nerve"
+  },
+  "origen": [
+    "pl-cordon-posterior"
+  ],
+  "raices": [
+    "r-c6",
+    "r-c7",
+    "r-c8"
+  ],
+  "segmentos": [
+    {
+      "id": "s-toracodorsal",
+      "padre": null,
+      "nombre": {
+        "es": "N. toracodorsal",
+        "ca": "N. toracodorsal",
+        "en": "Thoracodorsal nerve"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Sale del cordón posterior entre los dos subescapulares, baja por la pared posterior de la axila junto a la arteria toracodorsal y entra en la cara profunda del dorsal ancho.",
+    "ca": "Surt del fascicle posterior entre els dos subescapulars, baixa per la paret posterior de l'aixella al costat de l'artèria toracodorsal i entra a la cara profunda del dorsal ample.",
+    "en": "It arises from the posterior cord between the two subscapular nerves, descends on the posterior wall of the axilla with the thoracodorsal artery and enters the deep surface of latissimus dorsi."
+  },
+  "signoClave": {
+    "es": "Extensión y aducción del hombro débiles; el dorsal ancho no se contrae al toser.",
+    "ca": "Extensió i adducció de l'espatlla febles; el dorsal ample no es contreu en tossir.",
+    "en": "Weak shoulder extension and adduction; latissimus dorsi does not contract on coughing."
+  },
+  "variantes": {
+    "es": "Se usa como nervio donante en transferencias nerviosas; puede lesionarse en la cirugía axilar.",
+    "ca": "S'utilitza com a nervi donant en transferències nervioses; es pot lesionar en la cirurgia axil·lar.",
+    "en": "It is used as a donor nerve in nerve transfers; it can be injured in axillary surgery."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

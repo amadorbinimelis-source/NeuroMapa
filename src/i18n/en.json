@@ -48,6 +48,8 @@
     "alejar": "Zoom out",
     "encuadrar": "Fit to screen",
     "niveles": {
+      "cuello": "Neck",
+      "hombro": "Shoulder",
       "axila": "Axilla",
       "brazo": "Arm",
       "codo": "Elbow",

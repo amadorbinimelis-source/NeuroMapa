@@ -1,0 +1,839 @@
+[
+  {
+    "id": "i-radiculopatia-c5",
+    "nombre": {
+      "es": "Radiculopatía C5",
+      "ca": "Radiculopatia C5",
+      "en": "C5 radiculopathy"
+    },
+    "nombreCorto": {
+      "es": "C5",
+      "ca": "C5",
+      "en": "C5"
+    },
+    "tipo": "radiculopatia",
+    "lugar": {
+      "raiz": "r-c5"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión de la raíz C5 en el agujero de conjunción C4–C5, por hernia discal u osteofitos.",
+      "ca": "Compressió de l'arrel C5 al forat de conjunció C4–C5, per hèrnia discal o osteòfits.",
+      "en": "Compression of the C5 root in the C4–C5 foramen by disc herniation or osteophytes."
+    },
+    "clinica": [
+      {
+        "es": "Dolor cervical que baja al hombro y a la cara lateral del brazo",
+        "ca": "Dolor cervical que baixa a l'espatlla i a la cara lateral del braç",
+        "en": "Neck pain spreading to the shoulder and lateral arm"
+      },
+      {
+        "es": "Debilidad para separar el brazo y rotarlo hacia fuera",
+        "ca": "Feblesa per separar el braç i rotar-lo cap enfora",
+        "en": "Weakness lifting the arm out to the side and rotating it outwards"
+      },
+      {
+        "es": "Reflejo bicipital disminuido",
+        "ca": "Reflex bicipital disminuït",
+        "en": "Reduced biceps reflex"
+      },
+      {
+        "es": "Hipoestesia en la cara lateral del brazo",
+        "ca": "Hipoestèsia a la cara lateral del braç",
+        "en": "Numbness on the lateral arm"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abduccion-hombro-90",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-rotacion-externa-hombro",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-bicipital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-spurling",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-espacio-cuadrilatero",
+      "i-axilar-luxacion-anterior",
+      "i-plexopatia-tronco-superior"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente a una lesión del axilar: aquí fallan a la vez músculos de varios nervios (deltoides, supraespinoso, bíceps) y el dolor sale del cuello. Si también falla el romboides, la lesión está en la raíz y no en el tronco superior.",
+      "ca": "Davant d'una lesió de l'axil·lar: aquí fallen alhora músculs de diversos nervis (deltoide, supraespinós, bíceps) i el dolor surt del coll. Si també falla el romboide, la lesió és a l'arrel i no al tronc superior.",
+      "en": "Versus an axillary nerve lesion: here muscles of several nerves fail together (deltoid, supraspinatus, biceps) and the pain comes from the neck. If the rhomboids are also weak, the lesion is at the root, not the upper trunk."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8",
+        "f-stewart-4",
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-radiculopatia-c6",
+    "nombre": {
+      "es": "Radiculopatía C6",
+      "ca": "Radiculopatia C6",
+      "en": "C6 radiculopathy"
+    },
+    "nombreCorto": {
+      "es": "C6",
+      "ca": "C6",
+      "en": "C6"
+    },
+    "tipo": "radiculopatia",
+    "lugar": {
+      "raiz": "r-c6"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión de la raíz C6 en el agujero de conjunción C5–C6, por hernia discal u osteofitos.",
+      "ca": "Compressió de l'arrel C6 al forat de conjunció C5–C6, per hèrnia discal o osteòfits.",
+      "en": "Compression of the C6 root in the C5–C6 foramen by disc herniation or osteophytes."
+    },
+    "clinica": [
+      {
+        "es": "Dolor cervical que baja por la cara lateral del antebrazo hasta el pulgar",
+        "ca": "Dolor cervical que baixa per la cara lateral de l'avantbraç fins al polze",
+        "en": "Neck pain spreading down the lateral forearm to the thumb"
+      },
+      {
+        "es": "Parestesias en el pulgar y el índice",
+        "ca": "Parestèsies al polze i l'índex",
+        "en": "Pins and needles in the thumb and index finger"
+      },
+      {
+        "es": "Debilidad para doblar el codo y levantar la muñeca",
+        "ca": "Feblesa per doblegar el colze i aixecar el canell",
+        "en": "Weakness bending the elbow and lifting the wrist"
+      },
+      {
+        "es": "Reflejos bicipital y estilorradial disminuidos",
+        "ca": "Reflexos bicipital i estiloradial disminuïts",
+        "en": "Reduced biceps and brachioradialis reflexes"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-flexion-codo-supinacion",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-extension-muneca",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-bicipital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-estilorradial",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-spurling",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-distraccion-cervical",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-ultt-a",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-carpiano",
+      "i-musculocutaneo-axila",
+      "i-radiculopatia-c5"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente al túnel carpiano: en la C6 hay dolor cervical, debilidad del bíceps y de los extensores de la muñeca y reflejos alterados, y la eminencia tenar (C8–T1) está sana. En el túnel carpiano los reflejos son normales y los síntomas se reproducen en la muñeca (Phalen, Tinel).",
+      "ca": "Davant del túnel carpià: en la C6 hi ha dolor cervical, feblesa del bíceps i dels extensors del canell i reflexos alterats, i l'eminència tenar (C8–T1) està sana. En el túnel carpià els reflexos són normals i els símptomes es reprodueixen al canell (Phalen, Tinel).",
+      "en": "Versus carpal tunnel: in C6 there is neck pain, weak biceps and wrist extensors and altered reflexes, while the thenar eminence (C8–T1) is spared. In carpal tunnel the reflexes are normal and symptoms are reproduced at the wrist (Phalen, Tinel)."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8",
+        "f-stewart-4",
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-radiculopatia-c7",
+    "nombre": {
+      "es": "Radiculopatía C7",
+      "ca": "Radiculopatia C7",
+      "en": "C7 radiculopathy"
+    },
+    "nombreCorto": {
+      "es": "C7",
+      "ca": "C7",
+      "en": "C7"
+    },
+    "tipo": "radiculopatia",
+    "lugar": {
+      "raiz": "r-c7"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión de la raíz C7 en el agujero de conjunción C6–C7, por hernia discal u osteofitos.",
+      "ca": "Compressió de l'arrel C7 al forat de conjunció C6–C7, per hèrnia discal o osteòfits.",
+      "en": "Compression of the C7 root in the C6–C7 foramen by disc herniation or osteophytes."
+    },
+    "clinica": [
+      {
+        "es": "Dolor que baja por la cara posterior del brazo y del antebrazo hasta el dedo medio",
+        "ca": "Dolor que baixa per la cara posterior del braç i de l'avantbraç fins al dit del mig",
+        "en": "Pain down the back of the arm and forearm to the middle finger"
+      },
+      {
+        "es": "Parestesias en el dedo medio",
+        "ca": "Parestèsies al dit del mig",
+        "en": "Pins and needles in the middle finger"
+      },
+      {
+        "es": "Debilidad para estirar el codo, la muñeca y los dedos, y para la pronación",
+        "ca": "Feblesa per estirar el colze, el canell i els dits, i per a la pronació",
+        "en": "Weakness straightening the elbow, wrist and fingers, and in pronation"
+      },
+      {
+        "es": "Reflejo tricipital disminuido",
+        "ca": "Reflex tricipital disminuït",
+        "en": "Reduced triceps reflex"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-extension-codo",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-tricipital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-pronacion-resistida",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-extension-aduccion-hombro",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-spurling",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-ultt-a",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-radial-axila",
+      "i-radial-surco-espiral",
+      "i-sindrome-pronador"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente a una lesión del radial: en la C7 también fallan el pronador redondo y el flexor radial del carpo (mediano) y a menudo el dorsal ancho, y el braquiorradial (C5–C6) suele estar respetado.",
+      "ca": "Davant d'una lesió del radial: en la C7 també fallen el pronador rodó i el flexor radial del carp (mitjà) i sovint el dorsal ample, i el braquioradial (C5–C6) sol estar respectat.",
+      "en": "Versus a radial nerve lesion: in C7 pronator teres and flexor carpi radialis (median) and often latissimus dorsi are also weak, while brachioradialis (C5–C6) is usually spared."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8",
+        "f-stewart-4",
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-radiculopatia-c8",
+    "nombre": {
+      "es": "Radiculopatía C8",
+      "ca": "Radiculopatia C8",
+      "en": "C8 radiculopathy"
+    },
+    "nombreCorto": {
+      "es": "C8",
+      "ca": "C8",
+      "en": "C8"
+    },
+    "tipo": "radiculopatia",
+    "lugar": {
+      "raiz": "r-c8"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión de la raíz C8 en el agujero de conjunción C7–T1, por hernia discal u osteofitos.",
+      "ca": "Compressió de l'arrel C8 al forat de conjunció C7–T1, per hèrnia discal o osteòfits.",
+      "en": "Compression of the C8 root in the C7–T1 foramen by disc herniation or osteophytes."
+    },
+    "clinica": [
+      {
+        "es": "Dolor que baja por el borde cubital del antebrazo hasta el anular y el meñique",
+        "ca": "Dolor que baixa per la vora cubital de l'avantbraç fins a l'anular i el dit petit",
+        "en": "Pain down the ulnar border of the forearm to the ring and little fingers"
+      },
+      {
+        "es": "Parestesias en el anular y el meñique",
+        "ca": "Parestèsies a l'anular i el dit petit",
+        "en": "Pins and needles in the ring and little fingers"
+      },
+      {
+        "es": "Debilidad para agarrar y en los movimientos finos de la mano",
+        "ca": "Feblesa per agafar i en els moviments fins de la mà",
+        "en": "Weak grip and clumsy fine hand movements"
+      },
+      {
+        "es": "Reflejos bicipital, estilorradial y tricipital normales",
+        "ca": "Reflexos bicipital, estiloradial i tricipital normals",
+        "en": "Normal biceps, brachioradialis and triceps reflexes"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-fuerza-flp-fcp-indice",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-abduccion-menique",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-cross-finger",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-spurling",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-cubital",
+      "i-guyon-zona-1",
+      "i-plexopatia-tronco-inferior"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente al túnel cubital: en la C8 también fallan músculos de la mano que no son del cubital, como el flexor largo del pulgar y el extensor propio del índice, y la hipoestesia sube por el borde cubital del antebrazo, que en el túnel cubital está sano.",
+      "ca": "Davant del túnel cubital: en la C8 també fallen músculs de la mà que no són del cubital, com el flexor llarg del polze i l'extensor propi de l'índex, i la hipoestèsia puja per la vora cubital de l'avantbraç, que en el túnel cubital està sana.",
+      "en": "Versus cubital tunnel: in C8 non-ulnar hand muscles such as flexor pollicis longus and extensor indicis are also weak, and the numbness extends up the ulnar border of the forearm, which is spared in cubital tunnel."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8",
+        "f-stewart-4",
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-radiculopatia-t1",
+    "nombre": {
+      "es": "Radiculopatía T1",
+      "ca": "Radiculopatia T1",
+      "en": "T1 radiculopathy"
+    },
+    "nombreCorto": {
+      "es": "T1",
+      "ca": "T1",
+      "en": "T1"
+    },
+    "tipo": "radiculopatia",
+    "lugar": {
+      "raiz": "r-t1"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión de la raíz T1 en el agujero de conjunción T1–T2. Es rara de forma aislada.",
+      "ca": "Compressió de l'arrel T1 al forat de conjunció T1–T2. És rara de manera aïllada.",
+      "en": "Compression of the T1 root in the T1–T2 foramen. It is rare in isolation."
+    },
+    "clinica": [
+      {
+        "es": "Dolor y parestesias en la cara medial del brazo y del antebrazo",
+        "ca": "Dolor i parestèsies a la cara medial del braç i de l'avantbraç",
+        "en": "Pain and pins and needles on the medial arm and forearm"
+      },
+      {
+        "es": "Debilidad de los músculos pequeños de la mano (separar el pulgar, abrir y cerrar los dedos)",
+        "ca": "Feblesa dels músculs petits de la mà (separar el polze, obrir i tancar els dits)",
+        "en": "Weak small hand muscles (moving the thumb away from the palm, spreading and closing the fingers)"
+      },
+      {
+        "es": "Puede haber párpado caído y pupila pequeña en el mismo lado (síndrome de Horner)",
+        "ca": "Hi pot haver parpella caiguda i pupil·la petita al mateix costat (síndrome de Horner)",
+        "en": "There may be a drooping eyelid and small pupil on the same side (Horner syndrome)"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abduccion-palmar-pulgar",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-cross-finger",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-desfiladero-toracico-neurogeno",
+      "i-tunel-carpiano",
+      "i-plexopatia-tronco-inferior"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Ante debilidad de la musculatura intrínseca con hipoestesia en la cara medial del brazo, piensa también en el desfiladero torácico neurógeno y en un tumor del vértice pulmonar (Pancoast), sobre todo si hay Horner.",
+      "ca": "Davant de feblesa de la musculatura intrínseca amb hipoestèsia a la cara medial del braç, pensa també en el congost toràcic neurogen i en un tumor de l'àpex pulmonar (Pancoast), sobretot si hi ha Horner.",
+      "en": "With intrinsic hand weakness and numbness on the medial arm, also consider neurogenic thoracic outlet syndrome and a lung apex tumour (Pancoast), especially if there is Horner syndrome."
+    },
+    "meta": {
+      "fuentes": [
+        "f-brazis-8",
+        "f-stewart-4",
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": null
+    }
+  },
+  {
+    "id": "i-plexopatia-tronco-superior",
+    "nombre": {
+      "es": "Plexopatía de tronco superior (Erb-Duchenne)",
+      "ca": "Plexopatia de tronc superior (Erb-Duchenne)",
+      "en": "Upper trunk plexopathy (Erb-Duchenne)"
+    },
+    "nombreCorto": {
+      "es": "Erb",
+      "ca": "Erb",
+      "en": "Erb"
+    },
+    "tipo": "plexopatia",
+    "lugar": {
+      "plexo": "pl-tronco-superior"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Tracción que separa bruscamente el cuello del hombro (caídas en moto, parto con distocia de hombros). También por compresión o por neuralgia amiotrófica.",
+      "ca": "Tracció que separa bruscament el coll de l'espatlla (caigudes amb moto, part amb distòcia d'espatlles). També per compressió o per neuràlgia amiotròfica.",
+      "en": "Traction that suddenly pulls the neck away from the shoulder (motorbike falls, birth with shoulder dystocia). Also compression or neuralgic amyotrophy."
+    },
+    "clinica": [
+      {
+        "es": "Brazo colgando pegado al cuerpo, rotado hacia dentro, con el codo estirado y la palma hacia atrás («propina del camarero»)",
+        "ca": "Braç penjant enganxat al cos, rotat cap endins, amb el colze estirat i el palmell cap enrere («propina del cambrer»)",
+        "en": "Arm hanging by the side, turned in, with the elbow straight and the palm facing backwards (\"waiter's tip\")"
+      },
+      {
+        "es": "No puede separar el brazo, rotarlo hacia fuera ni doblar el codo",
+        "ca": "No pot separar el braç, rotar-lo cap enfora ni doblegar el colze",
+        "en": "Cannot lift the arm out to the side, rotate it outwards or bend the elbow"
+      },
+      {
+        "es": "Reflejos bicipital y estilorradial disminuidos o ausentes",
+        "ca": "Reflexos bicipital i estiloradial disminuïts o absents",
+        "en": "Reduced or absent biceps and brachioradialis reflexes"
+      },
+      {
+        "es": "Hipoestesia en la cara lateral del brazo y del antebrazo",
+        "ca": "Hipoestèsia a la cara lateral del braç i de l'avantbraç",
+        "en": "Numbness on the lateral arm and forearm"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abduccion-hombro-90",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-rotacion-externa-hombro",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-flexion-codo-supinacion",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-reflejo-bicipital",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-retraccion-escapula",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-escapula-alada",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-radiculopatia-c5",
+      "i-radiculopatia-c6",
+      "i-axilar-luxacion-anterior"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente a la avulsión de las raíces C5–C6: si el romboides y el serrato anterior funcionan, la lesión está en el tronco, porque sus nervios salen de las raíces antes de formarse el tronco. Si fallan, la lesión es más proximal.",
+      "ca": "Davant de l'avulsió de les arrels C5–C6: si el romboide i el serrat anterior funcionen, la lesió és al tronc, perquè els seus nervis surten de les arrels abans que es formi el tronc. Si fallen, la lesió és més proximal.",
+      "en": "Versus C5–C6 root avulsion: if the rhomboids and serratus anterior work, the lesion is in the trunk, because their nerves leave the roots before the trunk forms. If they fail, the lesion is more proximal."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4",
+        "f-brazis-8",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el serrato anterior también recibe C7 (n. torácico largo), así que en una avulsión C5–C6 puede quedar solo parcialmente débil."
+    }
+  },
+  {
+    "id": "i-plexopatia-tronco-inferior",
+    "nombre": {
+      "es": "Plexopatía de tronco inferior (Klumpke)",
+      "ca": "Plexopatia de tronc inferior (Klumpke)",
+      "en": "Lower trunk plexopathy (Klumpke)"
+    },
+    "nombreCorto": {
+      "es": "Klumpke",
+      "ca": "Klumpke",
+      "en": "Klumpke"
+    },
+    "tipo": "plexopatia",
+    "lugar": {
+      "plexo": "pl-tronco-inferior"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Tracción del brazo en abducción por encima de la cabeza (caída agarrándose a algo, parto con el brazo elevado). También infiltración por un tumor del vértice pulmonar (Pancoast).",
+      "ca": "Tracció del braç en abducció per sobre del cap (caiguda agafant-se a alguna cosa, part amb el braç elevat). També infiltració per un tumor de l'àpex pulmonar (Pancoast).",
+      "en": "Traction of the arm abducted above the head (a fall while grabbing something, birth with the arm raised). Also infiltration by a lung apex tumour (Pancoast)."
+    },
+    "clinica": [
+      {
+        "es": "Debilidad de todos los músculos pequeños de la mano y de los flexores largos de los dedos",
+        "ca": "Feblesa de tots els músculs petits de la mà i dels flexors llargs dels dits",
+        "en": "Weakness of all the small hand muscles and the long finger flexors"
+      },
+      {
+        "es": "Mano en garra",
+        "ca": "Mà en urpa",
+        "en": "Claw hand"
+      },
+      {
+        "es": "Hipoestesia en el borde cubital de la mano, el antebrazo y el brazo",
+        "ca": "Hipoestèsia a la vora cubital de la mà, l'avantbraç i el braç",
+        "en": "Numbness along the ulnar border of the hand, forearm and arm"
+      },
+      {
+        "es": "Párpado caído y pupila pequeña en el mismo lado (Horner) si se arranca la raíz T1",
+        "ca": "Parpella caiguda i pupil·la petita al mateix costat (Horner) si s'arrenca l'arrel T1",
+        "en": "Drooping eyelid and small pupil on the same side (Horner) if the T1 root is torn out"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-abduccion-menique",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-abduccion-palmar-pulgar",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-fuerza-flp-fcp-indice",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-cross-finger",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-radiculopatia-c8",
+      "i-radiculopatia-t1",
+      "i-tunel-cubital",
+      "i-desfiladero-toracico-neurogeno"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Frente a una lesión del cubital: aquí también falla la musculatura tenar (mediano) y la sensibilidad alterada sube por el antebrazo. Un Horner indica que la lesión es proximal, en la raíz T1 (avulsión), y no en el tronco.",
+      "ca": "Davant d'una lesió del cubital: aquí també falla la musculatura tenar (mitjà) i la sensibilitat alterada puja per l'avantbraç. Un Horner indica que la lesió és proximal, a l'arrel T1 (avulsió), i no al tronc.",
+      "en": "Versus an ulnar nerve lesion: here the thenar muscles (median) also fail and the sensory loss extends up the forearm. Horner syndrome means the lesion is proximal, at the T1 root (avulsion), not in the trunk."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4",
+        "f-brazis-8",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: la parálisis de Klumpke clásica suele ser una avulsión de las raíces C8–T1 más que una lesión del tronco inferior; se modela en el tronco inferior porque así lo pide la tarea, y el Horner se explica en la clínica."
+    }
+  },
+  {
+    "id": "i-desfiladero-toracico-neurogeno",
+    "nombre": {
+      "es": "Síndrome del desfiladero torácico neurógeno",
+      "ca": "Síndrome del congost toràcic neurogen",
+      "en": "Neurogenic thoracic outlet syndrome"
+    },
+    "nombreCorto": {
+      "es": "Desfiladero torácico",
+      "ca": "Congost toràcic",
+      "en": "Thoracic outlet"
+    },
+    "tipo": "atrapamiento",
+    "lugar": {
+      "plexo": "pl-tronco-inferior"
+    },
+    "preservaFrecuente": [],
+    "etiologia": {
+      "es": "Compresión del tronco inferior o de la rama anterior de T1 por una costilla cervical o por una banda fibrosa que va de la apófisis transversa de C7 a la primera costilla. La forma neurógena con déficit objetivo es rara.",
+      "ca": "Compressió del tronc inferior o de la branca anterior de T1 per una costella cervical o per una banda fibrosa que va de l'apòfisi transversa de C7 a la primera costella. La forma neurogena amb dèficit objectiu és rara.",
+      "en": "Compression of the lower trunk or the T1 anterior ramus by a cervical rib or a fibrous band from the C7 transverse process to the first rib. The neurogenic form with objective deficit is rare."
+    },
+    "clinica": [
+      {
+        "es": "Atrofia y debilidad de la mano, mayor en la eminencia tenar (abductor corto del pulgar) que en la hipotenar («mano de Gilliatt-Sumner»)",
+        "ca": "Atròfia i feblesa de la mà, més gran a l'eminència tenar (abductor curt del polze) que a la hipotenar («mà de Gilliatt-Sumner»)",
+        "en": "Hand wasting and weakness, worse in the thenar eminence (abductor pollicis brevis) than the hypothenar (\"Gilliatt-Sumner hand\")"
+      },
+      {
+        "es": "Dolor y parestesias en la cara medial del antebrazo y la mano",
+        "ca": "Dolor i parestèsies a la cara medial de l'avantbraç i la mà",
+        "en": "Pain and pins and needles on the medial forearm and hand"
+      },
+      {
+        "es": "Los síntomas aumentan con los brazos elevados",
+        "ca": "Els símptomes augmenten amb els braços elevats",
+        "en": "Symptoms worsen with the arms raised"
+      },
+      {
+        "es": "Empeora despacio, durante meses o años",
+        "ca": "Empitjora a poc a poc, durant mesos o anys",
+        "en": "Worsens slowly over months or years"
+      }
+    ],
+    "hallazgosClave": [
+      {
+        "test": "t-roos",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-ultt-a",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-abduccion-palmar-pulgar",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      },
+      {
+        "test": "t-abduccion-menique",
+        "sensibilidad": null,
+        "especificidad": null,
+        "LRpos": null,
+        "LRneg": null,
+        "fuente": null
+      }
+    ],
+    "diferencialCon": [
+      "i-tunel-carpiano",
+      "i-tunel-cubital",
+      "i-radiculopatia-c8",
+      "i-plexopatia-tronco-inferior"
+    ],
+    "lamina": null,
+    "prevalenciaRelativa": null,
+    "perla": {
+      "es": "Se confunde con el túnel carpiano por la atrofia tenar, pero aquí la sensibilidad alterada está en la cara medial del antebrazo y no en los dedos del mediano. Las pruebas de provocación como el Roos también son positivas en muchas personas sanas: por sí solas no localizan la lesión.",
+      "ca": "Es confon amb el túnel carpià per l'atròfia tenar, però aquí la sensibilitat alterada és a la cara medial de l'avantbraç i no als dits del mitjà. Les proves de provocació com el Roos també són positives en moltes persones sanes: per si soles no localitzen la lesió.",
+      "en": "It is mistaken for carpal tunnel because of the thenar wasting, but here the sensory change is on the medial forearm, not in the median-nerve fingers. Provocation tests such as Roos are also positive in many healthy people, so on their own they do not localise the lesion."
+    },
+    "meta": {
+      "fuentes": [
+        "f-stewart-4",
+        "f-brazis-8",
+        "f-cleland-3"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: el lugar es el mismo que el de Klumpke (tronco inferior), así que el motor calculará los mismos efectos. El predominio de T1 y de la eminencia tenar no se puede modelar; está en la clínica y la perla."
+    }
+  }
+]

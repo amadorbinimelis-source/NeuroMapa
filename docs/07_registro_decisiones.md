@@ -97,3 +97,15 @@
 
 ## 2026-12-04 · Revisión de datos (Fase 1)
 - Amador revisa en la app los datos de la Fase 1: los 133 sin nota «⚠ revisar» pasan de `borrador` a `revisado`. Los 53 con ⚠ siguen en `borrador` hasta repasar su duda uno a uno. Ninguno está `validado` (requiere contrastarlo con la fuente).
+
+## 2026-12-04 · Fase 2 · P2.1 Datos del plexo braquial
+- **Niveles nuevos:** `cuello` y `hombro`, delante de `axila`. `cuello`: tramo supraclavicular (dorsal de la escápula hasta el elevador de la escápula, subclavio); `hombro`: escápula (supraespinoso, infraespinoso, romboides). Pectorales, subescapulares, toracodorsal y serrato anterior van en `axila`. El axilar no cambia (su ⚠ sobre «hombro» sigue pendiente).
+- **9 nervios nuevos**, cada uno en su archivo y con un solo segmento (0–1000): dorsal de la escápula (`r-c5`), torácico largo (`r-c5`, `r-c6`, `r-c7`), supraescapular y subclavio (tronco superior), pectoral lateral (cordón lateral), pectoral medial (cordón medial), subescapular superior, subescapular inferior y toracodorsal (cordón posterior). El origen decide qué respeta una lesión de plexo (p. ej., Erb respeta romboides y serrato).
+- **Supraescapular:** un solo segmento; la escotadura supraescapular y la espinoglenoidea quedan como posiciones (supraespinoso en 450, infraespinoso en 800).
+- **13 músculos nuevos.** El pectoral mayor se divide en porción clavicular y esternocostal. Inervación doble: pectoral mayor esternocostal (pectoral lateral + medial), pectoral menor (medial + lateral por el asa pectoral) y subescapular (subescapular superior + inferior).
+- **Sin raíz C4 (ni C3):** el grafo se queda en C5–T1. El aporte de C3–C4 al elevador de la escápula, los romboides, el supraespinoso y el infraespinoso se anota en `meta.nota` con ⚠.
+- **Raíces de los músculos nuevos:** dentro de las raíces de su nervio; donde Kendall añade otra (p. ej., C7 en subescapular y redondo mayor), va en la nota con ⚠.
+- **Condiciones de raíz y plexo** en `data/condiciones/raices-plexo.json`: radiculopatías C5, C6, C7, C8 y T1; Erb (`pl-tronco-superior`); Klumpke y desfiladero torácico neurógeno (los dos en `pl-tronco-inferior`; la diferencia está en la clínica y la perla). Sin lámina, sin prevalencia y con Se, Sp y LR en `null`.
+- **Tests nuevos:** 7 de fuerza (retracción de escápula, empuje contra la pared, abducción en el plano de la escápula, lift-off, aducción horizontal, aducción oblicua, extensión-aducción) y 4 de provocación/neurodinámicos (Spurling, distracción cervical, ULTT A, Roos).
+- **Reflejos:** no se añade ninguno (el pectoral se descarta por su poco uso).
+- **Motor:** `efectos()` y `candidatas()` siguen solo con lesiones de segmento. Las de raíz y plexo se calcularán en una tarea aparte, antes de P2.2. Los tests de referencia del prototipo comprueban las 32 condiciones de segmento.

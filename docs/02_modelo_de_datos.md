@@ -12,7 +12,7 @@ El corazón de la app es un **grafo**. Todo es una entidad con ID estable, y las
   ```
   `revision` puede ser `borrador`, `revisado` o `validado`. Solo el autor marca `validado`.
 - **Posición a lo largo de un nervio (`pos`):** cada nervio tiene **una única escala de 0 a 1000**, de proximal a distal. Todos sus segmentos comparten esa escala: el segmento principal ocupa su tramo `desde`–`hasta` y cada rama ocupa el suyo, empezando en el punto del padre del que sale (`origenPos`). Ejemplo: el interóseo anterior sale del mediano en 478 y llega hasta 745; el FLP, inervado por él, está en 575. Una `pos` siempre se interpreta dentro del segmento al que va unida y debe caer en su tramo. Los mapas 2D usan `pos` para dibujar y el motor la usa para saber qué es distal a qué.
-- **Nivel (`nivel`):** toda `pos` va acompañada de `nivel` (`axila`, `brazo`, `codo`, `antebrazo`, `muneca`, `mano`). Es una etiqueta para mostrar y filtrar; el motor ordena solo por `pos`.
+- **Nivel (`nivel`):** toda `pos` va acompañada de `nivel` (`cuello`, `hombro`, `axila`, `brazo`, `codo`, `antebrazo`, `muneca`, `mano`). `cuello` y `hombro` son para los nervios que salen del plexo por encima de la axila (dorsal de la escápula, supraescapular…). Es una etiqueta para mostrar y filtrar; el motor ordena solo por `pos`.
 - **Cifras diagnósticas:** sensibilidad y especificidad como **proporción de 0 a 1** (0,85 = 85 %); LR+ y LR− mayores que 0.
 
 ## Entidades

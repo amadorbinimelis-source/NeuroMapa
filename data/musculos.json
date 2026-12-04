@@ -1710,5 +1710,539 @@
       "revision": "revisado",
       "nota": null
     }
+  },
+  {
+    "id": "m-elevador-escapula",
+    "nombre": {
+      "es": "Elevador de la escápula",
+      "ca": "Elevador de l'escàpula",
+      "en": "Levator scapulae"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-dorsal-escapula",
+        "pos": 350,
+        "nivel": "cuello"
+      }
+    ],
+    "accion": {
+      "es": "Eleva la escápula y la rota hacia abajo; inclina el cuello hacia su lado.",
+      "ca": "Eleva l'escàpula i la rota cap avall; inclina el coll cap al seu costat.",
+      "en": "Elevates the scapula and rotates it downwards; side-bends the neck."
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye también C4 (y C3, por ramas del plexo cervical); C4 no está en el grafo (solo C5–T1), así que no figura entre las raíces. No hay prueba de fuerza aislada: se explora junto con el trapecio superior."
+    }
+  },
+  {
+    "id": "m-romboides-menor",
+    "nombre": {
+      "es": "Romboides menor",
+      "ca": "Romboide menor",
+      "en": "Rhomboid minor"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-dorsal-escapula",
+        "pos": 650,
+        "nivel": "hombro"
+      }
+    ],
+    "accion": {
+      "es": "Retrae (aduce) y eleva la escápula y la rota hacia abajo.",
+      "ca": "Retrau (adueix) i eleva l'escàpula i la rota cap avall.",
+      "en": "Retracts (adducts) and elevates the scapula and rotates it downwards."
+    },
+    "pruebaFuerza": "t-retraccion-escapula",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo (solo C5–T1), así que no figura entre las raíces."
+    }
+  },
+  {
+    "id": "m-romboides-mayor",
+    "nombre": {
+      "es": "Romboides mayor",
+      "ca": "Romboide major",
+      "en": "Rhomboid major"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-dorsal-escapula",
+        "pos": 800,
+        "nivel": "hombro"
+      }
+    ],
+    "accion": {
+      "es": "Retrae (aduce) y eleva la escápula y la rota hacia abajo.",
+      "ca": "Retrau (adueix) i eleva l'escàpula i la rota cap avall.",
+      "en": "Retracts (adducts) and elevates the scapula and rotates it downwards."
+    },
+    "pruebaFuerza": "t-retraccion-escapula",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo (solo C5–T1), así que no figura entre las raíces."
+    }
+  },
+  {
+    "id": "m-serrato-anterior",
+    "nombre": {
+      "es": "Serrato anterior",
+      "ca": "Serrat anterior",
+      "en": "Serratus anterior"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-toracico-largo",
+        "pos": 600,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Lleva la escápula hacia delante (protracción), la rota hacia arriba y la mantiene pegada al tórax.",
+      "ca": "Porta l'escàpula cap endavant (protracció), la rota cap amunt i la manté enganxada al tòrax.",
+      "en": "Draws the scapula forwards (protraction), rotates it upwards and holds it against the chest wall."
+    },
+    "pruebaFuerza": "t-escapula-alada",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: algunas tablas añaden C8 como raíz menor; aquí se siguen las raíces del n. torácico largo (C5–C7). Pesos por confirmar en Kendall."
+    }
+  },
+  {
+    "id": "m-supraespinoso",
+    "nombre": {
+      "es": "Supraespinoso",
+      "ca": "Supraespinós",
+      "en": "Supraspinatus"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "secundaria"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-supraescapular",
+        "pos": 450,
+        "nivel": "hombro"
+      }
+    ],
+    "accion": {
+      "es": "Inicia la abducción del hombro y estabiliza la cabeza del húmero en la glena.",
+      "ca": "Inicia l'abducció de l'espatlla i estabilitza el cap de l'húmer a la glena.",
+      "en": "Initiates shoulder abduction and stabilises the humeral head in the glenoid."
+    },
+    "pruebaFuerza": "t-abduccion-plano-escapula",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo. C6 como secundaria, por confirmar."
+    }
+  },
+  {
+    "id": "m-infraespinoso",
+    "nombre": {
+      "es": "Infraespinoso",
+      "ca": "Infraespinós",
+      "en": "Infraspinatus"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "secundaria"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-supraescapular",
+        "pos": 800,
+        "nivel": "hombro"
+      }
+    ],
+    "accion": {
+      "es": "Rotación externa del hombro.",
+      "ca": "Rotació externa de l'espatlla.",
+      "en": "External rotation of the shoulder."
+    },
+    "pruebaFuerza": "t-rotacion-externa-hombro",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo. C6 como secundaria, por confirmar."
+    }
+  },
+  {
+    "id": "m-subclavio",
+    "nombre": {
+      "es": "Subclavio",
+      "ca": "Subclavi",
+      "en": "Subclavius"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-subclavio",
+        "pos": 800,
+        "nivel": "cuello"
+      }
+    ],
+    "accion": {
+      "es": "Desciende la clavícula y estabiliza la articulación esternoclavicular.",
+      "ca": "Fa descendir la clavícula i estabilitza l'articulació esternoclavicular.",
+      "en": "Depresses the clavicle and stabilises the sternoclavicular joint."
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "Nivel «cuello»: el nervio va por encima de la clavícula hasta llegar al músculo. Sin prueba de fuerza clínica."
+    }
+  },
+  {
+    "id": "m-pectoral-mayor-clavicular",
+    "nombre": {
+      "es": "Pectoral mayor (porción clavicular)",
+      "ca": "Pectoral major (porció clavicular)",
+      "en": "Pectoralis major (clavicular head)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "secundaria"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-pectoral-lateral",
+        "pos": 500,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Flexión y aducción horizontal del hombro.",
+      "ca": "Flexió i adducció horitzontal de l'espatlla.",
+      "en": "Shoulder flexion and horizontal adduction."
+    },
+    "pruebaFuerza": "t-aduccion-horizontal-hombro",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: pesos de raíz por confirmar en Kendall."
+    }
+  },
+  {
+    "id": "m-pectoral-mayor-esternocostal",
+    "nombre": {
+      "es": "Pectoral mayor (porción esternocostal)",
+      "ca": "Pectoral major (porció esternocostal)",
+      "en": "Pectoralis major (sternocostal head)"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "secundaria"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-pectoral-lateral",
+        "pos": 600,
+        "nivel": "axila"
+      },
+      {
+        "segmento": "s-pectoral-medial",
+        "pos": 700,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Aducción y rotación interna del hombro; extiende el hombro desde la flexión.",
+      "ca": "Adducció i rotació interna de l'espatlla; estén l'espatlla des de la flexió.",
+      "en": "Shoulder adduction and internal rotation; extends the shoulder from flexion."
+    },
+    "pruebaFuerza": "t-aduccion-oblicua-hombro",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: pesos de raíz por confirmar en Kendall. Inervación doble: la parte superior por el pectoral lateral y la inferior por el medial."
+    }
+  },
+  {
+    "id": "m-pectoral-menor",
+    "nombre": {
+      "es": "Pectoral menor",
+      "ca": "Pectoral menor",
+      "en": "Pectoralis minor"
+    },
+    "raices": [
+      {
+        "raiz": "r-c7",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-pectoral-medial",
+        "pos": 400,
+        "nivel": "axila"
+      },
+      {
+        "segmento": "s-pectoral-lateral",
+        "pos": 400,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Desciende y lleva hacia delante la escápula (bascula la coracoides hacia delante y abajo).",
+      "ca": "Fa descendir i porta cap endavant l'escàpula (bascula la coracoide cap endavant i avall).",
+      "en": "Depresses and protracts the scapula (tilts the coracoid forwards and down)."
+    },
+    "pruebaFuerza": null,
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Gray's da el pectoral medial (C8–T1) como nervio principal y fibras del lateral por el asa pectoral; Kendall incluye también C6–C7. Sin prueba de fuerza aislada."
+    }
+  },
+  {
+    "id": "m-subescapular",
+    "nombre": {
+      "es": "Subescapular",
+      "ca": "Subescapular",
+      "en": "Subscapularis"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-subescapular-superior",
+        "pos": 500,
+        "nivel": "axila"
+      },
+      {
+        "segmento": "s-subescapular-inferior",
+        "pos": 400,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Rotación interna del hombro; estabiliza la cabeza del húmero por delante.",
+      "ca": "Rotació interna de l'espatlla; estabilitza el cap de l'húmer per davant.",
+      "en": "Internal rotation of the shoulder; stabilises the humeral head anteriorly."
+    },
+    "pruebaFuerza": "t-lift-off",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye también C7; aquí se siguen las raíces de los nn. subescapulares (C5–C6)."
+    }
+  },
+  {
+    "id": "m-redondo-mayor",
+    "nombre": {
+      "es": "Redondo mayor",
+      "ca": "Rodó major",
+      "en": "Teres major"
+    },
+    "raices": [
+      {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c6",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-subescapular-inferior",
+        "pos": 700,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Extensión, aducción y rotación interna del hombro.",
+      "ca": "Extensió, adducció i rotació interna de l'espatlla.",
+      "en": "Shoulder extension, adduction and internal rotation."
+    },
+    "pruebaFuerza": "t-extension-aduccion-hombro",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: Kendall incluye también C7; aquí se siguen las raíces del n. subescapular inferior (C5–C6)."
+    }
+  },
+  {
+    "id": "m-dorsal-ancho",
+    "nombre": {
+      "es": "Dorsal ancho",
+      "ca": "Dorsal ample",
+      "en": "Latissimus dorsi"
+    },
+    "raices": [
+      {
+        "raiz": "r-c6",
+        "peso": "secundaria"
+      },
+      {
+        "raiz": "r-c7",
+        "peso": "principal"
+      },
+      {
+        "raiz": "r-c8",
+        "peso": "principal"
+      }
+    ],
+    "inervacion": [
+      {
+        "segmento": "s-toracodorsal",
+        "pos": 700,
+        "nivel": "axila"
+      }
+    ],
+    "accion": {
+      "es": "Extensión, aducción y rotación interna del hombro.",
+      "ca": "Extensió, adducció i rotació interna de l'espatlla.",
+      "en": "Shoulder extension, adduction and internal rotation."
+    },
+    "pruebaFuerza": "t-extension-aduccion-hombro",
+    "meta": {
+      "fuentes": [
+        "f-kendall-5",
+        "f-grays-42"
+      ],
+      "revision": "borrador",
+      "nota": "⚠ revisar: pesos de raíz por confirmar en Kendall (C6 como secundaria)."
+    }
   }
 ]

@@ -1,0 +1,52 @@
+{
+  "id": "n-supraescapular",
+  "nombre": {
+    "es": "Nervio supraescapular",
+    "ca": "Nervi supraescapular",
+    "en": "Suprascapular nerve"
+  },
+  "origen": [
+    "pl-tronco-superior"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6"
+  ],
+  "segmentos": [
+    {
+      "id": "s-supraescapular",
+      "padre": null,
+      "nombre": {
+        "es": "N. supraescapular",
+        "ca": "N. supraescapular",
+        "en": "Suprascapular nerve"
+      },
+      "tipo": "mixto",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Sale del tronco superior, cruza el triángulo posterior del cuello y entra en la fosa supraespinosa por la escotadura supraescapular, por debajo del ligamento transverso superior. Inerva el supraespinoso, rodea la espina de la escápula por la escotadura espinoglenoidea e inerva el infraespinoso. Da ramas articulares al hombro y a la articulación acromioclavicular, sin territorio cutáneo habitual.",
+    "ca": "Surt del tronc superior, creua el triangle posterior del coll i entra a la fossa supraespinosa per l'escotadura supraescapular, per sota del lligament transvers superior. Innerva el supraespinós, envolta l'espina de l'escàpula per l'escotadura espinoglenoidal i innerva l'infraespinós. Dona branques articulars a l'espatlla i a l'articulació acromioclavicular, sense territori cutani habitual.",
+    "en": "It arises from the upper trunk, crosses the posterior triangle of the neck and enters the supraspinous fossa through the suprascapular notch, below the superior transverse ligament. It supplies supraspinatus, winds around the spine of the scapula through the spinoglenoid notch and supplies infraspinatus. It gives articular branches to the shoulder and acromioclavicular joints, with no usual skin territory."
+  },
+  "signoClave": {
+    "es": "Abducción inicial y rotación externa débiles, con atrofia de las fosas supra e infraespinosa; la sensibilidad cutánea es normal.",
+    "ca": "Abducció inicial i rotació externa febles, amb atròfia de les fosses supra i infraespinosa; la sensibilitat cutània és normal.",
+    "en": "Weak initial abduction and external rotation, with wasting of the supra- and infraspinous fossae; skin sensation is normal."
+  },
+  "variantes": {
+    "es": "Puede recibir fibras de C4. A veces da una pequeña rama cutánea a la cara lateral del brazo. Si se comprime en la escotadura espinoglenoidea, solo se afecta el infraespinoso.",
+    "ca": "Pot rebre fibres de C4. A vegades dona una petita branca cutània a la cara lateral del braç. Si es comprimeix a l'escotadura espinoglenoidal, només s'afecta l'infraespinós.",
+    "en": "It may receive fibres from C4. It sometimes gives a small cutaneous branch to the lateral arm. If compressed at the spinoglenoid notch, only infraspinatus is affected."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}

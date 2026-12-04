@@ -1,0 +1,55 @@
+{
+  "id": "n-toracico-largo",
+  "nombre": {
+    "es": "Nervio torácico largo",
+    "ca": "Nervi toràcic llarg",
+    "en": "Long thoracic nerve"
+  },
+  "origen": [
+    "r-c5",
+    "r-c6",
+    "r-c7"
+  ],
+  "raices": [
+    "r-c5",
+    "r-c6",
+    "r-c7"
+  ],
+  "segmentos": [
+    {
+      "id": "s-toracico-largo",
+      "padre": null,
+      "nombre": {
+        "es": "N. torácico largo",
+        "ca": "N. toràcic llarg",
+        "en": "Long thoracic nerve"
+      },
+      "tipo": "motor",
+      "desde": 0,
+      "hasta": 1000
+    }
+  ],
+  "descripcion": {
+    "es": "Nace de la cara posterior de las raíces C5, C6 y C7. Las ramas de C5 y C6 atraviesan el escaleno medio. Baja por detrás del plexo y de la primera costilla y recorre la cara lateral del serrato anterior, en la pared medial de la axila, dando una rama a cada digitación.",
+    "ca": "Neix de la cara posterior de les arrels C5, C6 i C7. Les branques de C5 i C6 travessen l'escalè mitjà. Baixa per darrere del plexe i de la primera costella i recorre la cara lateral del serrat anterior, a la paret medial de l'aixella, donant una branca a cada digitació.",
+    "en": "It arises from the posterior aspect of the C5, C6 and C7 roots. The C5 and C6 branches pierce scalenus medius. It descends behind the plexus and the first rib and runs on the lateral surface of serratus anterior, on the medial wall of the axilla, giving a branch to each digitation."
+  },
+  "signoClave": {
+    "es": "Escápula alada medial: el borde medial y el ángulo inferior se separan del tórax al empujar contra la pared o al elevar el brazo.",
+    "ca": "Escàpula alada medial: la vora medial i l'angle inferior se separen del tòrax en empènyer contra la paret o en elevar el braç.",
+    "en": "Medial scapular winging: the medial border and inferior angle lift off the chest when pushing against a wall or raising the arm."
+  },
+  "variantes": {
+    "es": "La aportación de C7 puede faltar. Su largo trayecto superficial por la pared torácica lo expone a la tracción y a la compresión (mochilas, cirugía axilar).",
+    "ca": "L'aportació de C7 pot faltar. El seu llarg trajecte superficial per la paret toràcica l'exposa a la tracció i a la compressió (motxilles, cirurgia axil·lar).",
+    "en": "The C7 contribution may be absent. Its long superficial course on the chest wall exposes it to traction and compression (backpacks, axillary surgery)."
+  },
+  "meta": {
+    "fuentes": [
+      "f-grays-42",
+      "f-netter-7"
+    ],
+    "revision": "borrador",
+    "nota": null
+  }
+}
