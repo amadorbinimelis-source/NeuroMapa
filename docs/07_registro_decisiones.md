@@ -49,3 +49,12 @@
 - **Nombres de músculos** según 05 (p. ej., «flexor común profundo de los dedos»). Abreviaturas en castellano, salvo FCU, ECRL, ECRB y ECU.
 - **Sin cifras:** todas las Se, Sp, LR y `prevalenciaRelativa` en `null` hasta tener fuente con referencia concreta.
 - **Contenido clínico del prototipo:** se basa en los apuntes de los profesores de Amador y se mantiene tal cual; los ⚠ solo señalan discrepancias con los libros de referencia.
+
+## 2026-12-04 · Fase 1 · P1.3 Motor: efectos y candidatas
+- **efectos(condicion):** solo para lugar de tipo segmento. Afectado = todo lo que está en el segmento con pos ≥ la de la lesión, más las ramas que salen en ese punto o por debajo (enteras, con sus sub-ramas). Una lesión justo en el punto de un músculo o de una rama lo afecta (≥), como en el prototipo.
+- **En riesgo / a menudo preservado:** lo afectado que figura en `preservaFrecuente`; con `enRiesgoSinDeficit`, todo lo afectado. Con inervación doble y solo una rama lesionada, también «en riesgo» (⚠ revisar; hoy no hay ningún caso en data/).
+- **Preservado:** el resto de músculos y territorios del mismo nervio. Los de otros nervios no se muestran.
+- **Raíz y plexo:** efectos() avisa con un error de «Fase 2».
+- **Reflejos:** vacíos en lesiones de segmento, porque un reflejo solo indica su nervio. ⚠ Pendiente: enlazar cada reflejo a su músculo (bicipital → bíceps, estilorradial → braquiorradial, tricipital → tríceps).
+- **candidatas(músculo | territorio | zona):** condiciones de segmento situadas en el camino del nervio hasta su punto de inervación (pos ≤). Un test garantiza que es exactamente el inverso de efectos().
+- **Tests de referencia:** las 32 condiciones reproducen lo que mostraba el prototipo (generado con su propio motor). Única diferencia: la rama articular del axilar (decisión de P1.2).
