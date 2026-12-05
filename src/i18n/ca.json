@@ -524,5 +524,70 @@
       "nota": "Surt del que calcula el motor per a cada condició. Un múscul o reflex que una condició no esmenta compta com a normal en aquesta. La sensibilitat no es creua: una arrel dona un dermatoma i un nervi, el seu territori cutani."
     },
     "pie": "Eina educativa. Esquema simplificat del plexe braquial dret (C5–T1); hi ha variabilitat (plexe prefixat i postfixat, aportacions de C4 i T2). No substitueix l'exploració ni l'EMG."
+  },
+  "paciente": {
+    "pestanas": {
+      "aria": "Exploració del pacient virtual",
+      "fuerza": "Força",
+      "sensibilidad": "Sensibilitat",
+      "reflejos": "Reflexos",
+      "tests": "Tests"
+    },
+    "grupos": {
+      "escapula": "Escàpula",
+      "hombro": "Espatlla",
+      "codo": "Colze",
+      "munecaAntebrazo": "Avantbraç i canell",
+      "dedos": "Dits",
+      "pulgar": "Polze",
+      "intrinsecos": "Intrínsecs de la mà"
+    },
+    "estado": {
+      "normal": "Normal",
+      "debil": "Feble",
+      "alterada": "Alterada",
+      "disminuido": "Disminuït",
+      "positivo": "Positiu",
+      "negativo": "Negatiu",
+      "sinExplorar": "sense explorar"
+    },
+    "sensibilidad": {
+      "aria": "Mapa per marcar la sensibilitat del pacient virtual",
+      "ayuda": "Toca una zona: alterada → normal → sense explorar."
+    },
+    "quitar": "Treure {{que}}",
+    "tests": {
+      "relevantes": "Útils per a les primeres opcions",
+      "todos": "Tots els tests ({{n}})"
+    },
+    "ranking": {
+      "titulo": "Localitzacions compatibles ({{n}})",
+      "vacio": "Marca troballes al pacient virtual per veure les localitzacions compatibles.",
+      "ninguna": "Cap localització compatible explica el que has marcat.",
+      "primera": "1a · {{nombre}}",
+      "puntos": "{{n}} pt",
+      "explica": "Explica",
+      "contradice": "Contradiu",
+      "sinEvaluar": "Sense avaluar",
+      "posible": "(possible, ½)",
+      "pendientes": "Prediu {{n}} dèficits més sense explorar.",
+      "nivel": "Nivell compatible: {{nervio}} ({{n}} localitzacions)",
+      "mas": "Veure’n més",
+      "ver": {
+        "atlas": "Veure a l'Atles",
+        "raices": "Veure a Arrels i plexe"
+      }
+    },
+    "siguiente": {
+      "boton": "Què exploro ara?",
+      "esperaAlterado": "esperaria alteració",
+      "esperaPosible": "podria estar alterat",
+      "esperaNormal": "esperaria normal",
+      "test": "Si és positiu, dona suport a {{apoya}} enfront de {{frente}}. Amb el que has marcat, la resta de l'exploració no les separa.",
+      "ir": "Anar a marcar-ho",
+      "nada": "Amb el que has marcat no queda res que separi les primeres opcions."
+    },
+    "nuevoCaso": "Cas nou",
+    "pie": "Eina educativa: raonament sobre un pacient virtual. Les localitzacions compatibles surten de l'esquema anatòmic de l'app; no substitueixen l'exploració clínica, les proves complementàries ni el judici professional."
   }
 }

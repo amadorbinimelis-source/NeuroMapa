@@ -524,5 +524,70 @@
       "nota": "Comes from what the engine calculates for each condition. A muscle or reflex a condition does not mention counts as normal in it. Sensation is not cross-matched: a root gives a dermatome and a nerve gives its cutaneous territory."
     },
     "pie": "Educational tool. Simplified diagram of the right brachial plexus (C5–T1); there is variability (prefixed and postfixed plexus, C4 and T2 contributions). It does not replace examination or EMG."
+  },
+  "paciente": {
+    "pestanas": {
+      "aria": "Virtual patient examination",
+      "fuerza": "Strength",
+      "sensibilidad": "Sensation",
+      "reflejos": "Reflexes",
+      "tests": "Tests"
+    },
+    "grupos": {
+      "escapula": "Scapula",
+      "hombro": "Shoulder",
+      "codo": "Elbow",
+      "munecaAntebrazo": "Forearm and wrist",
+      "dedos": "Fingers",
+      "pulgar": "Thumb",
+      "intrinsecos": "Hand intrinsics"
+    },
+    "estado": {
+      "normal": "Normal",
+      "debil": "Weak",
+      "alterada": "Altered",
+      "disminuido": "Reduced",
+      "positivo": "Positive",
+      "negativo": "Negative",
+      "sinExplorar": "not examined"
+    },
+    "sensibilidad": {
+      "aria": "Map to mark the virtual patient’s sensation",
+      "ayuda": "Tap an area: altered → normal → not examined."
+    },
+    "quitar": "Remove {{que}}",
+    "tests": {
+      "relevantes": "Useful for the top options",
+      "todos": "All tests ({{n}})"
+    },
+    "ranking": {
+      "titulo": "Compatible locations ({{n}})",
+      "vacio": "Mark findings on the virtual patient to see the compatible locations.",
+      "ninguna": "No compatible location explains what you marked.",
+      "primera": "1st · {{nombre}}",
+      "puntos": "{{n}} pt",
+      "explica": "Explains",
+      "contradice": "Contradicts",
+      "sinEvaluar": "Not assessed",
+      "posible": "(possible, ½)",
+      "pendientes": "Predicts {{n}} more deficits not yet examined.",
+      "nivel": "Compatible level: {{nervio}} ({{n}} locations)",
+      "mas": "Show more",
+      "ver": {
+        "atlas": "View in the Atlas",
+        "raices": "View in Roots and plexus"
+      }
+    },
+    "siguiente": {
+      "boton": "What should I examine next?",
+      "esperaAlterado": "would expect it altered",
+      "esperaPosible": "could be altered",
+      "esperaNormal": "would expect it normal",
+      "test": "If positive, it supports {{apoya}} over {{frente}}. With what you marked, the rest of the examination does not separate them.",
+      "ir": "Go and mark it",
+      "nada": "With what you marked, nothing left separates the top options."
+    },
+    "nuevoCaso": "New case",
+    "pie": "Educational tool: reasoning about a virtual patient. Compatible locations come from the app’s anatomical scheme; they do not replace clinical examination, further tests or professional judgement."
   }
 }

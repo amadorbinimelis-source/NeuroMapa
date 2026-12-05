@@ -524,5 +524,70 @@
       "nota": "Sale de lo que calcula el motor para cada condición. Un músculo o reflejo que una condición no menciona cuenta como normal en ella. La sensibilidad no se cruza: una raíz da un dermatoma y un nervio, su territorio cutáneo."
     },
     "pie": "Herramienta educativa. Esquema simplificado del plexo braquial derecho (C5–T1); existe variabilidad (plexo prefijado y posfijado, aportes de C4 y T2). No sustituye la exploración ni el EMG."
+  },
+  "paciente": {
+    "pestanas": {
+      "aria": "Exploración del paciente virtual",
+      "fuerza": "Fuerza",
+      "sensibilidad": "Sensibilidad",
+      "reflejos": "Reflejos",
+      "tests": "Tests"
+    },
+    "grupos": {
+      "escapula": "Escápula",
+      "hombro": "Hombro",
+      "codo": "Codo",
+      "munecaAntebrazo": "Antebrazo y muñeca",
+      "dedos": "Dedos",
+      "pulgar": "Pulgar",
+      "intrinsecos": "Intrínsecos de la mano"
+    },
+    "estado": {
+      "normal": "Normal",
+      "debil": "Débil",
+      "alterada": "Alterada",
+      "disminuido": "Disminuido",
+      "positivo": "Positivo",
+      "negativo": "Negativo",
+      "sinExplorar": "sin explorar"
+    },
+    "sensibilidad": {
+      "aria": "Mapa para marcar la sensibilidad del paciente virtual",
+      "ayuda": "Toca una zona: alterada → normal → sin explorar."
+    },
+    "quitar": "Quitar {{que}}",
+    "tests": {
+      "relevantes": "Útiles para las primeras opciones",
+      "todos": "Todos los tests ({{n}})"
+    },
+    "ranking": {
+      "titulo": "Localizaciones compatibles ({{n}})",
+      "vacio": "Marca hallazgos en el paciente virtual para ver las localizaciones compatibles.",
+      "ninguna": "Ninguna localización compatible explica lo marcado.",
+      "primera": "1.ª · {{nombre}}",
+      "puntos": "{{n}} pt",
+      "explica": "Explica",
+      "contradice": "Contradice",
+      "sinEvaluar": "Sin evaluar",
+      "posible": "(posible, ½)",
+      "pendientes": "Predice {{n}} déficits más sin explorar.",
+      "nivel": "Nivel compatible: {{nervio}} ({{n}} localizaciones)",
+      "mas": "Ver más",
+      "ver": {
+        "atlas": "Ver en el Atlas",
+        "raices": "Ver en Raíces y plexo"
+      }
+    },
+    "siguiente": {
+      "boton": "¿Qué exploro ahora?",
+      "esperaAlterado": "esperaría alteración",
+      "esperaPosible": "podría estar alterado",
+      "esperaNormal": "esperaría normal",
+      "test": "Si es positivo, apoya {{apoya}} frente a {{frente}}. Con lo marcado, el resto de la exploración no las separa.",
+      "ir": "Ir a marcarlo",
+      "nada": "Con lo marcado no queda nada que separe las primeras opciones."
+    },
+    "nuevoCaso": "Caso nuevo",
+    "pie": "Herramienta educativa: razonamiento sobre un paciente virtual. Las localizaciones compatibles salen del esquema anatómico de la app; no sustituyen la exploración clínica, las pruebas complementarias ni el juicio profesional."
   }
 }
