@@ -1,9 +1,0 @@
-// Configuración de Cloudflare Workers (recursos estáticos). La app es estática: se compila con `npm run build`
-// y se sirve la carpeta dist/. Necesaria para que las vistas previas de las ramas (wrangler versions upload) funcionen.
-{
-  "name": "neuromapa",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./dist"
-  }
-}
