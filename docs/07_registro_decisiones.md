@@ -156,3 +156,11 @@
 - **A1 · Síndrome del pronador:** pos 470 → **445** (antes de la rama del FRC, 450). Ahora debilita el FRC y el palmar largo y respeta el pronador redondo (415). Queda casi igual que el lacertus fibrosus (432); se distinguen por los tests. Resuelve el ⚠ de P3.2: los casos de prueba pasan a **20 de 20**. La referencia del prototipo anota la diferencia.
 - **A2–A7 · Se dejan como están** y pasan a `revisado`, con la razón en `meta.nota`: lacertus (432), túnel cubital con el FCU «a menudo preservado», arcada del FCS sin afectar al interóseo anterior, surco espiral sin los cutáneos proximales (165 y 175), Erb con el serrato preservado (el torácico largo sale de las raíces) y Klumpke = desfiladero en el tronco inferior (los separan los tests).
 
+## 2026-12-06 · Revisión de datos · Bloques B–F
+- **B · Raíces (frente a Kendall):** eminencia tenar del mediano y lumbricales I–II se quedan en **C8–T1** (así una radiculopatía C6–C7 respeta la eminencia tenar y se separa del túnel carpiano). Cambian: **supinador** C5–C6 principales y C7 secundaria; **FCP II–III** + C7 secundaria; **pronador cuadrado** + T1 secundaria. El resto se deja (C4 no está en el grafo; subescapular y redondo mayor siguen las raíces de su nervio; serrato C5–C7; pesos de los pectorales y del dorsal ancho pendientes de contrastar con Kendall).
+- **C · Niveles del axilar:** tronco en «axila» (luxación, espacio cuadrilátero, cuello quirúrgico); ramas, deltoides, redondo menor y territorio cutáneo en **«hombro»**. Las bandas del Atlas se ordenan por la posición en el nervio, no por la lista de niveles.
+- **D · Reflejos, territorios y nervios:** se quita la frecuencia de Martin-Gruber («~15–30 %») por no tener fuente (regla 4). El resto se deja como está, con la discrepancia en `meta.nota`.
+- **E · Tests:** tipo nuevo **«orientativo»** (Katz, Allen, tenodesis): se marcan en el paciente virtual y apoyan, pero `siguienteTest()` no los propone para separar localizaciones. La palpación del proceso supracondíleo sigue como provocación. Textos redactados en la migración, revisados.
+- **F · Dermatomas y tipos:** el mapa de dermatomas simplificado se deja y su redibujo pasa a «Pendientes de datos» (04). Rama recurrente del mediano y gancho del ganchoso, tipo «traumática».
+- Todos los datos de estos bloques pasan a `revisado`, con la razón en `meta.nota`.
+
