@@ -71,7 +71,8 @@ function Reflejos() {
   );
 }
 
-const CLINICOS = new Set(['provocacion', 'neurodinamico']);
+// Tests que se marcan en esta pestaña (los de fuerza y sensibilidad van por músculo y por zona).
+const CLINICOS = new Set(['provocacion', 'neurodinamico', 'orientativo']);
 const TESTS_CLINICOS = grafo.tests.filter((x) => CLINICOS.has(x.tipo));
 
 function Tests() {

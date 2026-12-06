@@ -108,9 +108,10 @@ Las láminas son componentes de `src/laminas/`, no datos: de `lamina` solo se va
 
 ### Test (`data/tests.json`)
 ```ts
-{ id: "t-phalen", nombre: I18n, tipo: "provocacion" | "fuerza" | "sensibilidad" | "reflejo" | "neurodinamico",
+{ id: "t-phalen", nombre: I18n, tipo: "provocacion" | "fuerza" | "sensibilidad" | "reflejo" | "neurodinamico" | "orientativo",
   procedimiento: I18n, positivo: I18n, meta }
 ```
+`orientativo`: cuestionarios, pruebas vasculares y de integridad (Katz, Allen, tenodesis). Apoyan una condición en el paciente virtual, pero `siguienteTest()` no los propone para separar localizaciones.
 La ficha de exploración muestra el valor diagnóstico leyendo los `hallazgosClave` de las condiciones que usan ese test.
 
 ### Hallazgo (lo que marca el usuario en el paciente virtual)
