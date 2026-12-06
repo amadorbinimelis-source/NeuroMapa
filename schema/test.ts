@@ -8,7 +8,8 @@ import { I18n, idDe, Meta } from './comun';
 export const Test = z.strictObject({
   id: idDe('t'),
   nombre: I18n,
-  tipo: z.enum(['provocacion', 'fuerza', 'sensibilidad', 'reflejo', 'neurodinamico']),
+  // «orientativo»: cuestionarios, pruebas vasculares y de integridad; apoyan, pero no separan localizaciones.
+  tipo: z.enum(['provocacion', 'fuerza', 'sensibilidad', 'reflejo', 'neurodinamico', 'orientativo']),
   procedimiento: I18n,
   positivo: I18n,
   meta: Meta,

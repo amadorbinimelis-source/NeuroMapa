@@ -21,8 +21,8 @@
       "fuentes": [
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: algunas fuentes añaden C7."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): C5–C6; algunas fuentes añaden C7."
     }
   },
   {
@@ -34,7 +34,7 @@
     },
     "segmento": "s-axilar-posterior",
     "pos": 420,
-    "nivel": "brazo",
+    "nivel": "hombro",
     "raices": [
       "r-c5",
       "r-c6"
@@ -47,8 +47,8 @@
       "fuentes": [
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): el tronco del axilar va en «axila» (luxación, espacio cuadrilátero, cuello quirúrgico) y sus ramas, el deltoides, el redondo menor y el territorio cutáneo en «hombro»."
     }
   },
   {
@@ -99,8 +99,8 @@
       "fuentes": [
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: reparto por raíces aproximado (pulgar C6, índice y medio C7, anular C8)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): un solo territorio para los 3½ dedos laterales; reparto por raíces aproximado (pulgar C6, índice y medio C7, anular C8)."
     }
   },
   {
@@ -201,8 +201,8 @@
       "fuentes": [
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: raíces C5–C8 según Gray's; otras fuentes dan C5–C6."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): C5–C8 según Gray's; otras fuentes dan C5–C6."
     }
   },
   {
@@ -279,8 +279,8 @@
       "fuentes": [
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: algunas fuentes añaden C8."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): C6–C7; algunas fuentes añaden C8."
     }
   },
   {
@@ -331,8 +331,8 @@
       "fuentes": [
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Gray's da sobre todo T1."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): C8–T1; Gray's da sobre todo T1."
     }
   },
   {
@@ -356,8 +356,8 @@
       "fuentes": [
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: comparte zonas con el cutáneo medial del brazo porque el prototipo los dibujaba juntos."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): comparte zonas con el cutáneo medial del brazo porque el prototipo los dibujaba juntos."
     }
   }
 ]

@@ -66,9 +66,9 @@
     "en": "Hand of benediction (proximal lesion) · \"OK\" sign failure (anterior interosseous) · thenar wasting with numbness of 3½ digits (carpal tunnel)."
   },
   "variantes": {
-    "es": "Anastomosis de Martin-Gruber (mediano→cubital en el antebrazo, ~15–30 %) y de Riche-Cannieu (en la mano) pueden cambiar el patrón esperado.",
-    "ca": "Les anastomosis de Martin-Gruber (mitjà→cubital a l'avantbraç, ~15–30 %) i de Riche-Cannieu (a la mà) poden canviar el patró esperat.",
-    "en": "Martin-Gruber (median→ulnar in the forearm, ~15–30 %) and Riche-Cannieu (in the hand) anastomoses can change the expected pattern."
+    "es": "Las anastomosis de Martin-Gruber (mediano→cubital en el antebrazo) y de Riche-Cannieu (en la mano) pueden cambiar el patrón esperado.",
+    "ca": "Les anastomosis de Martin-Gruber (mitjà→cubital a l'avantbraç) i de Riche-Cannieu (a la mà) poden canviar el patró esperat.",
+    "en": "Martin-Gruber (median→ulnar in the forearm) and Riche-Cannieu (in the hand) anastomoses can change the expected pattern."
   },
   "meta": {
     "fuentes": [
@@ -76,7 +76,7 @@
       "f-netter-7",
       "f-stewart-4"
     ],
-    "revision": "borrador",
-    "nota": "⚠ revisar: la cifra «~15–30 %» de Martin-Gruber viene del prototipo sin fuente concreta. Algunas fuentes incluyen C5 en las raíces del mediano."
+    "revision": "revisado",
+    "nota": "Revisión de datos (Amador): se quita la cifra de frecuencia de Martin-Gruber del prototipo por no tener fuente concreta. Raíces C6–T1; algunas fuentes incluyen C5."
   }
 }

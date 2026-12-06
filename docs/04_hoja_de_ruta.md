@@ -28,5 +28,8 @@ Una ficha por test: procedimiento, criterio de positivo, valor diagnóstico con 
 ## Fase 6 · Casos clínicos y modo estudio
 Casos escritos a mano y casos generados desde el grafo, con progreso guardado en el dispositivo.
 
+## Pendientes de datos
+- Redibujar el mapa de dermatomas con un mapa de referencia concreto (p. ej., Lee et al. 2008, con zonas de solapamiento); hoy es el simplificado del prototipo.
+
 ## Después
 Patología no neural del miembro superior → columna cervical → miembro inferior y plexo lumbosacro → valorar si la app pasa a ser de pago (revisar licencias y la normativa de producto sanitario antes).

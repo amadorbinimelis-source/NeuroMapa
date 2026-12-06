@@ -177,8 +177,8 @@
       "fuentes": [
         "f-kendall-5"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: procedimiento y criterio de positivo redactados en la migración; el prototipo solo nombraba el test."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): procedimiento y criterio redactados en la migración, revisados."
     }
   },
   {
@@ -723,8 +723,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: procedimiento y criterio de positivo redactados en la migración; el prototipo solo nombraba el test."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): procedimiento y criterio redactados en la migración, revisados."
     }
   },
   {
@@ -760,7 +760,7 @@
       "ca": "Diagrama de Katz",
       "en": "Katz hand diagram"
     },
-    "tipo": "sensibilidad",
+    "tipo": "orientativo",
     "procedimiento": {
       "es": "La persona marca en un dibujo de la mano dónde nota los síntomas.",
       "ca": "La persona marca en un dibuix de la mà on nota els símptomes.",
@@ -775,8 +775,8 @@
       "fuentes": [
         "f-cleland-3"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico). Es un cuestionario de síntomas, no una exploración de la sensibilidad."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): tipo «orientativo» (cuestionario de síntomas)."
     }
   },
   {
@@ -801,8 +801,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: procedimiento y criterio de positivo redactados en la migración; el prototipo solo nombraba el test."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): procedimiento y criterio redactados en la migración, revisados."
     }
   },
   {
@@ -931,8 +931,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se queda como provocación porque localiza (ligamento de Struthers)."
     }
   },
   {
@@ -1410,7 +1410,7 @@
       "ca": "Test d'Allen",
       "en": "Allen test"
     },
-    "tipo": "provocacion",
+    "tipo": "orientativo",
     "procedimiento": {
       "es": "Se ocluyen las arterias radial y cubital en la muñeca, se pide abrir y cerrar la mano y se libera solo la cubital.",
       "ca": "S'oclouen les artèries radial i cubital al canell, es demana obrir i tancar la mà i s'allibera només la cubital.",
@@ -1425,8 +1425,8 @@
       "fuentes": [
         "f-cleland-3"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico). Es una prueba vascular."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): tipo «orientativo» (prueba vascular: orienta a la causa en Guyon)."
     }
   },
   {
@@ -1514,7 +1514,7 @@
       "ca": "Efecte tenodesi",
       "en": "Tenodesis effect"
     },
-    "tipo": "provocacion",
+    "tipo": "orientativo",
     "procedimiento": {
       "es": "Se flexiona y extiende pasivamente la muñeca y se observan los dedos.",
       "ca": "Es flexiona i s'estén passivament el canell i s'observen els dits.",
@@ -1529,8 +1529,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el tipo de test no encaja bien en la lista (provocación, fuerza, sensibilidad, reflejo, neurodinámico). Aquí «positivo» significa tendones íntegros."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): tipo «orientativo». «Positivo» significa tendones íntegros: orienta a lesión nerviosa y no a rotura tendinosa."
     }
   },
   {
@@ -1685,8 +1685,8 @@
       "fuentes": [
         "f-kendall-5"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall explora el supraespinoso junto con el deltoides; la posición en el plano de la escápula con el pulgar hacia arriba sigue la descripción habitual en la clínica, no una página concreta de Kendall."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): posición en el plano de la escápula con el pulgar hacia arriba (descripción clínica habitual); Kendall explora el supraespinoso junto con el deltoides."
     }
   },
   {
