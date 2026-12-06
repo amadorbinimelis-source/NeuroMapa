@@ -484,6 +484,10 @@
     "abreviatura": "FCP",
     "raices": [
       {
+        "raiz": "r-c7",
+        "peso": "secundaria"
+      },
+      {
         "raiz": "r-c8",
         "peso": "principal"
       },
@@ -510,8 +514,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye C7."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se añade C7 como secundaria (Kendall: C7, C8, T1)."
     }
   },
   {
@@ -530,6 +534,10 @@
       {
         "raiz": "r-c8",
         "peso": "principal"
+      },
+      {
+        "raiz": "r-t1",
+        "peso": "secundaria"
       }
     ],
     "inervacion": [
@@ -550,8 +558,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye T1."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se añade T1 como secundaria (Kendall: C7, C8, T1)."
     }
   },
   {
@@ -589,8 +597,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall da C6–C7 (C8) para los lumbricales radiales; el prototipo da C8–T1."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se mantiene C8–T1 (prototipo, uso clínico habitual). Kendall da C6–C7 (C8) para los lumbricales radiales; no se incluyen por la misma razón que la eminencia tenar."
     }
   },
   {
@@ -629,8 +637,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye C6–C7 en la musculatura tenar del mediano; aquí se dan C8–T1 (uso clínico habitual)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se mantiene C8–T1 (uso clínico habitual). Kendall añade C6–C7; no se incluyen para que una radiculopatía C6–C7 respete la eminencia tenar, lo que la separa del túnel carpiano."
     }
   },
   {
@@ -668,8 +676,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye C6–C7 en la musculatura tenar del mediano; aquí se dan C8–T1 (uso clínico habitual)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se mantiene C8–T1 (uso clínico habitual). Kendall añade C6–C7; no se incluyen para que una radiculopatía C6–C7 respete la eminencia tenar, lo que la separa del túnel carpiano."
     }
   },
   {
@@ -707,8 +715,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye C6–C7 en la musculatura tenar del mediano; aquí se dan C8–T1 (uso clínico habitual)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se mantiene C8–T1 (uso clínico habitual). Kendall añade C6–C7; no se incluyen para que una radiculopatía C6–C7 respete la eminencia tenar, lo que la separa del túnel carpiano."
     }
   },
   {
@@ -1403,12 +1411,16 @@
     },
     "raices": [
       {
+        "raiz": "r-c5",
+        "peso": "principal"
+      },
+      {
         "raiz": "r-c6",
         "peso": "principal"
       },
       {
         "raiz": "r-c7",
-        "peso": "principal"
+        "peso": "secundaria"
       }
     ],
     "inervacion": [
@@ -1429,8 +1441,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall da C5–C6 (C7). Con pos 492 queda preservado en la arcada de Frohse (515), como en el prototipo; en la práctica puede afectarse parcialmente."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): raíces según Kendall, C5–C6 principales y C7 secundaria. Con pos 492 queda preservado en la arcada de Frohse (515), como en el prototipo; en la práctica puede afectarse parcialmente."
     }
   },
   {
@@ -1742,8 +1754,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye también C4 (y C3, por ramas del plexo cervical); C4 no está en el grafo (solo C5–T1), así que no figura entre las raíces. No hay prueba de fuerza aislada: se explora junto con el trapecio superior."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): Kendall incluye también C4 (y C3); el grafo empieza en C5, así que no figuran entre las raíces."
     }
   },
   {
@@ -1777,8 +1789,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo (solo C5–T1), así que no figura entre las raíces."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): Kendall incluye también C4; el grafo empieza en C5, así que no figura entre las raíces."
     }
   },
   {
@@ -1812,8 +1824,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo (solo C5–T1), así que no figura entre las raíces."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): Kendall incluye también C4; el grafo empieza en C5, así que no figura entre las raíces."
     }
   },
   {
@@ -1855,8 +1867,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: algunas tablas añaden C8 como raíz menor; aquí se siguen las raíces del n. torácico largo (C5–C7). Pesos por confirmar en Kendall."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): raíces del n. torácico largo (C5–C7); algunas tablas añaden C8 como raíz menor."
     }
   },
   {
@@ -1894,8 +1906,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo. C6 como secundaria, por confirmar."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): C5 principal y C6 secundaria, como Kendall; su C4 no figura porque el grafo empieza en C5."
     }
   },
   {
@@ -1933,8 +1945,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye también C4; C4 no está en el grafo. C6 como secundaria, por confirmar."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): C5 principal y C6 secundaria, como Kendall; su C4 no figura porque el grafo empieza en C5."
     }
   },
   {
@@ -2015,8 +2027,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: pesos de raíz por confirmar en Kendall."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): pesos de raíz del prototipo y Gray's; pendiente de contrastar con Kendall."
     }
   },
   {
@@ -2067,8 +2079,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: pesos de raíz por confirmar en Kendall. Inervación doble: la parte superior por el pectoral lateral y la inferior por el medial."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): pesos de raíz del prototipo y Gray's; pendiente de contrastar con Kendall. Inervación doble: la parte superior por el pectoral lateral y la inferior por el medial."
     }
   },
   {
@@ -2115,8 +2127,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Gray's da el pectoral medial (C8–T1) como nervio principal y fibras del lateral por el asa pectoral; Kendall incluye también C6–C7. Sin prueba de fuerza aislada."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): Gray's da el pectoral medial (C8–T1) como nervio principal y fibras del lateral por el asa pectoral; Kendall incluye también C6–C7. Sin prueba de fuerza clínica."
     }
   },
   {
@@ -2159,8 +2171,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye también C7; aquí se siguen las raíces de los nn. subescapulares (C5–C6)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se siguen las raíces de los nn. subescapulares (C5–C6); Kendall añade C7."
     }
   },
   {
@@ -2198,8 +2210,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: Kendall incluye también C7; aquí se siguen las raíces del n. subescapular inferior (C5–C6)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se siguen las raíces del n. subescapular inferior (C5–C6); Kendall añade C7."
     }
   },
   {
@@ -2241,8 +2253,8 @@
         "f-kendall-5",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: pesos de raíz por confirmar en Kendall (C6 como secundaria)."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): C6 secundaria, C7–C8 principales; pendiente de contrastar con Kendall."
     }
   }
 ]
