@@ -143,10 +143,13 @@ export function repartirAlturas(posiciones: number[], hueco: number = MEDIDAS.hu
  * cada frontera queda a mitad de camino entre el último punto de un nivel y el primero del siguiente.
  */
 export function bandasDe(puntos: { pos: number; nivel: Nivel }[], final: number): BandaDibujo[] {
+  // Ordenadas por su posición en el nervio, no por la lista de niveles (el axilar va de «axila» a «hombro»).
   const rangos = NIVELES.map((nivel) => {
     const ps = puntos.filter((p) => p.nivel === nivel).map((p) => p.pos);
     return ps.length ? { nivel, min: Math.min(...ps), max: Math.max(...ps) } : null;
-  }).filter((r) => r !== null);
+  })
+    .filter((r) => r !== null)
+    .sort((a, b) => a.min - b.min);
   return rangos.map((r, i) => ({
     nivel: r.nivel,
     desde: i === 0 ? 0 : (rangos[i - 1].max + r.min) / 2,

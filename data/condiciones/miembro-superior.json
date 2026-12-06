@@ -314,8 +314,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): el tronco del axilar va en «axila» (luxación, espacio cuadrilátero, cuello quirúrgico) y sus ramas, el deltoides, el redondo menor y el territorio cutáneo en «hombro»."
     }
   },
   {
@@ -396,8 +396,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): el tronco del axilar va en «axila» (luxación, espacio cuadrilátero, cuello quirúrgico) y sus ramas, el deltoides, el redondo menor y el territorio cutáneo en «hombro»."
     }
   },
   {
@@ -460,8 +460,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): el tronco del axilar va en «axila» (luxación, espacio cuadrilátero, cuello quirúrgico) y sus ramas, el deltoides, el redondo menor y el territorio cutáneo en «hombro»."
     }
   },
   {
@@ -480,7 +480,7 @@
     "lugar": {
       "segmento": "s-axilar-posterior",
       "pos": 282,
-      "nivel": "brazo"
+      "nivel": "hombro"
     },
     "preservaFrecuente": [],
     "etiologia": {
@@ -534,8 +534,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): el tronco del axilar va en «axila» (luxación, espacio cuadrilátero, cuello quirúrgico) y sus ramas, el deltoides, el redondo menor y el territorio cutáneo en «hombro»."
     }
   },
   {
@@ -554,7 +554,7 @@
     "lugar": {
       "segmento": "s-axilar-anterior",
       "pos": 370,
-      "nivel": "brazo"
+      "nivel": "hombro"
     },
     "preservaFrecuente": [],
     "etiologia": {
@@ -604,8 +604,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el prototipo usaba niveles propios para el axilar (axila, espacio cuadrilátero, hombro). Se ha asignado «axila» hasta el espacio cuadrilátero y «brazo» a las ramas del deltoides; la lista de niveles no tiene «hombro»."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): el tronco del axilar va en «axila» (luxación, espacio cuadrilátero, cuello quirúrgico) y sus ramas, el deltoides, el redondo menor y el territorio cutáneo en «hombro»."
     }
   },
   {
