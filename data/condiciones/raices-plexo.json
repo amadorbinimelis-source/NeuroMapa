@@ -630,8 +630,8 @@
         "f-brazis-8",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el serrato anterior también recibe C7 (n. torácico largo), así que en una avulsión C5–C6 puede quedar solo parcialmente débil."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): el serrato anterior queda preservado porque el n. torácico largo sale de las raíces, antes del tronco superior. La debilidad parcial del serrato corresponde a una avulsión de raíces C5–C6, que es otra lesión."
     }
   },
   {
@@ -731,8 +731,8 @@
         "f-brazis-8",
         "f-grays-42"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: la parálisis de Klumpke clásica suele ser una avulsión de las raíces C8–T1 más que una lesión del tronco inferior; se modela en el tronco inferior porque así lo pide la tarea, y el Horner se explica en la clínica."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se modela en el tronco inferior, igual que el desfiladero torácico neurógeno; el motor calcula los mismos efectos y se distinguen por los tests (Roos, ULTT A) y la perla."
     }
   },
   {
@@ -832,8 +832,8 @@
         "f-brazis-8",
         "f-cleland-3"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: el lugar es el mismo que el de Klumpke (tronco inferior), así que el motor calculará los mismos efectos. El predominio de T1 y de la eminencia tenar no se puede modelar; está en la clínica y la perla."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): mismo lugar que Klumpke (tronco inferior) y mismos efectos; se distinguen por los tests (Roos, ULTT A) y la perla."
     }
   }
 ]

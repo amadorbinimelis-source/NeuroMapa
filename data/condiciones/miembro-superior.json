@@ -843,8 +843,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: con pos 432 la lesión queda distal a la rama del pronador redondo (415) y proximal a la del flexor radial del carpo (450), así que el motor marcará como afectados FRC, palmar largo, FCS y todo el interóseo anterior; la clínica dice «debilidad variable»."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se deja en pos 432. Afecta al FRC, el palmar largo, el FCS y todo el interóseo anterior; queda casi igual que el síndrome del pronador (445) y se distinguen por los tests."
     }
   },
   {
@@ -862,7 +862,7 @@
     "tipo": "atrapamiento",
     "lugar": {
       "segmento": "s-mediano",
-      "pos": 470,
+      "pos": 445,
       "nivel": "codo"
     },
     "preservaFrecuente": [],
@@ -930,7 +930,7 @@
         "f-stewart-4"
       ],
       "revision": "revisado",
-      "nota": null
+      "nota": "Pos 445 (antes 470, del prototipo), decisión de Amador en la revisión de datos: el síndrome del pronador debilita el flexor radial del carpo (450) y respeta el pronador redondo (415). Queda casi igual que el lacertus fibrosus (432); se distinguen por los tests."
     }
   },
   {
@@ -993,8 +993,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: con pos 505 la lesión es distal al origen del interóseo anterior (478), así que el motor no lo afectará, aunque la perla dice que puede afectarse."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se deja en pos 505, distal al origen del interóseo anterior (478). Moverla antes lo afectaría siempre, que no es lo habitual; la perla avisa de que puede afectarse."
     }
   },
   {
@@ -1585,8 +1585,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: con pos 440 la lesión es proximal a la rama del flexor cubital del carpo (448), así que el motor lo marca afectado y «preservaFrecuente» lo pasa a «a menudo preservado», como el prototipo."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se deja en pos 440, proximal a la rama del FCU (448); «preservaFrecuente» lo deja como «a menudo preservado» (rama alta del FCU)."
     }
   },
   {
@@ -2156,8 +2156,8 @@
       "fuentes": [
         "f-stewart-4"
       ],
-      "revision": "borrador",
-      "nota": "⚠ revisar: los nervios cutáneos posterior del antebrazo (165) y lateral inferior del brazo (175) quedan proximales a la lesión (200) y el motor los preservará; en la clínica real pueden afectarse."
+      "revision": "revisado",
+      "nota": "Revisión de datos (Amador): se deja en pos 200. Los cutáneos posterior del antebrazo (165) y lateral inferior del brazo (175) quedan preservados; el déficit sensitivo típico es el del radial superficial."
     }
   },
   {

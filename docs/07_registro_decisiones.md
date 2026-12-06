@@ -152,3 +152,7 @@
 - **Ranking:** cada localización compatible con sus puntos y las listas explica (incluye lo que concuerda y lo «posible, ½»), contradice y sin evaluar, más los déficits que predice sin explorar. Los empates del mismo nervio salen como «nivel compatible». Cada una se abre en el Atlas (nervio con pestaña) o en Raíces y plexo.
 - **«¿Qué exploro ahora?»:** muestra `siguienteTest()` con lo que espera cada opción, y «Ir a marcarlo» lleva a la fila o zona y la resalta.
 
+## 2026-12-06 · Revisión de datos · Bloque A (posiciones que cambian el motor)
+- **A1 · Síndrome del pronador:** pos 470 → **445** (antes de la rama del FRC, 450). Ahora debilita el FRC y el palmar largo y respeta el pronador redondo (415). Queda casi igual que el lacertus fibrosus (432); se distinguen por los tests. Resuelve el ⚠ de P3.2: los casos de prueba pasan a **20 de 20**. La referencia del prototipo anota la diferencia.
+- **A2–A7 · Se dejan como están** y pasan a `revisado`, con la razón en `meta.nota`: lacertus (432), túnel cubital con el FCU «a menudo preservado», arcada del FCS sin afectar al interóseo anterior, surco espiral sin los cutáneos proximales (165 y 175), Erb con el serrato preservado (el torácico largo sale de las raíces) y Klumpke = desfiladero en el tronco inferior (los separan los tests).
+
