@@ -140,9 +140,10 @@ export const PROTOTIPO: Record<string, { musculos: Reparto; territorios: Reparto
   },
   'i-sindrome-pronador': {
     musculos: {
-      afectados: ['m-abductor-corto-pulgar', 'm-flexor-comun-profundo-dedos-ii-iii', 'm-flexor-comun-superficial-dedos', 'm-flexor-corto-pulgar-superficial', 'm-flexor-largo-pulgar', 'm-lumbricales-i-ii', 'm-oponente-pulgar', 'm-pronador-cuadrado'],
+      // Diferencia esperada (revisión de datos, Amador): pos 470 → 445; el FCR y el palmar largo pasan a afectados.
+      afectados: ['m-abductor-corto-pulgar', 'm-flexor-comun-profundo-dedos-ii-iii', 'm-flexor-comun-superficial-dedos', 'm-flexor-corto-pulgar-superficial', 'm-flexor-largo-pulgar', 'm-flexor-radial-carpo', 'm-lumbricales-i-ii', 'm-oponente-pulgar', 'm-palmar-largo', 'm-pronador-cuadrado'],
       enRiesgo: [],
-      preservados: ['m-flexor-radial-carpo', 'm-palmar-largo', 'm-pronador-redondo'],
+      preservados: ['m-pronador-redondo'],
     },
     territorios: {
       afectados: ['ct-mediano-digital', 'ct-mediano-palmar'],
